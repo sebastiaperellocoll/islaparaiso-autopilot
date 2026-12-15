@@ -19,7 +19,7 @@ def test_bio(settings):
 
 
 def test_contacto_por_correo_o_por_whatsapp(settings):
-    assert contacto(settings.brand, "Hola", "Asunto").startswith("mailto:hola@islaparaisoproperties.com?subject=Asunto")
+    assert contacto(settings.brand, "Hola", "Asunto").startswith(f"mailto:{settings.brand['empresa']['email']}?subject=Asunto")
     settings.brand["empresa"]["whatsapp_e164"] = "+34670969427"
     assert contacto(settings.brand, "Hola, ¿qué tal?", "x") == "https://wa.me/34670969427?text=Hola%2C%20%C2%BFqu%C3%A9%20tal%3F"
 

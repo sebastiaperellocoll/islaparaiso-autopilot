@@ -87,7 +87,10 @@ def _digest(post: Post, settings: Settings, catalog: dict | None = None) -> str:
         if f.is_file():
             h.update(f.read_bytes())
     marca = settings.brand
-    h.update(json.dumps([marca.get("temas"), marca.get("legal", {}).get("pie_imagen"), marca.get("empresa")],
+    # De la empresa, en las imágenes solo salen el teléfono y el número de registro: cambiar el correo o el NIF
+    # no obliga a repetirlas.
+    empresa = {k: marca.get("empresa", {}).get(k) for k in ("telefono", "registro_agentes")}
+    h.update(json.dumps([marca.get("temas"), marca.get("legal", {}).get("pie_imagen"), empresa],
                         sort_keys=True, ensure_ascii=False).encode())
     h.update((Path(__file__).parent / "render.py").read_bytes())
     if post.formato == "reel":

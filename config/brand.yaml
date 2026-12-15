@@ -31,7 +31,7 @@ empresa:
   telefono_e164: "+34670969427"
   # ⚠ Si ese móvil tiene WhatsApp, poned "+34670969427" y aparece el botón en la página de enlaces.
   whatsapp_e164: ""
-  email: "hola@islaparaisoproperties.com"
+  email: "islaparaisoproperties@gmail.com"
 
 # Destinos de la página de enlaces (link en bio).
 enlaces:

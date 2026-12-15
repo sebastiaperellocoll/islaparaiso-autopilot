@@ -88,6 +88,12 @@ def test_la_huella_cambia_cuando_llega_el_clip_pero_no_con_el_texto(project, tmp
     antes = _digest(post, settings)
     post.raw["texto"]["cuerpo"] = "Otro texto"
     assert _digest(post, settings) == antes
+    settings.brand["empresa"]["email"] = "otro@example.org"      # no sale en las imágenes
+    assert _digest(post, settings) == antes
+    settings.brand["empresa"]["telefono"] = "600 00 00 00"       # este sí
+    assert _digest(post, settings) != antes
+    settings.brand["empresa"]["telefono"] = "670 96 94 27"
+    assert _digest(post, settings) == antes
     _fake_clip(tmp_path / "clips" / load_clips(settings)[post.slides[0].data["clip"]].filename)
     assert _digest(post, settings) != antes
 
