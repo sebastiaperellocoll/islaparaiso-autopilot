@@ -9,7 +9,8 @@ playwright = pytest.importorskip("playwright")
 
 def test_formato_de_texto():
     assert str(rich("Hola *mundo* y **más** <b>")) == "Hola <em>mundo</em> y <strong>más</strong> &lt;b&gt;"
-    assert "8 %" in rich("8 % de impuesto")
+    assert "8\u00a0%" in rich("8 % de impuesto")
+    assert str(rich("That's the one")) == "That’s the one"
 
 
 def test_no_hay_dos_fondos_claros_iguales_seguidos(settings):

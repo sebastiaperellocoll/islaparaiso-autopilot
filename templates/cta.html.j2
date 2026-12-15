@@ -4,6 +4,6 @@
     <h2 class="titulo" data-fit>{{ (s.titulo or "¿Hablamos?")|rich }}</h2>
     {% if s.texto %}<p class="sub" data-fit>{{ s.texto|rich }}</p>{% endif %}
     {% if s.ingles %}<p class="ingles" data-fit><b>EN</b><span>{{ s.ingles|rich }}</span></p>{% endif %}
-    <div class="boton"><span>{{ s.boton or tema.boton }}</span><span>&rarr;</span></div>
+    <div class="boton"><span>{{ s.boton or tema.boton }}</span><svg class="flecha" viewBox="0 0 27 20" aria-hidden="true"><path d="M2 10H24M15.8 2 24 10l-8.2 8"/></svg></div>
     <p class="pista"><span>{{ s.pista or "Enlace en la bio" }} &nbsp;·&nbsp;</span> {{ brand.empresa.telefono }}</p>
 {% endblock %}

@@ -12,7 +12,8 @@ def test_todos_los_textos_caben_y_van_en_dos_idiomas(settings):
         assert caption_problems(cap) == [], p.id
         assert cap.startswith(p.gancho)
         assert "enlace en la bio" in cap and "link in bio" in cap
-        assert cap.index("🇬🇧 " + p.ingles[:20]) > cap.index(p.cuerpo[:20]), p.id
+        assert cap.index("🇬🇧 " + p.ingles[:20].replace("'", "’")) > cap.index(p.cuerpo[:20]), p.id
+        assert not re.search(r"\w'\w", cap), p.id   # apóstrofos tipográficos en el inglés
         assert "Isla Paraíso Properties, agencia inmobiliaria" in cap
         n_tags = len(re.findall(r"(?<!\w)#\w+", cap))
         assert 1 <= n_tags <= settings.brand["instagram"]["max_hashtags"]

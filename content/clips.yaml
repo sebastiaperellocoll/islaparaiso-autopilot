@@ -72,12 +72,6 @@ clips:
     inicio: 1
     descripcion: Costa de Mallorca desde arriba, con un camino junto al mar.
     temas: [mallorca]
-  sobre-el-mar:
-    pexels: 18368843
-    pagina: https://www.pexels.com/video/above-the-blue-sea-18368843/
-    inicio: 1
-    descripcion: 'Mar y acantilado al anochecer, muy oscuro: mejor no usarlo de portada.'
-    temas: [mallorca]
   mar-atardecer:
     pexels: 6202759
     autor: Trippy Clicker
@@ -86,12 +80,6 @@ clips:
     inicio: 2
     descripcion: Mar en calma al atardecer.
     temas: [mallorca, extranjeros]
-  costa-montana:
-    pexels: 28962387
-    pagina: https://www.pexels.com/video/scenic-coastal-landscape-with-rocky-mountains-28962387/
-    inicio: 1
-    descripcion: 'Costa rocosa con agua turquesa. OJO: no es Mallorca; no usar diciendo que lo es.'
-    temas: [mallorca]
 
   # ── Pueblos y ciudad ──────────────────────────────────────────────────────
   catedral-palma:
@@ -123,24 +111,6 @@ clips:
     pagina: https://www.pexels.com/video/serene-balcony-view-over-historic-european-village-39206937/
     inicio: 2
     descripcion: Valle verde y tejados de un pueblo de montaña desde un balcón. No consta el lugar; usar sin nombrarlo.
-    temas: [mallorca]
-  callejon-piedra:
-    pexels: 39659161
-    pagina: https://www.pexels.com/video/charming-walk-through-rustic-european-alleyway-39659161/
-    inicio: 2
-    descripcion: Pasaje de piedra oscuro que se abre a una plaza con sol. No consta el lugar; usar sin nombrarlo.
-    temas: [mallorca]
-  callejon-pareja:
-    pexels: 16668197
-    pagina: https://www.pexels.com/video/a-man-and-a-woman-walking-down-an-alleyway-16668197/
-    inicio: 1
-    descripcion: Pareja de espaldas por un callejón antiguo. No es Mallorca.
-    temas: [mallorca]
-  calle-perro:
-    pexels: 16668135
-    pagina: https://www.pexels.com/video/a-street-with-people-walking-down-it-and-a-dog-16668135/
-    inicio: 1
-    descripcion: Calle peatonal de un casco antiguo, un hombre paseando un perro. No es Mallorca.
     temas: [mallorca]
   paseo-amanecer:
     pexels: 18089046
@@ -202,13 +172,6 @@ clips:
     inicio: 1
     descripcion: Cocina clásica de madera clara.
     temas: [vender, alquilar]
-  pintar-pared:
-    pexels: 5500751
-    autor: Anastasia Shuraeva
-    pagina: https://www.pexels.com/video/a-couple-painting-a-wall-together-5500751/
-    inicio: 1
-    descripcion: Mano rascando una pared antes de pintarla.
-    temas: [vender, alquilar]
   carpintero:
     pexels: 6789896
     autor: Tima Miroshnichenko
@@ -217,14 +180,6 @@ clips:
     inicio: 2
     descripcion: Carpintero trabajando en su taller.
     temas: [vender, alquilar]
-  familia-casa-nueva:
-    pexels: 7646536
-    autor: Alena Darmel
-    pagina: https://www.pexels.com/video/a-family-looking-at-a-house-7646536/
-    archivo: https://videos.pexels.com/video-files/7646536/7646536-uhd_1440_2560_25fps.mp4
-    inicio: 0
-    descripcion: Familia delante de una casa de ladrillo (no parece Mallorca).
-    temas: [comprar]
 
   # ── Llaves, papeles y números ─────────────────────────────────────────────
   llave-mano:
@@ -309,15 +264,6 @@ clips:
     inicio: 1
     descripcion: Manos repasando documentos sobre una mesa (sin caras).
     temas: [vender, comprar]
-  formulario-carpeta:
-    pexels: 8060739
-    autor: Pavel Danilyuk
-    pagina: https://www.pexels.com/video/close-up-footage-of-a-person-filling-up-the-form-8060739/
-    archivo: https://videos.pexels.com/video-files/8060739/8060739-uhd_2560_1440_25fps.mp4
-    inicio: 1
-    encuadre: 0.5
-    descripcion: Primer plano de una mano escribiendo en un formulario con carpeta (horizontal).
-    temas: [alquilar, vender]
   reunion-documentos:
     pexels: 7687773
     autor: Kindel Media

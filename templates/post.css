@@ -105,6 +105,9 @@ body {
 .fmt-vertical .pie { padding-top: 30px; font-size: 23px; }
 .pie .cuenta { font-weight: 700; color: var(--fg); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 .pie .desliza { font-weight: 700; color: var(--fg); letter-spacing: .02em; white-space: nowrap; }
+/* La flecha va dibujada: así no depende de las tipografías que tenga cada ordenador */
+.flecha { height: .62em; width: auto; fill: none; stroke: currentColor; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.pie .flecha { margin-left: 5px; }
 /* Bancales bajo la línea de suelo, solo en vertical */
 .bancales { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--pie) - var(--trazo)); overflow: hidden; z-index: 2; opacity: .30; }
 .bancales svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
@@ -237,15 +240,16 @@ body {
   content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
   background: linear-gradient(180deg,
     rgba(30,36,42,.66) 0%, rgba(30,36,42,.52) 12%, rgba(30,36,42,.34) 19%, rgba(30,36,42,0) 29%,
-    rgba(30,36,42,0) calc(var(--texto, 54%) - 15%),
-    rgba(30,36,42,.50) var(--texto, 54%),
-    rgba(30,36,42,.80) calc(var(--texto, 54%) + 14%),
+    rgba(30,36,42,0) calc(var(--texto, 54%) - 17%),
+    rgba(30,36,42,.58) calc(var(--texto, 54%) - 1%),
+    rgba(30,36,42,.80) calc(var(--texto, 54%) + 12%),
     rgba(30,36,42,.90) 100%);
 }
 .bg-video .main { justify-content: flex-end !important; }
 .bg-video .texto { padding-bottom: 46px; }
 .bg-video .caja-dibujo, .bg-video .bancales { display: none; }
 .bg-video .titulo, .bg-video .cuerpo, .bg-video .sub, .bg-video .etiqueta, .bg-video .num, .bg-video .tema, .bg-video .ingles { text-shadow: 0 1px 26px rgba(24,30,36,.5); }
+.bg-video .etiqueta { text-shadow: 0 0 5px rgba(24,30,36,.65), 0 0 18px rgba(24,30,36,.65); }
 .bg-video .pie { --trazo: 4px; }
 .fmt-vertical.bg-video .titulo { font-size: 90px; }
 .fmt-vertical.bg-video.tpl-portada .titulo { font-size: 112px; }

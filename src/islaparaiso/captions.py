@@ -62,6 +62,9 @@ def build_caption(post: Post, brand: dict, hashtag_sets: dict) -> str:
     partes += ["", f"{emoji} {cta}: enlace en la bio" + (f" o {tel}." if tel else ".")]
     if post.ingles:
         partes += ["", "🇬🇧 " + post.ingles.strip()]
+        compartir_en = str(raw.get("compartir_en") or "").strip()
+        if compartir_en:
+            partes += ["", f"📩 {compartir_en}"]
         partes += ["", f"{emoji} {cta_en}: link in bio" + (f" or {tel_int}." if tel_int else ".")]
     if post.fuentes:
         partes += ["", "Fuentes / Sources: " + "; ".join(post.fuentes) + "."]
@@ -71,7 +74,8 @@ def build_caption(post: Post, brand: dict, hashtag_sets: dict) -> str:
     legal = pie_texto(brand)
     if legal:
         partes += ["", "—", legal]
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(partes).strip())
+    texto = re.sub(r"\n{3,}", "\n\n", "\n".join(partes).strip())
+    return re.sub(r"(?<=\w)'(?=\w)", "\u2019", texto)   # apóstrofo tipográfico: it's → it’s
 
 
 def caption_problems(caption: str) -> list[str]:

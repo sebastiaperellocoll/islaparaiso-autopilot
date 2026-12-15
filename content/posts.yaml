@@ -10,6 +10,7 @@
 #  Fondos:     cal, niebla, suave (claro del tema), color (el del tema), pizarra
 #  Dibujos:    los de templates/dibujos (casa, finca, molino, pueblo, llave, cala…); «dibujo: false» lo quita
 #  Texto:      gancho (máx. 125 caracteres), cuerpo y «en» (la versión en inglés)
+#  Opcional:   compartir (línea 📩 en castellano) y compartir_en (la misma, junto al texto en inglés)
 # ─────────────────────────────────────────────────────────────────────────────
 publicaciones:
 
@@ -387,7 +388,8 @@ publicaciones:
   titulo: "Comprar en Mallorca viviendo fuera, paso a paso"
   tema: extranjeros
   formato: carrusel
-  compartir: "Send it to that friend who always talks about moving to Mallorca."
+  compartir: "Envíaselo a esa persona que siempre dice que se viene a Mallorca."
+  compartir_en: "Send it to that friend who always talks about moving to Mallorca."
   diapositivas:
     - plantilla: portada
       etiqueta: "Comprar desde fuera"
@@ -1484,12 +1486,12 @@ publicaciones:
       titulo: "Salir muy caro *«por si acaso»*."
       cuerpo: "La casa se queda vista y luego toca bajar."
     - plantilla: texto
-      clip: salon-abierto
+      clip: cocina-comedor
       etiqueta: "Error 2"
       titulo: "Fotos a oscuras."
       cuerpo: "La primera visita es en el móvil."
     - plantilla: texto
-      clip: formulario-carpeta
+      clip: revisando-papeles
       etiqueta: "Error 3"
       titulo: "Dejar los papeles *para el final*."
       cuerpo: "Una cédula caducada puede parar la firma."
@@ -1516,14 +1518,15 @@ publicaciones:
   formato: reel
   desde: "11-15"
   hasta: "02-15"
-  compartir: "Send it to someone who has only seen Mallorca in August."
+  compartir: "Envíaselo a quien solo ha visto Mallorca en agosto."
+  compartir_en: "Send it to someone who has only seen Mallorca in August."
   diapositivas:
     - plantilla: portada
       clip: faro-mar
       titulo: "Ven a verla *en invierno*."
       ingles: "View it in winter."
     - plantilla: texto
-      clip: balcon-pueblo
+      clip: plaza-soller
       titulo: "Es cuando la casa *dice la verdad*."
       cuerpo: "Se notan la humedad, el sol que entra y si el pueblo vive todo el año."
       ingles: "You notice damp, sunlight and whether the village is alive all year."
@@ -1664,7 +1667,7 @@ publicaciones:
       clip: firma-casa
       titulo: "Antes de enamorarte, *habla con el banco*."
     - plantilla: texto
-      clip: calculadora-portatil
+      dibujo: monedas
       titulo: "Así sabes *hasta dónde* llegas."
       cuerpo: "Y puedes decir que sí el mismo día que aparece la casa."
     - plantilla: dato
@@ -1736,7 +1739,7 @@ publicaciones:
       titulo: "Sin NIE *no hay escritura*."
       ingles: "No NIE, no deed."
     - plantilla: texto
-      clip: formulario-carpeta
+      dibujo: papeles
       titulo: "Es tu número *de extranjero*."
       cuerpo: "Lo necesitas para firmar, para el banco y para pagar los impuestos."
       ingles: "You need it to sign, to bank and to pay tax."
@@ -1873,7 +1876,7 @@ publicaciones:
   compartir: "Envíaselo a tus hermanos."
   diapositivas:
     - plantilla: portada
-      clip: callejon-piedra
+      clip: balcon-pueblo
       titulo: "¿Habéis heredado *una casa*?"
     - plantilla: lista
       titulo: "Antes de venderla"
@@ -1950,7 +1953,7 @@ publicaciones:
   fuentes: ["Decreto Legislativo 1/2014 de las Illes Balears, art. 10"]
   diapositivas:
     - plantilla: portada
-      clip: monedas-euro
+      clip: calculadora-portatil
       titulo: "El precio *no es* lo que pagas."
     - plantilla: lista
       etiqueta: "Segunda mano en Baleares"
@@ -1995,7 +1998,7 @@ publicaciones:
       titulo: "¿No puedes venir *a firmar*?"
       ingles: "Can't be here to sign?"
     - plantilla: texto
-      clip: formulario-carpeta
+      clip: firma-casa
       titulo: "Firma alguien *por ti*."
       cuerpo: "Con un poder notarial, tu abogado o alguien de confianza puede comprar en tu nombre."
       ingles: "With a power of attorney, someone you trust signs for you."
@@ -2028,7 +2031,7 @@ publicaciones:
   fuentes: ["Colegio de Registradores, Estadística Registral Inmobiliaria, 3.er trimestre de 2026"]
   diapositivas:
     - plantilla: portada
-      clip: plano-llaves
+      clip: puerto-palma
       titulo: "¿A cuánto está *el metro* en Baleares?"
     - plantilla: dato
       etiqueta: "Verano de 2026"
@@ -2084,10 +2087,11 @@ publicaciones:
   titulo: "Reel: el notario no es tu abogado"
   tema: extranjeros
   formato: reel
-  compartir: "Send it to a friend who is about to buy."
+  compartir: "Envíaselo a quien esté a punto de comprar."
+  compartir_en: "Send it to a friend who is about to buy."
   diapositivas:
     - plantilla: portada
-      clip: puerto-palma
+      clip: explicando-contrato
       titulo: "El notario *no es tu abogado*."
       ingles: "In Spain, the notary is not your lawyer."
     - plantilla: compara
@@ -2158,7 +2162,7 @@ publicaciones:
   compartir: "Guárdalo para tu próxima visita."
   diapositivas:
     - plantilla: portada
-      clip: paseo-amanecer
+      clip: plano-llaves
       titulo: "La luz *no sale en el plano*."
     - plantilla: lista
       titulo: "Pregunta *hacia dónde mira*"
@@ -2190,7 +2194,7 @@ publicaciones:
   formato: reel
   diapositivas:
     - plantilla: portada
-      clip: pintar-pared
+      clip: carpintero
       titulo: "¿Reformar antes de vender? *No siempre*."
     - plantilla: lista
       titulo: "Suele bastar con"
@@ -2202,7 +2206,7 @@ publicaciones:
         - "Limpiar a fondo, también los cristales"
       dibujo: herramientas
     - plantilla: texto
-      clip: carpintero
+      clip: cocina-abierta
       titulo: "La cocina nueva, *piénsala*."
       cuerpo: "Quien compra quiere elegir la suya. Pregunta antes de gastar."
     - plantilla: cta
@@ -2262,7 +2266,7 @@ publicaciones:
   fuentes: ["Ley de Arrendamientos Urbanos, art. 36"]
   diapositivas:
     - plantilla: portada
-      clip: explicando-contrato
+      clip: monedas-euro
       titulo: "La fianza *no es tuya*."
     - plantilla: texto
       fondo: suave
@@ -2295,7 +2299,8 @@ publicaciones:
   titulo: "Reel: 4 palabras para comprar en España"
   tema: extranjeros
   formato: reel
-  compartir: "Save it for your next viewing."
+  compartir: "Guárdalo para tu próxima visita."
+  compartir_en: "Save it for your next viewing."
   diapositivas:
     - plantilla: portada
       clip: cala-agulla

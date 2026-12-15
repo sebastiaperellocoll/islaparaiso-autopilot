@@ -28,7 +28,7 @@
   {% if fmt == "vertical" %}<div class="bancales"><svg viewBox="0 0 1080 394" preserveAspectRatio="none"><path d="M0 92 A1500 1500 0 0 1 1080 372 M0 214 A1120 1120 0 0 1 760 420 M0 330 A800 800 0 0 1 420 440"/></svg></div>{% endif %}
   <footer class="pie">
     <span class="legal">{{ legal }}</span>
-    {% if total > 1 %}{% if index == 1 %}<span class="desliza">Desliza &rarr;</span>{% else %}<span class="cuenta">{{ index }}/{{ total }}</span>{% endif %}{% endif %}
+    {% if total > 1 %}{% if index == 1 %}<span class="desliza">Desliza <svg class="flecha" viewBox="0 0 27 20" aria-hidden="true"><path d="M2 10H24M15.8 2 24 10l-8.2 8"/></svg></span>{% else %}<span class="cuenta">{{ index }}/{{ total }}</span>{% endif %}{% endif %}
   </footer>
 </div>
 <script>

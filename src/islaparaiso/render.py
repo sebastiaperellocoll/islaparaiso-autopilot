@@ -38,6 +38,7 @@ def rich(text) -> Markup:
         return Markup("")
     s = str(escape(str(text).strip()))
     s = _NBSP.sub("\\1\u00a0\\2", s)
+    s = re.sub(r"(?<=\w)(?:'|&#39;)(?=\w)", "\u2019", s)   # apóstrofo tipográfico: it's → it’s
 
     def repl(m: re.Match) -> str:
         if m.group(1) is not None:

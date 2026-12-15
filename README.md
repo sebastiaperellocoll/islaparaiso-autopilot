@@ -79,6 +79,7 @@ Copia una de `content/posts.yaml` y cámbiale el `id` y los textos:
   formato: carrusel                 # imagen | carrusel | reel
   hashtags: papeles                 # opcional (ver content/hashtags.yaml)
   compartir: "Envíaselo a…"         # opcional: línea 📩 para que la reenvíen
+  compartir_en: "Send it to…"       # opcional: la misma línea, junto al texto en inglés
   desde: "01-11"                    # opcional: ventana MM-DD (cada año) o AAAA-MM-DD (una vez)
   hasta: "01-16"
   borrador: true                    # opcional: se prepara, pero no se programa
