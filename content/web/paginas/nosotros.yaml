@@ -1,0 +1,93 @@
+clave: nosotros
+tema: marca
+dibujo: finca
+opcion: otra
+modificado: 2026-12-15
+es:
+  slug: quienes-somos
+  menu: "Quiénes somos"
+  titulo: "Quiénes somos | Isla Paraíso, agencia inmobiliaria en Inca"
+  descripcion: "Isla Paraíso Properties es una agencia inmobiliaria de Inca que vende, busca y alquila casas en Mallorca y el resto de Baleares, en cuatro idiomas."
+  h1: "Una agencia *de Inca*"
+  entradilla: "Isla Paraíso es una agencia pequeña, con oficina en el centro de Mallorca. Hablas siempre con las mismas personas, de la primera visita a la notaría."
+  cuerpo: |
+    ## Cómo nos gusta trabajar
+
+    - **Con los datos delante.** Cuando te damos un precio te enseñamos con qué lo hemos comparado.
+    - **Contando también lo malo.** Si una casa tiene humedades, una carga o un papel pendiente, lo decimos antes de la visita. A la larga, ahorra tiempo a todos.
+    - **Por escrito.** Encargo, condiciones, honorarios y ofertas quedan por escrito, para que nadie tenga que acordarse de memoria.
+    - **En tu idioma.** Castellano, mallorquín, inglés y alemán.
+
+    ## Dónde trabajamos
+
+    Conocemos sobre todo [Inca](zona:inca) y los pueblos de alrededor, y llevamos casas en [toda Baleares](pag:zonas).
+
+    ## Con quién trabajamos
+
+    Cada operación necesita más gente que nosotros: notaría, gestoría, certificador energético, abogado, banco. Nosotros coordinamos; tú eliges con quién quieres ir.
+en:
+  slug: about-us
+  menu: "About us"
+  titulo: "About Isla Paraíso, estate agency in Inca, Mallorca"
+  descripcion: "Isla Paraíso Properties is an estate agency in Inca that sells, finds and lets homes in Mallorca and the other Balearic Islands, in four languages."
+  h1: "An agency *from Inca*"
+  entradilla: "Isla Paraíso is a small agency with an office in the centre of Mallorca. You deal with the same people from the first viewing to the notary."
+  cuerpo: |
+    ## How we like to work
+
+    - **With the data on the table.** When we give you a price, we show you what we compared it with.
+    - **Telling you the bad bits too.** If a property has damp, a charge or missing paperwork, we say so before the viewing. It saves everyone time.
+    - **In writing.** Instructions, terms, fees and offers are put in writing, so nobody has to rely on memory.
+    - **In your language.** English, German, Spanish and Catalan.
+
+    ## Where we work
+
+    We know [Inca](zona:inca) and the surrounding towns best, and we handle homes [all over the Balearics](pag:zonas).
+
+    ## Who we work with
+
+    Every sale needs more people than us: notary, administrator, energy assessor, lawyer, bank. We coordinate; you choose who you want to use.
+de:
+  slug: ueber-uns
+  menu: "Über uns"
+  titulo: "Über uns | Isla Paraíso, Immobilienagentur in Inca"
+  descripcion: "Isla Paraíso Properties ist eine Immobilienagentur in Inca. Wir verkaufen, suchen und vermieten auf Mallorca und den Balearen, in vier Sprachen."
+  h1: "Eine Agentur *aus Inca*"
+  entradilla: "Isla Paraíso ist eine kleine Agentur mit Büro in der Mitte Mallorcas. Von der ersten Besichtigung bis zum Notar haben Sie dieselben Ansprechpartner."
+  cuerpo: |
+    ## Wie wir gern arbeiten
+
+    - **Mit den Daten auf dem Tisch.** Wenn wir Ihnen einen Preis nennen, zeigen wir, womit wir verglichen haben.
+    - **Auch das Unangenehme sagen.** Feuchtigkeit, Lasten oder fehlende Papiere nennen wir vor der Besichtigung. Das spart allen Zeit.
+    - **Schriftlich.** Auftrag, Bedingungen, Honorar und Angebote halten wir schriftlich fest, damit sich niemand auf sein Gedächtnis verlassen muss.
+    - **In Ihrer Sprache.** Deutsch, Englisch, Spanisch und Katalanisch.
+
+    ## Wo wir arbeiten
+
+    Am besten kennen wir [Inca](zona:inca) und die Orte ringsum, und wir betreuen Immobilien auf [allen Balearen](pag:zonas).
+
+    ## Mit wem wir arbeiten
+
+    Zu jedem Verkauf gehören mehr Leute als wir: Notar, Gestoría, Energieberater, Anwalt, Bank. Wir koordinieren, und Sie entscheiden, mit wem Sie arbeiten möchten.
+ca:
+  slug: qui-som
+  menu: "Qui som"
+  titulo: "Qui som | Isla Paraíso, agència immobiliària a Inca"
+  descripcion: "Isla Paraíso Properties és una agència immobiliària d'Inca que ven, cerca i lloga cases a Mallorca i la resta de les Balears, en quatre idiomes."
+  h1: "Una agència *d'Inca*"
+  entradilla: "Isla Paraíso és una agència petita, amb oficina al centre de Mallorca. Xerres sempre amb les mateixes persones, de la primera visita a la notaria."
+  cuerpo: |
+    ## Com ens agrada fer feina
+
+    - **Amb les dades davant.** Quan et donam un preu t'ensenyam amb què l'hem comparat.
+    - **Contant també el que no està bé.** Si una casa té humitats, una càrrega o un paper pendent, ho deim abans de la visita. A la llarga, estalvia temps a tothom.
+    - **Per escrit.** Encàrrec, condicions, honoraris i ofertes queden per escrit, perquè ningú no se n'hagi de recordar de memòria.
+    - **En el teu idioma.** Mallorquí, castellà, anglès i alemany.
+
+    ## On feim feina
+
+    Coneixem sobretot [Inca](zona:inca) i els pobles del voltant, i duim cases a [totes les Balears](pag:zonas).
+
+    ## Amb qui feim feina
+
+    Cada operació necessita més gent que nosaltres: notaria, gestoria, certificador energètic, advocat, banc. Nosaltres coordinam; tu tries amb qui vols anar.

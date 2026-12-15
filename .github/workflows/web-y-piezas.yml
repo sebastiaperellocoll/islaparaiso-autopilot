@@ -1,12 +1,17 @@
-# Genera la página de enlaces (link en bio) y todas las imágenes y reels, y los publica en GitHub Pages
-# a través de la rama gh-pages. Instagram descarga las piezas desde aquí, así que debe estar desplegado
+# Genera la web (cuatro idiomas), la página de enlaces y todas las imágenes y reels, y los publica en GitHub
+# Pages a través de la rama gh-pages. Instagram descarga las piezas desde aquí, así que debe estar desplegado
 # antes de publicar.
+#
+# Se lanza con cada cambio y, además, cada mañana: si ese día toca publicar un artículo programado
+# (content/articulos/<idioma>/AAAA-MM-DD-…), regenera la web para que aparezca.
 name: Web y piezas (GitHub Pages)
 
 on:
   push:
     branches: [main]
-    paths: ["content/**", "templates/**", "config/**", "brand/**", "site/**", "src/**", "requirements.txt", ".github/workflows/web-y-piezas.yml"]
+    paths: ["content/**", "templates/**", "config/**", "brand/**", "site/**", "src/**", "requirements.txt", ".github/workflows/web-y-piezas.yml", "!content/seo/**"]
+  schedule:
+    - cron: "23 5 * * *"   # UTC: entre las 6 y las 8 de la mañana en Mallorca, según la estación
   workflow_dispatch:
 
 permissions:
@@ -17,7 +22,31 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  mirar:
+    # Con el repositorio en privado la web no se ve: no hace falta regenerarla cada día.
+    if: ${{ github.event_name != 'schedule' || !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      seguir: ${{ steps.hoy.outputs.seguir }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Hay algo que publicar?
+        id: hoy
+        run: |
+          seguir=si
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            seguir=no
+            for d in 0 1; do   # también ayer, por si esa mañana falló
+              f=$(TZ=Europe/Madrid date -d "-$d day" +%F)
+              if compgen -G "content/articulos/*/$f-*.md" > /dev/null; then echo "Toca publicar lo del $f"; seguir=si; fi
+            done
+          fi
+          echo "seguir=$seguir" >> "$GITHUB_OUTPUT"
+
   build:
+    needs: mirar
+    if: needs.mirar.outputs.seguir == 'si'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -52,7 +81,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .render-cache
-          key: piezas-${{ hashFiles('content/**', 'templates/**', 'config/brand.yaml', 'brand/**', 'src/**') }}
+          key: piezas-${{ hashFiles('content/posts.yaml', 'content/clips.yaml', 'templates/**', 'config/brand.yaml', 'brand/**', 'src/islaparaiso/render.py', 'src/islaparaiso/video.py', 'site/web/og.html.j2') }}
           restore-keys: piezas-
 
       # Vídeos reales de fondo para los reels (content/clips.yaml). Si alguno no se descarga,
@@ -89,3 +118,10 @@ jobs:
           git add -A
           git commit -q -m "Web y piezas (${GITHUB_SHA::7})"
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+
+      # Solo hace algo cuando la web ya está en islaparaisoproperties.com. Espera a que GitHub la despliegue.
+      - name: Avisar a Bing de las páginas nuevas
+        continue-on-error: true
+        run: |
+          if [ -f dist/CNAME ]; then sleep 120; fi
+          python -m islaparaiso avisar-buscadores dist

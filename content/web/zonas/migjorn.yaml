@@ -1,0 +1,113 @@
+clave: migjorn
+orden: 8
+isla: mallorca
+dibujo: molino
+modificado: 2026-12-15
+es:
+  slug: sur-de-mallorca
+  nombre: "Sur de Mallorca"
+  resumen: "Llucmajor, Campos, Santanyí, Felanitx y Ses Salines: molinos, Es Trenc y pueblos que han subido deprisa."
+  titulo: "Casas en Santanyí, Campos, Llucmajor y Felanitx"
+  descripcion: "Vender o comprar en el sur de Mallorca: precios en Santanyí, Campos, Llucmajor, Felanitx y Ses Salines, playas protegidas y fincas con papeles en regla."
+  h1: "Vender o comprar *en el sur de Mallorca*"
+  entradilla: "Pueblos de piedra clara, campos con molinos y playas protegidas. De Llucmajor a Palma hay media hora; de Santanyí, casi una."
+  pregunta: "¿Tienes una casa en el sur de Mallorca?"
+  cuerpo: |
+    ## Cinco pueblos, cinco precios
+
+    - **Santanyí:** {precio:Santanyí} el metro cuadrado. Mercado, galerías y calas como las de Mondragó. Mucho comprador alemán y británico.
+    - **Ses Salines**, con la Colònia de Sant Jordi: {precio:Ses Salines}.
+    - **Llucmajor:** {precio:Llucmajor}. Uno de los municipios más grandes de la isla, con urbanizaciones de costa cerca del aeropuerto.
+    - **Campos:** {precio:Campos}. Al lado de Es Trenc y todavía con vida de pueblo agrícola.
+    - **Felanitx**, con Portocolom: {precio:Felanitx}. En el último año, de los que más ha subido en la zona.
+
+    ## Qué mirar
+
+    - **Fincas con casa.** En el sur hay muchas, y no todas tienen licencia para todo lo que se ve. Pide la cédula, la descripción del Registro y un informe del ayuntamiento.
+    - **Pozos y agua.** En verano el agua es un tema serio. Pregunta de dónde sale y con qué permiso.
+    - **Parques naturales.** Es Trenc y Mondragó están protegidos: buen entorno, pero con límites para construir alrededor.
+
+    ## Si vendes
+
+    Muchos compradores miran desde fuera y solo vienen un fin de semana. Un vídeo honesto, un plano y los papeles en inglés o alemán ahorran visitas perdidas.
+en:
+  slug: south-mallorca
+  nombre: "South Mallorca"
+  resumen: "Llucmajor, Campos, Santanyí, Felanitx and Ses Salines: windmills, Es Trenc beach and fast-rising towns."
+  titulo: "Property in Santanyí, Campos and south Mallorca"
+  descripcion: "Buying or selling in the south of Mallorca: asking prices in Santanyí, Campos, Llucmajor, Felanitx and Ses Salines, and what to check in a country home."
+  h1: "Buying or selling *in the south of Mallorca*"
+  entradilla: "Pale stone villages, fields with windmills and protected beaches. Llucmajor is half an hour from Palma; Santanyí, nearly an hour."
+  pregunta: "Do you own a home in the south of Mallorca?"
+  cuerpo: |
+    ## Five towns, five prices
+
+    - **Santanyí:** {precio:Santanyí} per square metre. Market, galleries and coves such as Mondragó. Popular with German and British buyers.
+    - **Ses Salines**, with Colònia de Sant Jordi: {precio:Ses Salines}.
+    - **Llucmajor:** {precio:Llucmajor}. One of the largest municipalities on the island, with coastal estates near the airport.
+    - **Campos:** {precio:Campos}. Next to Es Trenc beach and still a farming town.
+    - **Felanitx**, with Portocolom: {precio:Felanitx}. One of the sharpest rises in the area over the past year.
+
+    ## What to check
+
+    - **Country homes.** There are many in the south, and not all have a licence for everything you can see. Ask for the habitation certificate, the registry description and a report from the town hall.
+    - **Wells and water.** In summer, water is a serious matter. Ask where it comes from and under which permit.
+    - **Nature parks.** Es Trenc and Mondragó are protected: a beautiful setting, with limits on building nearby.
+
+    ## If you are selling
+
+    Many buyers look from abroad and only come for a weekend. An honest video, a floor plan and documents in English or German save wasted viewings.
+de:
+  slug: sueden-mallorca
+  nombre: "Süden Mallorcas"
+  resumen: "Llucmajor, Campos, Santanyí, Felanitx und Ses Salines: Windmühlen, Es Trenc und Orte, die schnell teurer wurden."
+  titulo: "Immobilien in Santanyí, Campos und Llucmajor"
+  descripcion: "Kaufen oder verkaufen im Süden Mallorcas: Angebotspreise in Santanyí, Campos, Llucmajor, Felanitx und Ses Salines und was bei Fincas zu prüfen ist."
+  h1: "Kaufen oder verkaufen *im Süden Mallorcas*"
+  entradilla: "Orte aus hellem Stein, Felder mit Windmühlen und geschützte Strände. Von Llucmajor nach Palma ist es eine halbe Stunde, von Santanyí fast eine ganze."
+  pregunta: "Haben Sie eine Immobilie im Süden Mallorcas?"
+  cuerpo: |
+    ## Fünf Orte, fünf Preise
+
+    - **Santanyí:** {precio:Santanyí} pro Quadratmeter. Markt, Galerien und Buchten wie Mondragó. Bei deutschen und britischen Käufern sehr gefragt.
+    - **Ses Salines** mit Colònia de Sant Jordi: {precio:Ses Salines}.
+    - **Llucmajor:** {precio:Llucmajor}. Eine der größten Gemeinden der Insel, mit Küstensiedlungen in Flughafennähe.
+    - **Campos:** {precio:Campos}. Gleich neben Es Trenc und noch immer ein Ort der Landwirtschaft.
+    - **Felanitx** mit Portocolom: {precio:Felanitx}. Im letzten Jahr einer der stärksten Anstiege der Gegend.
+
+    ## Was Sie prüfen sollten
+
+    - **Fincas.** Im Süden gibt es viele, und nicht alles, was dort steht, ist genehmigt. Verlangen Sie Bewohnbarkeitsbescheinigung, Grundbuchbeschreibung und eine Auskunft der Gemeinde.
+    - **Brunnen und Wasser.** Im Sommer ist Wasser ein ernstes Thema. Fragen Sie, woher es kommt und mit welcher Genehmigung.
+    - **Naturparks.** Es Trenc und Mondragó sind geschützt: schöne Umgebung, aber mit Grenzen für neue Bauten.
+
+    ## Wenn Sie verkaufen
+
+    Viele Käufer suchen vom Ausland aus und kommen nur für ein Wochenende. Ein ehrliches Video, ein Grundriss und Unterlagen auf Deutsch oder Englisch ersparen unnötige Termine.
+ca:
+  slug: migjorn-de-mallorca
+  nombre: "Migjorn de Mallorca"
+  resumen: "Llucmajor, Campos, Santanyí, Felanitx i ses Salines: molins, es Trenc i pobles que han pujat aviat."
+  titulo: "Cases a Santanyí, Campos, Llucmajor i Felanitx"
+  descripcion: "Vendre o comprar al migjorn de Mallorca: preus a Santanyí, Campos, Llucmajor, Felanitx i ses Salines, platges protegides i finques amb papers en regla."
+  h1: "Vendre o comprar *al migjorn de Mallorca*"
+  entradilla: "Pobles de pedra clara, camps amb molins i platges protegides. De Llucmajor a Palma hi ha mitja hora; de Santanyí, quasi una."
+  pregunta: "Tens una casa al migjorn de Mallorca?"
+  cuerpo: |
+    ## Cinc pobles, cinc preus
+
+    - **Santanyí:** {precio:Santanyí} el metre quadrat. Mercat, galeries i cales com les de Mondragó. Molt de comprador alemany i britànic.
+    - **Ses Salines**, amb la Colònia de Sant Jordi: {precio:Ses Salines}.
+    - **Llucmajor:** {precio:Llucmajor}. Un dels municipis més grans de l'illa, amb urbanitzacions de costa a prop de l'aeroport.
+    - **Campos:** {precio:Campos}. Al costat d'es Trenc i encara amb vida de poble pagès.
+    - **Felanitx**, amb Portocolom: {precio:Felanitx}. El darrer any, dels que més ha pujat a la zona.
+
+    ## Què s'ha de mirar
+
+    - **Finques amb casa.** N'hi ha moltes, i no totes tenen llicència per a tot el que s'hi veu. Demana la cèdula, la descripció del Registre i un informe de l'ajuntament.
+    - **Pous i aigua.** A l'estiu l'aigua és un tema seriós. Demana d'on surt i amb quin permís.
+    - **Parcs naturals.** Es Trenc i Mondragó estan protegits: bon entorn, però amb límits per construir al voltant.
+
+    ## Si vens
+
+    Molts de compradors miren des de fora i només venen un cap de setmana. Un vídeo honest, un plànol i els papers en anglès o alemany estalvien visites perdudes.

@@ -1,0 +1,18 @@
+# Impuestos de compra en Baleares que usa la calculadora. Comprobado en el BOE el 15-12-2026:
+# Decreto Legislativo 1/2014, arts. 10, 15 y 17 bis y disposición adicional quinta (última actualización, 13-06-2026).
+# Si cambia la norma, se cambia aquí y la calculadora, las casas y los textos que la citan se revisan.
+norma: "Decreto Legislativo 1/2014 de las Illes Balears, arts. 10, 14 quater, 15 y 17 bis"
+url: "https://www.boe.es/buscar/act.php?id=BOE-A-2014-6925"
+itp:
+  tramos: [[400000, 8], [600000, 9], [1000000, 10], [2000000, 12], [null, 13]]   # hasta (€), tipo (%)
+  reducido:
+    habitual: 4          # vivienda habitual
+    joven: 2             # menores de 36 años, primera vivienda
+    base: 270151.20      # el tipo reducido se aplica a esta parte; el resto, al 8 %
+    resto: 8
+    maximo: {mallorca: 331859.70, ibiza: 378211.68}   # valor máximo de la casa para tener tipo reducido
+nueva:
+  iva: 10
+  ajd: 1.5
+  ajd_alto: 2            # desde 1.000.000 €
+  ajd_desde: 1000000

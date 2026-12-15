@@ -1,0 +1,2 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}<div class="tira" style="min-height:60vh"><div class="ancho"><div class="txt"><h1>{{ p.h1|rich }}</h1><p class="lead">La página que buscas no existe o ha cambiado de sitio.<br><span lang="en">This page does not exist or has moved.</span></p><div class="fila"><a class="btn claro" href="{{ u('inicio') }}">{{ t('inicio') }}</a><a class="btn hueco" href="{{ u('venta') }}">{{ t('ver_casas') }}</a></div></div>{{ dibujo('puerta') }}</div></div>{% endblock %}

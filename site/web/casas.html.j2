@@ -1,0 +1,7 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}{% set op = 'venta' if p.clave == 'venta' else 'alquiler' %}{% set cs = w.casas_de(i, op) %}
+<div class="tira"><div class="ancho"><div class="txt">{% include '_migas.html.j2' %}<h1>{{ x.h1|rich }}</h1><p class="lead">{{ x.entradilla }}</p></div>{{ dibujo(p.dibujo) }}</div></div>
+<section><div class="ancho">{% if cs %}<div class="casas {{ 'una' if cs|length == 1 }}">{% for c in cs %}{{ z.casa(c, 2) }}{% endfor %}</div>{% endif %}
+  {% if cs|length < 3 %}<div class="aviso"{% if cs %} style="margin-top:22px"{% endif %}><p class="lead">{{ t('sin_venta') if op == 'venta' else t('sin_alquiler') }}</p><a class="btn" href="{{ wa() }}" rel="noopener">{{ z.wasap() }}{{ t('whatsapp') }}</a></div>{% endif %}</div></section>
+<section class="banda"><div class="ancho columnas"><div><div class="prosa">{{ md(x.cuerpo) }}</div>{% if x.faq %}<div style="margin-top:50px">{{ z.faq(x.faq) }}</div>{% endif %}</div><aside>{{ z.formulario('comprar' if op == 'venta' else 'buscar') }}</aside></div></section>
+{% endblock %}

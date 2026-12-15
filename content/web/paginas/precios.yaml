@@ -1,0 +1,95 @@
+clave: precios
+plantilla: precios
+tema: comprar
+dibujo: lupa
+modificado: 2026-12-15
+es:
+  slug: precio-vivienda-baleares
+  menu: "Precios por municipio"
+  titulo: "Precio de la vivienda en Mallorca y Baleares por municipio"
+  descripcion: "Precio medio del metro cuadrado en casi 50 municipios de Mallorca, Menorca, Ibiza y Formentera, y cuánto ha cambiado en un año. Se actualiza cada mes."
+  h1: "Precio de la vivienda en Baleares, *municipio a municipio*"
+  entradilla: "A cuánto se anuncia el metro cuadrado en cada pueblo y cuánto ha subido o bajado en un año."
+  cuerpo: |
+    ## Precio de anuncio y precio de venta
+
+    La tabla recoge lo que piden los anuncios. Los precios que de verdad se firman los publican los registradores: en el tercer trimestre de 2026, la media de Baleares fue de 4.502 € el metro cuadrado, el dato más alto de su serie. La diferencia entre las dos cifras no es un descuento seguro; también se anuncian casas distintas de las que se venden.
+
+    ## Cómo usar estos datos
+
+    - **Si vendes**, te dicen en qué nivel está tu pueblo. No te dicen cuánto vale tu casa: eso depende de la calle, el estado y los papeles. [Pide una valoración](pag:valoracion).
+    - **Si compras**, te ayudan a comparar. A veces, quince minutos más de coche o de tren cambian lo que puedes pagar.
+    - **En pueblos pequeños**, una o dos casas muy caras mueven la media. Por eso algunas subidas parecen enormes.
+  faq:
+    - p: "¿Cuál es el municipio más caro de Baleares?"
+      r: "Según los anuncios de noviembre de 2026, Formentera, con {precio:Formentera} el metro cuadrado. En Mallorca, Andratx, con {precio:Andratx}."
+    - p: "¿Dónde es más barato comprar en Mallorca?"
+      r: "Entre los municipios con datos, Petra ({precio:Petra} el metro cuadrado) y Muro ({precio:Muro}). En el centro de la isla están casi todos los precios más bajos."
+    - p: "¿Van a bajar los precios?"
+      r: "Nadie lo sabe. Lo que sí se ve es que suben menos que hace un año y que se firman menos compraventas. Lo seguimos en [noticias](pag:noticias)."
+en:
+  slug: property-prices-balearics
+  menu: "Prices by town"
+  titulo: "Property prices in Mallorca and the Balearics by town"
+  descripcion: "Average price per square metre in almost 50 towns in Mallorca, Menorca, Ibiza and Formentera, and how it has changed in a year. Updated every month."
+  h1: "Property prices in the Balearics, *town by town*"
+  entradilla: "What a square metre is advertised for in each town, and how much that has changed in a year."
+  cuerpo: |
+    ## Asking price and sale price
+
+    The table shows what sellers are asking for. The prices actually signed are published by the Spanish land registrars: in the third quarter of 2026 the Balearic average was €4,502 per square metre, the highest on record. The gap between the two figures is not a guaranteed discount, because the homes advertised are not the same as those sold.
+
+    ## How to use these figures
+
+    - **If you are selling**, they show where your town stands. They do not tell you what your home is worth, which depends on the street, the condition and the paperwork. [Ask for a valuation](pag:valoracion).
+    - **If you are buying**, they help you compare. Fifteen more minutes by car or train can change what you can afford.
+    - **In small towns**, one or two very expensive homes move the average. That is why some increases look enormous.
+  faq:
+    - p: "Which is the most expensive town in the Balearics?"
+      r: "Going by adverts from November 2026, Formentera, at {precio:Formentera} per square metre. In Mallorca it is Andratx, at {precio:Andratx}."
+    - p: "Where is it cheapest to buy in Mallorca?"
+      r: "Of the towns with data, Petra ({precio:Petra} per square metre) and Muro ({precio:Muro}). Most of the lowest prices are in the centre of the island."
+de:
+  slug: immobilienpreise-balearen
+  menu: "Preise nach Gemeinden"
+  titulo: "Immobilienpreise auf Mallorca und den Balearen nach Orten"
+  descripcion: "Durchschnittspreis pro Quadratmeter in fast 50 Gemeinden auf Mallorca, Menorca, Ibiza und Formentera und die Veränderung im Jahr. Monatlich aktualisiert."
+  h1: "Immobilienpreise auf den Balearen, *Ort für Ort*"
+  entradilla: "Zu welchem Preis der Quadratmeter in jedem Ort angeboten wird und wie stark er sich in einem Jahr verändert hat."
+  cuerpo: |
+    ## Angebotspreis und Verkaufspreis
+
+    Die Tabelle zeigt, was Verkäufer verlangen. Die tatsächlich beurkundeten Preise veröffentlichen die spanischen Grundbuchämter: Im dritten Quartal 2026 lag der Durchschnitt auf den Balearen bei 4.502 € pro Quadratmeter, dem höchsten Wert der Reihe. Der Abstand zwischen beiden Zahlen ist kein sicherer Rabatt, denn angeboten werden andere Häuser als verkauft.
+
+    ## So nutzen Sie die Zahlen
+
+    - **Wenn Sie verkaufen**, sehen Sie, wo Ihr Ort steht. Was Ihr Haus wert ist, hängt von Straße, Zustand und Unterlagen ab. [Bewertung anfragen](pag:valoracion).
+    - **Wenn Sie kaufen**, können Sie vergleichen. Eine Viertelstunde mehr mit Auto oder Zug kann viel ausmachen.
+    - **In kleinen Orten** verschieben ein oder zwei sehr teure Häuser den Durchschnitt. Deshalb wirken manche Anstiege riesig.
+  faq:
+    - p: "Welcher Ort der Balearen ist am teuersten?"
+      r: "Nach den Anzeigen vom November 2026 Formentera mit {precio:Formentera} pro Quadratmeter. Auf Mallorca ist es Andratx mit {precio:Andratx}."
+    - p: "Wo kauft man auf Mallorca am günstigsten?"
+      r: "Unter den Gemeinden mit Daten in Petra ({precio:Petra} pro Quadratmeter) und Muro ({precio:Muro}). Die meisten niedrigen Preise finden sich in der Inselmitte."
+ca:
+  slug: preu-habitatge-balears
+  menu: "Preus per municipi"
+  titulo: "Preu de l'habitatge a Mallorca i les Balears per municipi"
+  descripcion: "Preu mitjà del metre quadrat a quasi 50 municipis de Mallorca, Menorca, Eivissa i Formentera, i quant ha canviat en un any. S'actualitza cada mes."
+  h1: "Preu de l'habitatge a les Balears, *municipi a municipi*"
+  entradilla: "A quant s'anuncia el metre quadrat a cada poble i quant ha pujat o baixat en un any."
+  cuerpo: |
+    ## Preu d'anunci i preu de venda
+
+    La taula recull el que demanen els anuncis. Els preus que es firmen de veres els publiquen els registradors: el tercer trimestre del 2026, la mitjana de les Balears va ser de 4.502 € el metre quadrat, la dada més alta de la seva sèrie. La diferència entre les dues xifres no és un descompte segur; també s'anuncien cases diferents de les que es venen.
+
+    ## Com emprar aquestes dades
+
+    - **Si vens**, et diuen a quin nivell està el teu poble. No et diuen quant val ca teva: això depèn del carrer, l'estat i els papers. [Demana una valoració](pag:valoracion).
+    - **Si compres**, t'ajuden a comparar. De vegades, un quart d'hora més de cotxe o de tren canvia el que pots pagar.
+    - **En pobles petits**, una o dues cases molt cares mouen la mitjana. Per això algunes pujades semblen enormes.
+  faq:
+    - p: "Quin és el municipi més car de les Balears?"
+      r: "Segons els anuncis de novembre de 2026, Formentera, amb {precio:Formentera} el metre quadrat. A Mallorca, Andratx, amb {precio:Andratx}."
+    - p: "On és més barat comprar a Mallorca?"
+      r: "Entre els municipis amb dades, Petra ({precio:Petra} el metre quadrat) i Muro ({precio:Muro}). Al centre de l'illa hi ha quasi tots els preus més baixos."

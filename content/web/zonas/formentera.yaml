@@ -1,0 +1,113 @@
+clave: formentera
+orden: 11
+isla: formentera
+dibujo: cala
+modificado: 2026-12-15
+es:
+  slug: formentera
+  nombre: "Formentera"
+  resumen: "Un solo municipio, muy pocas casas en venta y el metro cuadrado más caro de Baleares."
+  titulo: "Comprar o vender casa en Formentera: guía y precios"
+  descripcion: "Precio de la vivienda en Formentera, por qué hay tan pocas casas en venta, qué impuestos se pagan y qué comprobar antes de dar una señal."
+  h1: "Vender o comprar casa *en Formentera*"
+  entradilla: "Una isla pequeña, sin aeropuerto y con muy poca vivienda a la venta. Por eso es el sitio más caro de Baleares."
+  cuerpo: |
+    ## El precio
+
+    La media de los anuncios es de {precio:Formentera} el metro cuadrado. Con tan pocas casas, cada una pesa mucho en esa cifra, así que sirve para hacerse una idea y poco más.
+
+    ## Qué mirar
+
+    - **El suelo.** Casi toda la isla es rústica o protegida. Lo primero es saber si la casa es legal y si se puede ampliar.
+    - **El agua, la luz y los residuos.** Pregunta cómo funciona cada cosa en la casa concreta.
+    - **El barco.** Todo llega en ferri desde Ibiza, también los obreros y los materiales. Las reformas cuestan más y tardan más.
+    - **Los impuestos.** A partir de 400.000 € el tipo sube por tramos. Está todo en la [calculadora](pag:calculadora).
+
+    ## Si vendes
+
+    Hay menos compradores, pero vienen de muchos países. Aquí valen más unas buenas fotos, los papeles en varios idiomas y un precio que se pueda explicar que un anuncio en veinte portales.
+
+    ## Cómo trabajamos en Formentera
+
+    Nuestra oficina está en Inca, en Mallorca. Cuéntanos tu caso y te decimos cómo lo haríamos y si podemos ayudarte bien desde aquí.
+en:
+  slug: formentera
+  nombre: "Formentera"
+  resumen: "One municipality, very few homes for sale and the most expensive square metre in the Balearics."
+  titulo: "Buying or selling property in Formentera: a guide"
+  descripcion: "Property prices in Formentera, why so few homes are for sale, which taxes you pay and what to check before paying a deposit on the island."
+  h1: "Buying or selling a home *in Formentera*"
+  entradilla: "A small island with no airport and very few homes on the market. That is why it is the most expensive place in the Balearics."
+  cuerpo: |
+    ## The price
+
+    The average asking price is {precio:Formentera} per square metre. With so few homes for sale, each one weighs heavily in that figure, so treat it as a rough idea and no more.
+
+    ## What to check
+
+    - **The land.** Most of the island is rural or protected. Find out first whether the house is legal and whether it can be extended.
+    - **Water, power and waste.** Ask how each of them works in that particular house.
+    - **The ferry.** Everything arrives by boat from Ibiza, including builders and materials. Renovations cost more and take longer.
+    - **Taxes.** Above €400,000 the rate rises in bands. It is all in the [calculator](pag:calculadora).
+
+    ## If you are selling
+
+    There are fewer buyers, but they come from many countries. Good photos, paperwork in several languages and a price you can explain are worth more here than an advert on twenty portals.
+
+    ## How we work in Formentera
+
+    Our office is in Inca, in Mallorca. Tell us your case and we will tell you how we would go about it and whether we can help you properly from here.
+de:
+  slug: formentera
+  nombre: "Formentera"
+  resumen: "Eine einzige Gemeinde, sehr wenige Angebote und der teuerste Quadratmeter der Balearen."
+  titulo: "Immobilien auf Formentera kaufen oder verkaufen"
+  descripcion: "Immobilienpreise auf Formentera, warum so wenig angeboten wird, welche Steuern anfallen und was man vor der Anzahlung auf der Insel prüfen sollte."
+  h1: "Kaufen oder verkaufen *auf Formentera*"
+  entradilla: "Eine kleine Insel ohne Flughafen und mit sehr wenigen Angeboten. Deshalb ist sie der teuerste Ort der Balearen."
+  cuerpo: |
+    ## Der Preis
+
+    Der durchschnittliche Angebotspreis liegt bei {precio:Formentera} pro Quadratmeter. Bei so wenigen Häusern fällt jedes einzelne stark ins Gewicht, die Zahl ist also nur eine grobe Orientierung.
+
+    ## Was Sie prüfen sollten
+
+    - **Der Boden.** Der größte Teil der Insel ist ländlich oder geschützt. Klären Sie zuerst, ob das Haus legal ist und ob es erweitert werden darf.
+    - **Wasser, Strom und Abwasser.** Fragen Sie, wie das in genau diesem Haus funktioniert.
+    - **Die Fähre.** Alles kommt per Schiff aus Ibiza, auch Handwerker und Material. Umbauten kosten mehr und dauern länger.
+    - **Die Steuern.** Über 400.000 € steigt der Satz in Stufen. Alles dazu im [Steuerrechner](pag:calculadora).
+
+    ## Wenn Sie verkaufen
+
+    Es gibt weniger Käufer, aber sie kommen aus vielen Ländern. Gute Fotos, Unterlagen in mehreren Sprachen und ein nachvollziehbarer Preis zählen hier mehr als Anzeigen auf zwanzig Portalen.
+
+    ## Wie wir auf Formentera arbeiten
+
+    Unser Büro ist in Inca auf Mallorca. Schildern Sie uns Ihren Fall, und wir sagen Ihnen, wie wir vorgehen würden und ob wir Ihnen von hier aus gut helfen können.
+ca:
+  slug: formentera
+  nombre: "Formentera"
+  resumen: "Un sol municipi, molt poques cases en venda i el metre quadrat més car de les Balears."
+  titulo: "Comprar o vendre casa a Formentera: guia i preus"
+  descripcion: "Preu de l'habitatge a Formentera, per què hi ha tan poques cases en venda, quins imposts es paguen i què s'ha de comprovar abans de donar res."
+  h1: "Vendre o comprar casa *a Formentera*"
+  entradilla: "Una illa petita, sense aeroport i amb molt poc habitatge en venda. Per això és el lloc més car de les Balears."
+  cuerpo: |
+    ## El preu
+
+    La mitjana dels anuncis és de {precio:Formentera} el metre quadrat. Amb tan poques cases, cada una pesa molt en aquesta xifra: serveix per fer-se'n una idea i poc més.
+
+    ## Què s'ha de mirar
+
+    - **El sòl.** Quasi tota l'illa és rústica o protegida. El primer és saber si la casa és legal i si es pot ampliar.
+    - **L'aigua, la llum i els residus.** Demana com funciona cada cosa a la casa concreta.
+    - **El vaixell.** Tot arriba amb ferri des d'Eivissa, també els picapedrers i els materials. Les reformes costen més i duren més.
+    - **Els imposts.** A partir de 400.000 € el tipus puja per trams. Ho tens tot a la [calculadora](pag:calculadora).
+
+    ## Si vens
+
+    Hi ha menys compradors, però venen de molts de països. Aquí valen més unes bones fotos, els papers en diversos idiomes i un preu que es pugui explicar que un anunci a vint portals.
+
+    ## Com feim feina a Formentera
+
+    La nostra oficina és a Inca, a Mallorca. Conta'ns el teu cas i et deim com ho faríem i si et podem ajudar bé des d'aquí.

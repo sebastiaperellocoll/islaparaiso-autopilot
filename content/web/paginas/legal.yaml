@@ -1,0 +1,108 @@
+clave: legal
+plantilla: legal
+tema: marca
+modificado: 2026-12-15
+es:
+  slug: aviso-legal
+  menu: "Aviso legal"
+  titulo: "Aviso legal | Isla Paraíso Properties"
+  descripcion: "Datos del titular de la web de Isla Paraíso Properties, condiciones de uso y qué valor tiene la información que publicamos en ella."
+  h1: "Aviso legal"
+  cuerpo: |
+    ## Quién está detrás de esta web
+
+    Titular: {titular}{nif}. Nombre comercial: Isla Paraíso Properties.
+    Dirección: {domicilio}. Correo: {email}. Teléfono: {telefono}.
+
+    ## Qué valor tiene la información
+
+    Los precios, superficies y características de las casas son orientativos y pueden cambiar o contener errores. No son una oferta en firme: las condiciones de cada operación son las que se firman en el contrato. Los gastos e impuestos de la compra no están incluidos en el precio, salvo que se diga.
+
+    Las noticias, las guías y la calculadora son información general a la fecha que llevan. No sustituyen el consejo de un abogado, un gestor o un asesor fiscal.
+
+    ## Uso de los contenidos
+
+    Los textos, los dibujos y el diseño de la web son de Isla Paraíso Properties, salvo las fotografías de paisaje, que proceden de bancos de imágenes con licencia. Puedes citar nuestras noticias con un enlace a la página.
+
+    ## Enlaces
+
+    Enlazamos a fuentes oficiales y a medios de comunicación. No somos responsables de lo que cambie en esas páginas después de publicar el enlace.
+
+    ## Ley aplicable
+
+    Se aplica la ley española. Si eres consumidor, puedes reclamar ante los tribunales de tu domicilio.
+en:
+  slug: legal-notice
+  menu: "Legal notice"
+  titulo: "Legal notice | Isla Paraíso Properties"
+  descripcion: "Who runs the Isla Paraíso Properties website, the terms of use and how to read the prices, news and calculations published on it."
+  h1: "Legal notice"
+  cuerpo: |
+    ## Who runs this website
+
+    Owner: {titular}{nif}. Trading name: Isla Paraíso Properties.
+    Address: {domicilio}. Email: {email}. Telephone: +34 {telefono}.
+
+    ## How to read the information
+
+    Prices, sizes and property features are indicative and may change or contain errors. They are not a binding offer: the terms of each transaction are those signed in the contract. Purchase costs and taxes are not included in the price unless stated.
+
+    News, guides and the calculator are general information as of their date. They do not replace advice from a lawyer, administrator or tax adviser.
+
+    ## Use of the content
+
+    Texts, drawings and design belong to Isla Paraíso Properties, except for the landscape photographs, which come from licensed image libraries. You may quote our news with a link to the page.
+
+    ## Governing law
+
+    Spanish law applies. If you are a consumer, you can bring a claim before the courts where you live. The Spanish version of this notice prevails.
+de:
+  slug: impressum
+  menu: "Impressum"
+  titulo: "Impressum | Isla Paraíso Properties, Mallorca"
+  descripcion: "Anbieter der Website von Isla Paraíso Properties in Inca, Nutzungsbedingungen und Hinweise zu Preisen, Nachrichten und Berechnungen."
+  h1: "Impressum"
+  cuerpo: |
+    ## Anbieter
+
+    {titular}{nif}. Handelsname: Isla Paraíso Properties.
+    Anschrift: {domicilio}, Spanien. E-Mail: {email}. Telefon: +34 {telefono}.
+
+    ## Zu den Angaben auf dieser Website
+
+    Preise, Flächen und Eigenschaften der Immobilien sind unverbindlich und können sich ändern oder Fehler enthalten. Sie sind kein bindendes Angebot; es gilt, was im Vertrag unterschrieben wird. Kaufnebenkosten und Steuern sind nicht im Preis enthalten, sofern nicht anders angegeben.
+
+    Nachrichten, Ratgeber und Rechner sind allgemeine Informationen zum angegebenen Datum. Sie ersetzen keine Rechts- oder Steuerberatung.
+
+    ## Inhalte
+
+    Texte, Zeichnungen und Gestaltung gehören Isla Paraíso Properties, ausgenommen die Landschaftsfotos, die aus lizenzierten Bilddatenbanken stammen. Sie dürfen unsere Beiträge mit einem Link auf die Seite zitieren.
+
+    ## Anwendbares Recht
+
+    Es gilt spanisches Recht. Als Verbraucher können Sie an Ihrem Wohnort klagen. Maßgeblich ist die spanische Fassung.
+ca:
+  slug: avis-legal
+  menu: "Avís legal"
+  titulo: "Avís legal | Isla Paraíso Properties"
+  descripcion: "Dades del titular de la web d'Isla Paraíso Properties, condicions d'ús i quin valor té la informació que hi publicam."
+  h1: "Avís legal"
+  cuerpo: |
+    ## Qui hi ha darrere aquesta web
+
+    Titular: {titular}{nif}. Nom comercial: Isla Paraíso Properties.
+    Adreça: {domicilio}. Correu: {email}. Telèfon: {telefono}.
+
+    ## Quin valor té la informació
+
+    Els preus, les superfícies i les característiques de les cases són orientatius i poden canviar o contenir errors. No són una oferta en ferm: les condicions de cada operació són les que es firmen en el contracte. Les despeses i els imposts de la compra no estan inclosos en el preu, tret que es digui.
+
+    Les notícies, les guies i la calculadora són informació general a la data que duen. No substitueixen el consell d'un advocat, un gestor o un assessor fiscal.
+
+    ## Ús dels continguts
+
+    Els textos, els dibuixos i el disseny de la web són d'Isla Paraíso Properties, tret de les fotografies de paisatge, que procedeixen de bancs d'imatges amb llicència. Pots citar les nostres notícies amb un enllaç a la pàgina.
+
+    ## Llei aplicable
+
+    S'aplica la llei espanyola. Si ets consumidor, pots reclamar davant els tribunals del teu domicili.

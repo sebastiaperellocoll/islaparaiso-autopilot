@@ -1,0 +1,12 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}
+<div class="tira"><div class="ancho"><div class="txt">{% include '_migas.html.j2' %}<h1 style="font-size:clamp(32px,7.4vw,52px)">{{ a.titulo }}</h1>
+  <p style="margin:16px 0 24px"><b>{{ t('categorias', a.categoria) }}</b> · <time datetime="{{ a.fecha }}">{{ fecha(a.fecha) }}</time> · <span style="white-space:nowrap">{{ a.minutos }} {{ t('minutos') }}</span></p></div>{{ dibujo(p.dibujo) }}</div></div>
+<section style="padding-top:44px"><div class="ancho columnas"><article>
+  <div class="corto"><p>{{ t('en_corto') }}</p><ul>{% for e in a.esencial %}<li>{{ e|rich }}</li>{% endfor %}</ul></div>
+  <div class="prosa" style="margin-top:34px">{{ md(a.cuerpo) }}</div>
+  <div class="prosa chico" style="margin-top:44px"><p><b>{{ t('fuentes') }}</b></p><ul>{% for f in a.fuentes %}<li><a rel="noopener" href="{{ f.url }}">{{ f.nombre }}</a></li>{% endfor %}</ul>
+    <p class="suave">{% if a.actualizado %}{{ t('actualizado') }} {{ fecha(a.actualizado) }}. {% endif %}{{ t('aviso_articulo') }}</p></div>
+</article><aside>{{ z.formulario({'vender':'vender','mercado':'valorar','alquilar':'alquilar','extranjeros':'comprar','comprar':'comprar'}.get(a.categoria, 'otra')) }}</aside></div></section>
+{% set ns = w.tarjetas(i, 3, a.categoria, a.clave) %}{% if ns %}<section class="banda"><div class="ancho"><div class="cabeza"><h2>{{ t('relacionadas') }}</h2></div><div class="notas">{% for n in ns %}{{ z.nota(n) }}{% endfor %}</div></div></section>{% endif %}
+{% endblock %}

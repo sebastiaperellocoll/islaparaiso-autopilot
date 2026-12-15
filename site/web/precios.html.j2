@@ -1,0 +1,11 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}
+<div class="tira"><div class="ancho"><div class="txt">{% include '_migas.html.j2' %}<h1>{{ x.h1|rich }}</h1><p class="lead">{{ x.entradilla }}</p></div>{{ dibujo('lupa') }}</div></div>
+<section><div class="ancho columnas"><div>
+  <div class="ficha-zona" style="padding-top:0"><div><b>{{ num(w.precios.baleares[0]) }} €/m²</b>{{ t('precio_medio') }}, Illes Balears</div><div><b>{{ pct(w.precios.baleares[1], True) }}</b>{{ t('en_un_ano') }}</div></div>
+  <div class="tabla" style="margin-top:34px"><table class="precios"><thead><tr><th>{{ t('municipio') }}</th><th class="n">{{ t('precio_m2') }}</th><th class="n">{{ t('en_un_ano') }}</th></tr></thead>
+  {% for k, q in zonas.items() %}{% set ms = w.municipios(k) %}{% if ms %}<tbody><tr><th colspan="3" scope="colgroup"><a href="{{ u('zona:' ~ k) }}">{{ q[i].nombre }}</a></th></tr>{% for m in ms|sort(attribute='precio', reverse=True) %}<tr><td>{{ m.nombre }}</td><td class="n">{{ num(m.precio) }}</td><td class="n">{{ pct(m.anual, True) if m.anual is not none else '–' }}</td></tr>{% endfor %}</tbody>{% endif %}{% endfor %}</table></div>
+  <p class="chico suave" style="margin-top:20px">{{ t('nota_precios') }} {{ t('fuente') }}: <a rel="noopener" href="{{ w.precios.url }}">{{ w.precios.fuente[i] }}</a>, {{ w.textos.meses[i][w.precios.fecha.month - 1] }} {{ w.precios.fecha.year }}.</p>
+  <div class="prosa" style="margin-top:44px">{{ md(x.cuerpo) }}</div>{% if x.faq %}<div style="margin-top:50px"><h2>{{ t('faq') }}</h2><div style="margin-top:20px">{{ z.faq(x.faq) }}</div></div>{% endif %}
+</div><aside>{{ z.formulario('valorar') }}</aside></div></section>
+{% endblock %}

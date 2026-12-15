@@ -1,0 +1,18 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}{% set ms = w.municipios(p.clave.split(':')[1]) %}
+<div class="tira"><div class="ancho"><div class="txt">
+  {% include '_migas.html.j2' %}
+  <h1>{{ x.h1|rich }}</h1><p class="lead">{{ x.entradilla }}</p>
+  <div class="fila"><a class="btn claro" href="{{ wa() }}" rel="noopener">{{ z.wasap() }}{{ t('whatsapp') }}</a><a class="btn hueco" href="{{ u('valoracion') }}">{{ t('valora') }}</a></div>
+</div>{% if d.foto %}<div class="arco">{{ foto(d.foto, '320px', 'eager') }}</div>{% else %}{{ dibujo(p.dibujo) }}{% endif %}</div></div>
+<section><div class="ancho columnas"><div>
+  <h2>{{ t('precio_medio') }}</h2>
+  <div style="margin:20px 0 14px;--b:var(--t)">{% if ms|length > 1 %}{{ z.barras(ms|sort(attribute='precio', reverse=True), (ms|map(attribute='precio')|max) * 1.02, False) }}{% else %}<div class="ficha-zona" style="padding-top:0"><div><b>{{ num(ms[0].precio) }} €/m²</b>{{ ms[0].nombre }}</div>{% if ms[0].anual is not none %}<div><b>{{ pct(ms[0].anual, True) }}</b>{{ t('en_un_ano') }}</div>{% endif %}</div>{% endif %}</div>
+  <p class="chico suave">{{ t('nota_precios') }} {{ t('fuente') }}: <a rel="noopener" href="{{ w.precios.url }}">{{ w.precios.fuente[i] }}</a>, {{ w.textos.meses[i][w.precios.fecha.month - 1] }} {{ w.precios.fecha.year }}.</p>
+  <div class="prosa" style="margin-top:44px">{{ md(x.cuerpo) }}</div>
+  {% if x.faq %}<div style="margin-top:56px"><h2>{{ t('faq') }}</h2><div style="margin-top:20px">{{ z.faq(x.faq) }}</div></div>{% endif %}
+</div><aside>{{ z.formulario('vender', x.nombre if ms|length == 1 else '', x.pregunta or (t('tienes_casa') ~ ' ' ~ x.nombre ~ '?')) }}</aside></div></section>
+<section class="banda"><div class="ancho"><div class="cabeza"><h2>{{ t('casas_en_zona') }}</h2></div>{% set cs = w.casas_de(i, None, p.clave.split(':')[1]) %}
+  {% if cs %}<div class="casas {{ 'una' if cs|length == 1 }}">{% for c in cs %}{{ z.casa(c) }}{% endfor %}</div>{% else %}<div class="aviso"><p>{{ t('sin_casas_zona') }}</p><a class="btn" href="#contacto">{{ t('form_titulo') }} {{ z.flecha() }}</a></div>{% endif %}
+  <h3 style="margin:44px 0 12px">{{ t('otras_zonas') }}</h3><div class="zonas" style="display:block"><ul>{% for k, q in zonas.items() if 'zona:' ~ k != p.clave %}<li><a class="etiqueta" href="{{ u('zona:' ~ k) }}">{{ q[i].nombre }}</a></li>{% endfor %}</ul></div></div></section>
+{% endblock %}

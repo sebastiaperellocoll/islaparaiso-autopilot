@@ -1,0 +1,192 @@
+clave: extranjeros
+tema: extranjeros
+dibujo: maleta
+opcion: comprar
+categoria: extranjeros
+modificado: 2026-12-15
+es:
+  slug: comprar-casa-mallorca-extranjeros
+  menu: "Comprar desde fuera"
+  titulo: "Comprar casa en Mallorca si vives fuera de España"
+  descripcion: "Comprar en Mallorca sin vivir en España: NIE, cuenta bancaria, impuestos, pasos en la notaría y lo que se paga cada año. Te atendemos en cuatro idiomas."
+  h1: "Comprar en Mallorca *si vives fuera*"
+  entradilla: "Se puede comprar en Baleares sin ser residente ni tener nacionalidad española. Hacen falta un número, una cuenta y alguien que esté aquí cuando tú no estás."
+  boton2: {a: calculadora, texto: "Calcular el impuesto"}
+  cuerpo: |
+    ## Lo que necesitas antes de empezar
+
+    - **NIE.** Es el número de identificación para extranjeros. Sin él no se puede firmar en la notaría ni pagar impuestos. Se pide en el consulado español de tu país o en la policía, en España.
+    - **Cuenta en un banco español.** Para el pago, los recibos y la hipoteca, si la hay.
+    - **Un abogado o gestor independiente.** No es obligatorio, pero lo recomendamos.
+
+    ## Cuánto cuesta comprar
+
+    En una casa de segunda mano pagas el impuesto de transmisiones por tramos: 8 % hasta 400.000 €, 9 % hasta 600.000 €, 10 % hasta un millón, 12 % hasta dos millones y 13 % a partir de ahí. Es igual para residentes y no residentes. En una casa de 750.000 € son 65.000 €.
+
+    En obra nueva pagas el 10 % de IVA y un 1,5 % de actos jurídicos documentados (2 % desde un millón). Suma además notaría, Registro y gestoría.
+
+    ## Lo que se paga cada año
+
+    - **IBI**, el impuesto del ayuntamiento.
+    - **Impuesto de no residentes**, aunque la casa no esté alquilada. Se declara una vez al año, con el modelo 210.
+    - **Comunidad, basura, seguro y suministros.**
+
+    ## ¿Y el impuesto del 100 % para extracomunitarios?
+
+    No existe. El Gobierno lo anunció en enero de 2025, pero nunca llegó a votarse. Lo que sí terminó, en abril de 2025, fue la *golden visa*: comprar una casa ya no da derecho a residir en España.
+
+    ## Cómo trabajamos contigo a distancia
+
+    Visitamos la casa, te mandamos un vídeo sin trucos y te contamos también lo malo. Pedimos la nota simple, coordinamos con tu abogado y, si no puedes venir, se firma con un poder notarial.
+  faq:
+    - p: "¿Puedo pedir una hipoteca sin vivir en España?"
+      r: "Sí. Los bancos españoles suelen prestar a no residentes entre el 60 % y el 70 % del valor, y piden los ingresos y las deudas de tu país traducidos."
+    - p: "¿Tengo que viajar para firmar?"
+      r: "No es imprescindible. Puedes dar un poder notarial a una persona de confianza o a tu abogado."
+    - p: "¿Puedo alquilarla a turistas cuando no esté?"
+      r: "Solo con licencia turística, y en Baleares es muy difícil conseguir una nueva. No compres contando con ese ingreso."
+en:
+  slug: buying-from-abroad
+  menu: "Buying from abroad"
+  titulo: "Buying property in Mallorca as a foreigner: NIE, taxes, steps"
+  descripcion: "How to buy property in Mallorca from the UK or anywhere abroad: NIE, bank account, purchase tax bands, notary, yearly costs and the 100% tax that never was."
+  h1: "Buying in Mallorca *from abroad*"
+  entradilla: "You do not have to be a resident or a Spanish citizen to buy in the Balearics. You need a number, a bank account and someone who is here when you are not."
+  boton2: {a: calculadora, texto: "Calculate the tax"}
+  cuerpo: |
+    ## What you need before you start
+
+    - **A NIE.** This is the identification number for foreigners. Without it you cannot sign at the notary or pay taxes. You apply at the Spanish consulate in your country or with the police in Spain.
+    - **A Spanish bank account.** For the payment, the bills and the mortgage, if there is one.
+    - **An independent lawyer.** Not compulsory, but we recommend it.
+
+    ## What it costs to buy
+
+    For a resale home you pay transfer tax (ITP) in bands. Residents and non-residents pay the same:
+
+    | Part of the price | Rate |
+    |---|---|
+    | Up to €400,000 | 8% |
+    | €400,000 to €600,000 | 9% |
+    | €600,000 to €1,000,000 | 10% |
+    | €1,000,000 to €2,000,000 | 12% |
+    | Above €2,000,000 | 13% |
+
+    A home at €750,000 means €65,000 in tax. For a new build you pay 10% VAT plus 1.5% stamp duty (2% from a million). Add the notary, land registry, admin and your lawyer.
+
+    ## What you pay every year
+
+    - **IBI**, the council tax.
+    - **Non-resident income tax**, even if the home is not let. You declare it once a year on form 210.
+    - **Community fees, rubbish collection, insurance and utilities.**
+
+    ## The 100% tax for non-EU buyers
+
+    It does not exist. The Spanish government announced it in January 2025, but it was never put to a vote and [it lapsed when parliament was dissolved](art:impuesto-100-extranjeros). What did end, in April 2025, was the golden visa: buying a home no longer gives you the right to live in Spain.
+
+    If you are not an EU citizen and want to buy rural land, you may need a military authorisation. It is a formality, but it takes time, so we check it at the start.
+
+    ## How we work with you at a distance
+
+    We visit the property, send you an honest video and tell you what is wrong with it too. We order the land registry extract, coordinate with your lawyer and, if you cannot travel, the signing is done with a power of attorney.
+  faq:
+    - p: "Can British citizens still buy after Brexit?"
+      r: "Yes. What changed is how long you can stay without a visa: 90 days in any 180. Buying a home does not extend that."
+    - p: "Can I get a Spanish mortgage?"
+      r: "Yes. Spanish banks usually lend non-residents 60% to 70% of the value and ask for proof of income and debts in your country."
+    - p: "Do I have to travel to sign?"
+      r: "Not necessarily. You can grant a power of attorney to your lawyer or someone you trust."
+    - p: "Can I rent it to tourists when I am away?"
+      r: "Only with a tourist licence, and in the Balearics new ones are very hard to get. Do not buy counting on that income."
+de:
+  slug: kaufen-aus-dem-ausland
+  menu: "Kaufen aus dem Ausland"
+  titulo: "Als Deutscher auf Mallorca kaufen: NIE, Steuern, Ablauf"
+  descripcion: "Immobilienkauf auf Mallorca aus Deutschland, Österreich oder der Schweiz: NIE, Bankkonto, Grunderwerbsteuer nach Stufen, Notar und jährliche Kosten."
+  h1: "Auf Mallorca kaufen, *wenn Sie im Ausland leben*"
+  entradilla: "Sie müssen weder in Spanien wohnen noch Spanier sein, um auf den Balearen zu kaufen. Sie brauchen eine Nummer, ein Konto und jemanden, der hier ist, wenn Sie es nicht sind."
+  boton2: {a: calculadora, texto: "Steuer berechnen"}
+  cuerpo: |
+    ## Was Sie vorher brauchen
+
+    - **Die NIE.** Das ist die Identifikationsnummer für Ausländer. Ohne sie können Sie weder beim Notar unterschreiben noch Steuern zahlen. Sie beantragen sie beim spanischen Konsulat in Ihrem Land oder bei der Polizei in Spanien.
+    - **Ein spanisches Bankkonto.** Für die Zahlung, die laufenden Kosten und gegebenenfalls die Hypothek.
+    - **Einen unabhängigen Anwalt.** Nicht vorgeschrieben, aber empfehlenswert.
+
+    ## Was der Kauf kostet
+
+    Bei einer Bestandsimmobilie zahlen Sie die Grunderwerbsteuer (ITP) in Stufen. Für Ansässige und Nichtansässige gilt dasselbe:
+
+    | Teil des Kaufpreises | Satz |
+    |---|---|
+    | bis 400.000 € | 8 % |
+    | 400.000 bis 600.000 € | 9 % |
+    | 600.000 bis 1.000.000 € | 10 % |
+    | 1.000.000 bis 2.000.000 € | 12 % |
+    | über 2.000.000 € | 13 % |
+
+    Bei einem Haus für 750.000 € sind das 65.000 € Steuer. Beim Neubau zahlen Sie 10 % Mehrwertsteuer plus 1,5 % Beurkundungssteuer (2 % ab einer Million). Hinzu kommen Notar, Grundbuch, Abwicklung und Ihr Anwalt.
+
+    ## Was jedes Jahr anfällt
+
+    - **IBI**, die Grundsteuer der Gemeinde.
+    - **Einkommensteuer für Nichtresidenten**, auch wenn das Haus nicht vermietet ist. Sie wird einmal im Jahr mit dem Formular 210 erklärt.
+    - **Gemeinschaftskosten, Müll, Versicherung und Nebenkosten.**
+
+    ## Viele Käufer kommen aus Deutschland
+
+    Im dritten Quartal 2026 ging mehr als ein Drittel der Käufe auf den Balearen an Ausländer, und unter ihnen stellten die Deutschen mit 39,1 % die größte Gruppe. Das zeigen die [Zahlen der Grundbuchämter](art:compradores-extranjeros-baleares).
+
+    ## So arbeiten wir aus der Ferne mit Ihnen
+
+    Wir besichtigen die Immobilie, schicken Ihnen ein ehrliches Video und sagen Ihnen auch, was nicht gut ist. Wir holen den Grundbuchauszug ein, stimmen uns mit Ihrem Anwalt ab, und wenn Sie nicht reisen können, wird mit notarieller Vollmacht unterschrieben.
+  faq:
+    - p: "Bekomme ich eine spanische Hypothek?"
+      r: "Ja. Spanische Banken finanzieren Nichtresidenten meist 60 % bis 70 % des Wertes und verlangen Nachweise über Einkommen und Schulden im Heimatland."
+    - p: "Muss ich zur Unterschrift anreisen?"
+      r: "Nicht unbedingt. Sie können Ihrem Anwalt oder einer Vertrauensperson eine notarielle Vollmacht erteilen."
+    - p: "Darf ich an Feriengäste vermieten?"
+      r: "Nur mit touristischer Lizenz, und neue sind auf den Balearen sehr schwer zu bekommen. Planen Sie den Kauf nicht mit diesen Einnahmen."
+    - p: "Gilt der angekündigte Steuersatz von 100 %?"
+      r: "Nein. Er wurde im Januar 2025 für Käufer von außerhalb der EU angekündigt und nie beschlossen. EU-Bürger hätte er ohnehin nicht betroffen."
+ca:
+  slug: comprar-des-de-fora
+  menu: "Comprar des de fora"
+  titulo: "Comprar casa a Mallorca si vius fora d'Espanya"
+  descripcion: "Comprar a Mallorca sense viure a Espanya: NIE, compte bancari, imposts, passes a la notaria i el que es paga cada any. T'atenem en quatre idiomes."
+  h1: "Comprar a Mallorca *si vius fora*"
+  entradilla: "Es pot comprar a les Balears sense ser resident ni tenir nacionalitat espanyola. Fan falta un número, un compte i qualcú que sigui aquí quan tu no hi ets."
+  boton2: {a: calculadora, texto: "Calcular l'impost"}
+  cuerpo: |
+    ## El que necessites abans de començar
+
+    - **NIE.** És el número d'identificació per a estrangers. Sense ell no es pot firmar a la notaria ni pagar imposts. Es demana al consolat espanyol del teu país o a la policia, a Espanya.
+    - **Compte en un banc espanyol.** Per al pagament, els rebuts i la hipoteca, si n'hi ha.
+    - **Un advocat o gestor independent.** No és obligatori, però ho recomanam.
+
+    ## Quant costa comprar
+
+    En una casa de segona mà pagues l'impost de transmissions per trams: 8 % fins a 400.000 €, 9 % fins a 600.000 €, 10 % fins a un milió, 12 % fins a dos milions i 13 % a partir d'aquí. És igual per a residents i no residents. En una casa de 750.000 € són 65.000 €.
+
+    En obra nova pagues el 10 % d'IVA i un 1,5 % d'actes jurídics documentats (2 % a partir d'un milió). Suma-hi notaria, Registre i gestoria.
+
+    ## El que es paga cada any
+
+    - **IBI**, l'impost de l'ajuntament.
+    - **Impost de no residents**, encara que la casa no estigui llogada. Es declara un pic l'any, amb el model 210.
+    - **Comunitat, fems, assegurança i subministraments.**
+
+    ## I l'impost del 100 % per a extracomunitaris?
+
+    No existeix. El Govern espanyol el va anunciar el gener del 2025, però mai no es va arribar a votar. El que sí que va acabar, l'abril del 2025, va ser la *golden visa*: comprar una casa ja no dona dret a residir a Espanya.
+
+    ## Com feim feina amb tu a distància
+
+    Visitam la casa, t'enviam un vídeo sense trampes i et contam també el que no està bé. Demanam la nota simple, ens coordinam amb el teu advocat i, si no pots venir, es firma amb un poder notarial.
+  faq:
+    - p: "Puc demanar una hipoteca sense viure a Espanya?"
+      r: "Sí. Els bancs espanyols solen deixar als no residents entre el 60 % i el 70 % del valor, i demanen els ingressos i els deutes del teu país."
+    - p: "He de viatjar per firmar?"
+      r: "No és imprescindible. Pots donar un poder notarial a una persona de confiança o al teu advocat."
+    - p: "La puc llogar a turistes quan no hi sigui?"
+      r: "Només amb llicència turística, i a les Balears és molt difícil aconseguir-ne una de nova. No compris comptant amb aquests ingressos."

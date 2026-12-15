@@ -3,7 +3,7 @@ on:
   pull_request:
   push:
     branches: [main]
-    paths: ["src/**", "tests/**", "content/**", "config/**", "templates/**"]
+    paths: ["src/**", "tests/**", "content/**", "config/**", "templates/**", "site/**"]
 jobs:
   pruebas:
     runs-on: ubuntu-latest

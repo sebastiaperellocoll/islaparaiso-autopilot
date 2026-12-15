@@ -1,0 +1,15 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}{% set mensaje = t('msg_casa') ~ sin_marcas(p.h1) ~ ' (' ~ origen ~ p.ruta ~ ')' %}
+<section style="padding-top:26px"><div class="ancho">{% include '_migas.html.j2' %}
+  {% if c.fotos %}<div class="galeria" style="margin-top:18px">{% for f in c.fotos %}<img src="{{ base }}/fotos/casas/{{ f }}.jpg" alt="{{ c.tx.alt }}" width="1200" height="800"{% if not loop.first %} loading="lazy"{% endif %}>{% endfor %}</div>{% endif %}
+  <div class="columnas" style="margin-top:34px"><div>
+    <p class="cat" style="font-weight:700;color:var(--t)">{{ t('prop_venta') if c.operacion == 'venta' else t('prop_alquiler') }} · {{ c.municipio }}</p>
+    <h1 style="margin:8px 0 14px">{{ p.h1|rich }}</h1><p class="total" style="font-size:clamp(40px,10vw,64px)">{{ c.dinero }}</p>{{ z.datos_casa(c) }}
+    <div class="prosa" style="margin-top:30px">{{ md(c.tx.cuerpo) }}</div>
+    <div class="tabla" style="margin-top:30px"><table><tbody>
+      {% if c.impuesto %}<tr><th scope="row">{{ t('prop_impuesto') }}</th><td class="n"><a href="{{ u('calculadora') }}">{{ c.impuesto }}</a></td></tr>{% endif %}
+      <tr><th scope="row">{{ t('prop_energia') }}</th><td class="n">{{ c.energia or t('prop_consulta') }}</td></tr><tr><th scope="row">{{ t('prop_ref') }}</th><td class="n">{{ c.ref }}</td></tr></tbody></table></div>
+    {% if c.operacion == 'venta' %}<p class="chico suave" style="margin-top:14px">{{ t('prop_gastos') }}</p>{% endif %}
+  </div><aside><div class="hoja"><h2>{{ t('prop_visita') }}</h2><p class="suave" style="margin-top:6px">{{ t('form_texto') }}</p><a class="btn" href="{{ wa(mensaje) }}" rel="noopener">{{ z.wasap() }}WhatsApp</a><a class="btn linea" style="margin-top:12px" href="tel:{{ empresa.telefono_e164 }}">{{ t('llamar') }}</a><a class="otro" style="text-align:center" href="mailto:{{ empresa.email }}?subject={{ (c.ref ~ ' ' ~ sin_marcas(p.h1))|urlencode }}">{{ t('prop_info') }}</a></div></aside></div>
+</div></section>
+{% endblock %}

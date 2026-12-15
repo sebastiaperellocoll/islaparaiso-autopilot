@@ -1,0 +1,59 @@
+{% macro flecha() %}<svg class="fl" viewBox="0 0 26 18" aria-hidden="true"><path d="M2 9h22M17 2l7 7-7 7"/></svg>{% endmacro %}
+{% macro wasap() %}<svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.800Zm-3.400 4.100c-.2 0-.5.1-.7.4-.3.300-.9.900-.9 2.100s.9 2.500 1 2.600c.1.200 1.800 2.800 4.400 3.900 2.200.9 2.600.7 3.100.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3l-1.800-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.100-.4-2.100-1.300-.8-.7-1.300-1.500-1.400-1.800-.2-.2 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5Z"/></svg>{% endmacro %}
+
+{% macro formulario(opcion="vender", municipio="", titulo=None, nivel=2) %}
+<form class="hoja" id="contacto" data-wa="{{ empresa.whatsapp_e164|replace('+','') }}" data-email="{{ empresa.email }}" data-asunto="{{ t('asunto') }}"
+  data-hola="{{ t('msg_hola') }}" data-quiero="{{ t('msg_quiero') }}" data-zona="{{ t('msg_en') }}" data-web="{{ t('msg_web') }}" novalidate>
+  <h{{ nivel }}>{{ titulo or t('form_titulo') }}</h{{ nivel }}>
+  <p class="suave">{{ t('form_texto') }}</p>
+  <div class="campo"><label for="f-nec">{{ t('form_necesito') }}</label>
+    <select id="f-nec" name="necesito">{% for k in ('vender','valorar','comprar','alquilar','buscar','otra') %}<option{% if k == opcion %} selected{% endif %}>{{ t('form_opciones', k) }}</option>{% endfor %}</select></div>
+  <div class="campo"><label for="f-mun">{{ t('form_municipio') }}</label><input id="f-mun" name="municipio" list="l-mun" value="{{ municipio }}" autocomplete="address-level2" maxlength="60">
+    <datalist id="l-mun">{% for m in w.municipios() %}<option value="{{ m.nombre }}">{% endfor %}</datalist></div>
+  <div class="campo"><label for="f-nom">{{ t('form_nombre') }}</label><input id="f-nom" name="nombre" autocomplete="given-name" maxlength="60" required><p class="error" role="alert" hidden>{{ t('form_error') }}</p></div>
+  <div class="campo"><label for="f-men">{{ t('form_mensaje') }}</label><textarea id="f-men" name="mensaje" rows="3" maxlength="500" placeholder="{{ t('form_ejemplo') }}"></textarea></div>
+  <button class="btn" type="submit">{{ wasap() }}{{ t('form_enviar') }}</button>
+  <button class="otro" type="button" data-correo>{{ t('form_por_correo') }}</button>
+  <p class="nota-pie">{{ t('form_nota') }} <a href="{{ u('privacidad') }}">{{ t('form_privacidad') }}</a></p>
+</form>
+{% endmacro %}
+
+{% macro nota(n, nivel=3) %}
+<a class="nota" href="{{ n.url }}" style="--c:{{ temas[n.tema].color }};--s:{{ temas[n.tema].suave }};--k:{{ temas[n.tema].copa }}">
+  <span class="top">{{ dibujo(n.dibujo) }}</span>
+  <span class="cos"><span class="cat">{{ n.categoria }}</span><h{{ nivel }}>{{ n.a.titulo }}</h{{ nivel }}><time datetime="{{ n.a.fecha }}">{{ n.fecha }}</time></span>
+</a>
+{% endmacro %}
+
+{% macro casa(c, nivel=3) %}
+<a class="casa" href="{{ c.url }}">
+  <span class="img">{% if c.fotos %}<img src="{{ base }}/fotos/casas/{{ c.fotos[0] }}.jpg" alt="{{ c.tx.alt }}" loading="lazy" width="1200" height="800">{% else %}{{ dibujo(c.dibujo or 'casa') }}{% endif %}</span>
+  <span class="datos"><span class="sitio">{{ t('prop_venta') if c.operacion == 'venta' else t('prop_alquiler') }} · {{ c.municipio }}</span>
+  <h{{ nivel }}>{{ c.tx.h1|rich }}</h{{ nivel }}><span>{{ c.tx.resumen }}</span>
+  {{ datos_casa(c) }}
+  <span class="precio" style="display:block">{{ c.dinero }}{% if c.operacion != 'venta' %} <small>{{ t('prop_mes') }}</small>{% endif %}</span><span class="mas">{{ t('saber_mas') }} {{ flecha() }}</span></span>
+</a>
+{% endmacro %}
+
+{% macro datos_casa(c) %}{% set d = [(c.habitaciones, t('prop_hab')), (c.banos, t('prop_banos')), (c.construidos, t('prop_m2')), (c.parcela, t('prop_parcela'))]|selectattr(0)|list %}{% if d %}<span class="ficha">{% for n, x in d %}<span><b>{{ num(n) }}</b> {{ x }}</span>{% endfor %}</span>{% endif %}{% endmacro %}
+
+{% macro faq(lista) %}<div class="faq">{% for f in lista %}<details{% if loop.first %} open{% endif %}><summary>{{ f.p }}</summary><div class="r">{{ md(f.r) }}</div></details>{% endfor %}</div>{% endmacro %}
+
+{% macro barras(lista, tope=10000, enlazar=True) %}<div class="barras">{% for m in lista %}<div class="barra"><span>{% if enlazar %}<a href="{{ u('zona:' ~ m.zona) }}">{{ m.nombre }}</a>{% else %}{{ m.nombre }}{% endif %}</span><i style="width:{{ (m.precio / tope * 100)|round(1) }}%"></i><b>{{ num(m.precio) }} €</b></div>{% endfor %}</div>{% endmacro %}
+
+{% macro calculadora(completa=True, precio=300000) %}{% set f = w.fiscal %}
+<div class="calc {{ 'ancha' if completa }}" data-calc='{{ {"tramos": f.itp.tramos, "habitual": f.itp.reducido.habitual, "joven": f.itp.reducido.joven, "base": f.itp.reducido.base, "resto": f.itp.reducido.resto, "maximo": f.itp.reducido.maximo, "iva": f.nueva.iva, "ajd": f.nueva.ajd, "ajd_alto": f.nueva.ajd_alto, "ajd_desde": f.nueva.ajd_desde, "t": {"iva": t("calc_iva"), "ajd": t("calc_ajd"), "reducido": t("calc_reducido"), "resto": t("calc_resto"), "total": t("calc_total"), "efectivo": t("calc_efectivo"), "sin": t("calc_sin_reduccion")}}|tojson|forceescape }}'>
+  <div>
+    <div class="campo" style="margin-top:0"><label for="c-precio">{{ t('calc_precio') }} (€)</label><input id="c-precio" name="precio" inputmode="numeric" autocomplete="off" value="{{ num(precio) }}">
+      <input type="range" name="desliza" min="50000" max="2500000" step="5000" value="{{ precio }}" aria-label="{{ t('calc_precio') }}"></div>
+    {% if completa %}
+    <fieldset class="campo"><legend>{{ t('calc_tipo') }}</legend><div class="ops par"><label><input type="radio" name="tipo" value="usada" checked>{{ t('calc_usada') }}</label><label><input type="radio" name="tipo" value="nueva">{{ t('calc_nueva') }}</label></div></fieldset>
+    <fieldset class="campo" data-si="usada"><legend>{{ t('calc_quien') }}</legend><div class="ops"><label><input type="radio" name="quien" value="otra" checked>{{ t('calc_q_otra') }}</label><label><input type="radio" name="quien" value="habitual">{{ t('calc_q_hab') }}</label><label><input type="radio" name="quien" value="joven">{{ t('calc_q_36') }}</label></div></fieldset>
+    <fieldset class="campo" data-si="isla" hidden><legend>{{ t('calc_isla') }}</legend><div class="ops par"><label><input type="radio" name="isla" value="mallorca" checked>{{ t('calc_mm') }}</label><label><input type="radio" name="isla" value="ibiza">{{ t('calc_if') }}</label></div></fieldset>
+    {% endif %}
+  </div>
+  <div aria-live="polite"><p>{{ t('calc_pagas') }}</p><p class="total">{{ dinero((precio * 0.08)|int) }}</p>
+    {% if completa %}<p class="suave efectivo">{{ pct(8) }} {{ t('calc_efectivo') }}</p><p class="aviso-calc" hidden></p><ul class="lineas"></ul>{% endif %}
+    <p class="chico suave" style="margin-top:16px">{{ t('calc_aviso') }}</p></div>
+</div>
+{% endmacro %}

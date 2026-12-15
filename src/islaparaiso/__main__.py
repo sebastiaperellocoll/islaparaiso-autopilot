@@ -2,7 +2,8 @@
 
 Ejemplos:
   python -m islaparaiso check                       # valida configuración y contenidos
-  python -m islaparaiso build                       # genera dist/ (página de enlaces + imágenes + reels)
+  python -m islaparaiso build                       # genera dist/ (web + página de enlaces + imágenes + reels)
+  python -m islaparaiso build --site-only --sin-og  # solo la web, en un par de segundos
   python -m islaparaiso clips                       # descarga los vídeos de fondo de los reels
   python -m islaparaiso preview                     # cuadrícula del perfil + calendario
   python -m islaparaiso caption documentos-vender-casa
@@ -36,7 +37,8 @@ def avisos_legales(brand: dict) -> list[str]:
     e = brand.get("empresa", {})
     out = []
     if not (e.get("razon_social") and e.get("nif")):
-        out.append("Faltan empresa.razon_social y empresa.nif en config/brand.yaml (aviso legal de la página de enlaces).")
+        falta = " y ".join(k for k in ("empresa.razon_social", "empresa.nif") if not e.get(k.split(".")[1]))
+        out.append(f"Falta {falta} en config/brand.yaml (aviso legal de la web y de la página de enlaces).")
     if not e.get("whatsapp_e164"):
         out.append("empresa.whatsapp_e164 está vacío: la página de enlaces usa correo y teléfono, sin WhatsApp.")
     return out
@@ -45,11 +47,12 @@ def avisos_legales(brand: dict) -> list[str]:
 def cmd_check(args) -> int:
     s = _settings(args)
     from .clips import load_clips, validate_clips
+    from .web import validar as validar_web
 
     posts = load_posts(s.content_file)
     hashtags = load_yaml(s.hashtags_file)
     catalog = load_clips(s)
-    errors = validate_posts(posts, hashtags, clips=catalog, dibujos=s.dibujos()) + validate_clips(catalog)
+    errors = validate_posts(posts, hashtags, clips=catalog, dibujos=s.dibujos()) + validate_clips(catalog) + validar_web(s)
     for p in posts:
         errors += [f"[{p.id}] {e}" for e in caption_problems(build_caption(p, s.brand, hashtags))]
     for key in ("venta", "alquiler", "contacto"):
@@ -85,12 +88,13 @@ def cmd_build(args) -> int:
     s = _settings(args)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    print("Generando la página de enlaces…")
-    build_site(s, out)
+    cache = Path(args.cache) if args.cache else None
+    print("Generando la web y la página de enlaces…")
+    build_site(s, out, og=not args.sin_og, cache_dir=cache)
     if not args.site_only:
         print("Generando piezas…")
         res = build_media(s, out, only=args.only, limit=args.limit, make_video=not args.no_video,
-                          cache_dir=Path(args.cache) if args.cache else None)
+                          cache_dir=cache)
         print(f"✓ {res['posts']} piezas en {out / 'media'}")
         for n in res.get("notes") or []:
             print(f"  · {n}")
@@ -98,7 +102,7 @@ def cmd_build(args) -> int:
             print(f"  ⚠ {w}")
         if res["warnings"] and args.strict:
             return 1
-    print(f"✓ Página de enlaces en {out / 'index.html'}")
+    print(f"✓ Web en {out / 'index.html'} y página de enlaces en {out / 'enlaces' / 'index.html'}")
     return 0
 
 
@@ -131,6 +135,24 @@ def cmd_clips(args) -> int:
         print(f"✓ Muestrario: {sheet}" if sheet else "  (no hay clips descargados para el muestrario)")
     if errors or (args.estricto and res["failed"]):
         return 1
+    return 0
+
+
+def cmd_fotos(args) -> int:
+    """Guarda un fotograma de cada clip descargado, para elegir las fotos de la web."""
+    from .clips import fotos
+
+    hechas = fotos(_settings(args), Path(args.out), args.ids or None)
+    print(f"✓ {len(hechas)} fotos en {args.out}")
+    return 0
+
+
+def cmd_avisar_buscadores(args) -> int:
+    """Manda a Bing y compañía las páginas cambiadas (IndexNow). Con github.io no hace nada."""
+    from .articulos import hoy_mallorca
+    from .buscadores import avisar
+
+    print(avisar(Path(args.out), _settings(args).public_base_url, hoy_mallorca(), args.dias))
     return 0
 
 
@@ -340,7 +362,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--only", nargs="*", help="solo estas piezas (ids)")
     p.add_argument("--limit", type=int)
     p.add_argument("--no-video", action="store_true", help="no generar los MP4 de los reels")
-    p.add_argument("--site-only", action="store_true", help="solo la página de enlaces, sin piezas")
+    p.add_argument("--site-only", action="store_true", help="solo la web y la página de enlaces, sin piezas")
+    p.add_argument("--sin-og", action="store_true", help="sin las imágenes para compartir (más rápido)")
     p.add_argument("--cache", help="carpeta de caché para no volver a renderizar lo que no cambia")
     p.add_argument("--strict", action="store_true", help="falla si algún texto no cabe")
     p.set_defaults(func=cmd_build)
@@ -351,6 +374,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--muestrario", help="guarda una hoja con un fotograma de cada clip (JPEG)")
     p.add_argument("--estricto", action="store_true", help="falla si alguno no se puede descargar")
     p.set_defaults(func=cmd_clips)
+
+    p = sub.add_parser("fotos", help="guarda un fotograma de cada clip descargado (fotos para la web)")
+    p.add_argument("ids", nargs="*")
+    p.add_argument("--out", default="build/fotos")
+    p.set_defaults(func=cmd_fotos)
 
     p = sub.add_parser("preview", help="cuadrícula del perfil y calendario proyectado")
     p.add_argument("--start", help="fecha de inicio AAAA-MM-DD (por defecto, hoy)")
@@ -379,6 +407,11 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("esperar-franja", help="si la próxima franja empieza pronto, espera a su hora exacta")
     p.add_argument("--max-minutos", type=int, default=140)
     p.set_defaults(func=cmd_esperar_franja)
+
+    p = sub.add_parser("avisar-buscadores", help="avisa a Bing de las páginas nuevas o cambiadas (solo con dominio propio)")
+    p.add_argument("out", nargs="?", default="dist")
+    p.add_argument("--dias", type=int, default=2)
+    p.set_defaults(func=cmd_avisar_buscadores)
 
     p = sub.add_parser("publish", help="publica una pieza concreta ahora")
     p.add_argument("post_id")

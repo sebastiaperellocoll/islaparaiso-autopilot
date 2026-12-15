@@ -1,0 +1,212 @@
+clave: vender
+tema: vender
+dibujo: cartel
+opcion: vender
+categoria: vender
+modificado: 2026-12-15
+es:
+  slug: vender-casa-mallorca
+  menu: "Vender"
+  titulo: "Vender casa o piso en Mallorca y Baleares | Isla Paraíso"
+  descripcion: "Vende tu casa en Mallorca, Menorca, Ibiza o Formentera: precio con datos de tu zona, papeles, visitas, impuestos y notaría. Cuéntanos tu caso por WhatsApp."
+  h1: "Vender tu casa en Mallorca, *sin sorpresas*"
+  entradilla: "Casi todas las ventas que se atascan lo hacen por dos cosas: un precio que no cuadra o un papel que falta. Empezamos por ahí."
+  boton2: {a: valoracion, texto: "Saber cuánto vale"}
+  cuerpo: |
+    ## Qué hacemos por ti
+
+    - **Precio.** Visitamos la casa y la comparamos con otras parecidas de tu zona. Te enseñamos los datos para que decidas tú.
+    - **Papeles.** Pedimos la nota simple y revisamos que lo construido coincida con lo escrito. Es lo que más ventas retrasa.
+    - **Anuncio.** Fotos, textos en varios idiomas y publicación en portales y redes.
+    - **Visitas.** Preguntamos antes de enseñar: presupuesto, hipoteca, plazos. Menos visitas, pero con sentido.
+    - **Negociación y firma.** Arras, hipoteca del comprador, notaría y entrega de llaves.
+
+    ## Los papeles que vas a necesitar
+
+    | Documento | Para qué sirve |
+    |---|---|
+    | Escritura de propiedad | Demuestra que la casa es tuya |
+    | Nota simple del Registro | Dice quién es el dueño y si hay cargas o hipotecas |
+    | Último recibo del IBI | Lleva la referencia catastral |
+    | Certificado energético | Es obligatorio para anunciar, vender o alquilar |
+    | Cédula de habitabilidad | Acredita que la vivienda cumple para vivir en ella |
+    | Certificado de la comunidad | Dice que no debes recibos (en pisos y urbanizaciones) |
+
+    Si la casa es heredada, la herencia tiene que estar aceptada e inscrita antes de ir a la notaría.
+
+    ## Lo que paga quien vende
+
+    - **Plusvalía municipal.** La cobra el ayuntamiento y hay 30 días hábiles para declararla. Si vendes por menos de lo que pagaste, no se paga, pero hay que declararlo.
+    - **IRPF.** Pagas por la ganancia: del 19 % al 30 %, por tramos. No pagas si tienes 65 años o más y vendes tu vivienda habitual, o si vuelves a invertir el dinero en otra vivienda habitual en dos años.
+    - **Si no resides en España.** El comprador retiene el 3 % del precio y lo ingresa en Hacienda a cuenta de tu impuesto. Si pagas de más, se puede pedir la devolución.
+    - **Cancelar la hipoteca,** si la hay. Se hace el mismo día en la notaría, con parte del dinero de la venta.
+
+    Antes de poner precio, merece la pena saber cuánto te queda limpio. Lo vemos contigo y con tu gestor.
+
+    ## Antes de anunciar, mira cómo está tu zona
+
+    No es lo mismo Inca que Andratx. En [precios por municipio](pag:precios) tienes el precio medio de anuncio de casi 50 municipios de Baleares, y en [zonas](pag:zonas), lo que conviene saber de cada una.
+  faq:
+    - p: "¿Puedo vender si todavía tengo hipoteca?"
+      r: "Sí. Lo normal es cancelarla el día de la firma con parte del dinero de la venta. El banco prepara un certificado con lo que queda por pagar."
+    - p: "¿Y si la casa está alquilada?"
+      r: "Se puede vender, pero el contrato sigue y el comprador pasa a ser el nuevo propietario. Además, el inquilino suele tener derecho a comprarla antes que otro, salvo que haya renunciado en el contrato."
+    - p: "¿Qué son las arras?"
+      r: "La señal que da el comprador al reservar la casa. Lo habitual es que, si se echa atrás, la pierda; y que si te echas atrás tú, le devuelvas el doble. Conviene leer bien ese contrato antes de firmarlo."
+    - p: "¿Tengo que hacer obras antes de vender?"
+      r: "Casi nunca obras grandes. Suele bastar con ordenar, pintar, arreglar lo que no funciona y tener los papeles a punto. Te decimos qué merece la pena en tu caso."
+    - p: "Vivo fuera de la isla, ¿podéis encargaros?"
+      r: "Sí. Podemos coordinar visitas y papeles contigo a distancia, y si no puedes venir a la firma, se puede hacer con un poder notarial."
+en:
+  slug: sell-your-home-mallorca
+  menu: "Sell"
+  titulo: "Sell your property in Mallorca and the Balearics | Isla Paraíso"
+  descripcion: "Sell your home in Mallorca, Menorca, Ibiza or Formentera: a price based on local data, paperwork, viewings, taxes and notary. Message us in English."
+  h1: "Sell your home in Mallorca, *without surprises*"
+  entradilla: "Most sales that get stuck do so for one of two reasons: a price that does not add up or a missing document. So that is where we start."
+  boton2: {a: valoracion, texto: "Find out its value"}
+  cuerpo: |
+    ## What we do for you
+
+    - **Price.** We visit the property and compare it with similar ones nearby. We show you the data so that you decide.
+    - **Paperwork.** We order the land registry extract and check that what is built matches what is written. Nothing delays more sales than this.
+    - **Advert.** Photos, texts in several languages, property portals and social media.
+    - **Viewings.** We ask before we show: budget, mortgage, timing. Fewer viewings, but better ones.
+    - **Negotiation and signing.** Deposit contract, the buyer's mortgage, notary and keys.
+
+    ## The documents you will need
+
+    | Document | What it is for |
+    |---|---|
+    | Title deed (escritura) | Proves the property is yours |
+    | Land registry extract (nota simple) | Shows the owner and any charges or mortgages |
+    | Latest council tax bill (IBI) | Contains the cadastral reference |
+    | Energy certificate | Required to advertise, sell or let |
+    | Habitation certificate (cédula) | Shows the home is fit to live in |
+    | Community certificate | Confirms no unpaid fees (flats and developments) |
+
+    ## What the seller pays
+
+    - **Plusvalía municipal.** A town hall tax on the increase in land value, to be declared within 30 working days. If you sell for less than you paid there is nothing to pay, but you still have to declare it.
+    - **Capital gains tax if you live outside Spain.** 19% of the gain. The buyer withholds 3% of the price and pays it to the Spanish tax office on your behalf. If that turns out to be too much, you can claim it back.
+    - **Capital gains tax if you are resident in Spain.** Between 19% and 30% of the gain, in bands, with exemptions for people aged 65 or over selling their main home and for those who reinvest in another main home.
+    - **Paying off the mortgage,** if there is one. It is done the same day at the notary.
+
+    Before setting a price, it is worth knowing how much you will be left with. We go through it with you and your tax adviser.
+
+    ## Selling from abroad
+
+    We can organise viewings and paperwork with you at a distance. If you cannot come to the signing, a power of attorney granted before a notary is enough.
+
+    Want to see where your town stands? Look at [prices by municipality](pag:precios) or at the page for [your area](pag:zonas).
+  faq:
+    - p: "Can I sell if I still have a mortgage?"
+      r: "Yes. It is usually paid off on the day of signing with part of the sale price. The bank issues a certificate with the outstanding amount."
+    - p: "What is the 3% retention for non-residents?"
+      r: "If you are not tax resident in Spain, the buyer must pay 3% of the price to the tax office instead of to you. It counts towards your capital gains tax, and any excess can be refunded."
+    - p: "What is an arras contract?"
+      r: "It is the deposit contract. Typically, if the buyer pulls out, they lose the deposit; if you pull out, you return double. It should be read carefully before signing."
+    - p: "Should I renovate before selling?"
+      r: "Rarely anything big. Tidying up, painting, fixing what does not work and having the paperwork ready is usually enough. We will tell you what is worth doing in your case."
+de:
+  slug: immobilie-verkaufen-mallorca
+  menu: "Verkaufen"
+  titulo: "Immobilie auf Mallorca verkaufen | Isla Paraíso Properties"
+  descripcion: "Haus oder Wohnung auf Mallorca, Menorca oder Ibiza verkaufen: Preis mit regionalen Daten, Unterlagen, Besichtigungen, Steuern und Notar – auf Deutsch."
+  h1: "Ihre Immobilie auf Mallorca verkaufen, *ohne Überraschungen*"
+  entradilla: "Wenn ein Verkauf stockt, liegt es fast immer an einem Preis, der nicht passt, oder an einem Dokument, das fehlt. Genau dort fangen wir an."
+  boton2: {a: valoracion, texto: "Wert ermitteln"}
+  cuerpo: |
+    ## Was wir für Sie tun
+
+    - **Preis.** Wir besichtigen die Immobilie und vergleichen sie mit ähnlichen Objekten in der Nähe. Sie sehen die Daten und entscheiden.
+    - **Unterlagen.** Wir holen den Grundbuchauszug ein und prüfen, ob das Gebaute dem Eingetragenen entspricht. Nichts verzögert Verkäufe häufiger.
+    - **Anzeige.** Fotos, Texte in mehreren Sprachen, Immobilienportale und soziale Medien.
+    - **Besichtigungen.** Wir fragen vorher nach Budget, Finanzierung und Zeitplan. Weniger Termine, dafür passende.
+    - **Verhandlung und Unterschrift.** Anzahlungsvertrag, Hypothek des Käufers, Notar und Schlüssel.
+
+    ## Diese Unterlagen brauchen Sie
+
+    | Dokument | Wozu |
+    |---|---|
+    | Kaufurkunde (Escritura) | Belegt, dass die Immobilie Ihnen gehört |
+    | Grundbuchauszug (Nota simple) | Zeigt Eigentümer, Lasten und Hypotheken |
+    | Letzter Grundsteuerbescheid (IBI) | Enthält die Katasternummer |
+    | Energieausweis | Pflicht für Anzeige, Verkauf und Vermietung |
+    | Bewohnbarkeitsbescheinigung (Cédula) | Belegt, dass das Haus bewohnbar ist |
+    | Bescheinigung der Eigentümergemeinschaft | Bestätigt, dass nichts offen ist (Wohnungen, Anlagen) |
+
+    ## Was der Verkäufer zahlt
+
+    - **Plusvalía municipal.** Eine Gemeindesteuer auf den Wertzuwachs des Bodens, zu erklären innerhalb von 30 Werktagen. Wer unter dem Kaufpreis verkauft, zahlt nichts, muss es aber erklären.
+    - **Gewinnsteuer, wenn Sie nicht in Spanien wohnen.** 19 % des Gewinns. Der Käufer behält 3 % des Preises ein und führt sie für Sie an das spanische Finanzamt ab. Ist das zu viel, können Sie die Differenz zurückfordern.
+    - **Gewinnsteuer, wenn Sie in Spanien steuerlich ansässig sind.** 19 % bis 30 % des Gewinns, gestaffelt, mit Befreiungen ab 65 Jahren beim Hauptwohnsitz und bei Wiederanlage in einen neuen Hauptwohnsitz.
+    - **Ablösung der Hypothek,** falls vorhanden. Das geschieht am selben Tag beim Notar.
+
+    Bevor Sie einen Preis festlegen, sollten Sie wissen, was Ihnen am Ende bleibt. Das rechnen wir mit Ihnen und Ihrem Steuerberater durch.
+
+    ## Verkaufen aus Deutschland, Österreich oder der Schweiz
+
+    Besichtigungen und Unterlagen koordinieren wir mit Ihnen aus der Ferne. Wenn Sie nicht zur Unterschrift kommen können, genügt eine notarielle Vollmacht.
+
+    Wie steht Ihr Ort da? Sehen Sie sich die [Preise nach Gemeinden](pag:precios) oder die Seite zu [Ihrer Region](pag:zonas) an.
+  faq:
+    - p: "Kann ich verkaufen, obwohl noch eine Hypothek läuft?"
+      r: "Ja. Sie wird normalerweise am Tag der Unterschrift aus einem Teil des Kaufpreises abgelöst. Die Bank stellt eine Bescheinigung über die Restschuld aus."
+    - p: "Was bedeutet der Einbehalt von 3 % bei Nichtresidenten?"
+      r: "Wenn Sie in Spanien nicht steuerlich ansässig sind, überweist der Käufer 3 % des Preises an das Finanzamt statt an Sie. Der Betrag wird auf Ihre Gewinnsteuer angerechnet, ein Überschuss kann erstattet werden."
+    - p: "Was sind Arras?"
+      r: "Das ist die Anzahlung bei der Reservierung. Üblich ist: Springt der Käufer ab, verliert er sie; springen Sie ab, zahlen Sie das Doppelte zurück. Lesen Sie diesen Vertrag vor der Unterschrift genau."
+    - p: "Muss ich vor dem Verkauf renovieren?"
+      r: "Selten im großen Stil. Meist reicht es, aufzuräumen, zu streichen, Defektes zu reparieren und die Unterlagen bereitzuhaben. Wir sagen Ihnen, was sich in Ihrem Fall lohnt."
+ca:
+  slug: vendre-casa-mallorca
+  menu: "Vendre"
+  titulo: "Vendre una casa o un pis a Mallorca | Isla Paraíso"
+  descripcion: "Ven ca teva a Mallorca, Menorca, Eivissa o Formentera: preu amb dades de la teva zona, papers, visites, imposts i notaria. Conta'ns el teu cas per WhatsApp."
+  h1: "Vendre ca teva a Mallorca, *sense sorpreses*"
+  entradilla: "Quasi totes les vendes que s'encallen ho fan per dues coses: un preu que no quadra o un paper que falta. Començam per aquí."
+  boton2: {a: valoracion, texto: "Saber quant val"}
+  cuerpo: |
+    ## Què feim per tu
+
+    - **Preu.** Visitam la casa i la comparam amb altres de semblants de la teva zona. T'ensenyam les dades perquè decideixis tu.
+    - **Papers.** Demanam la nota simple i comprovam que el que hi ha construït coincideixi amb el que hi ha escrit. És el que més vendes retarda.
+    - **Anunci.** Fotos, textos en diversos idiomes i publicació en portals i xarxes.
+    - **Visites.** Demanam abans d'ensenyar: pressupost, hipoteca, terminis. Menys visites, però amb sentit.
+    - **Negociació i firma.** Arres, hipoteca del comprador, notaria i lliurament de claus.
+
+    ## Els papers que necessitaràs
+
+    | Document | Per a què serveix |
+    |---|---|
+    | Escriptura de propietat | Demostra que la casa és teva |
+    | Nota simple del Registre | Diu qui és l'amo i si hi ha càrregues o hipoteques |
+    | Darrer rebut de l'IBI | Duu la referència cadastral |
+    | Certificat energètic | És obligatori per anunciar, vendre o llogar |
+    | Cèdula d'habitabilitat | Acredita que l'habitatge compleix per viure-hi |
+    | Certificat de la comunitat | Diu que no deus rebuts (en pisos i urbanitzacions) |
+
+    Si la casa és heretada, l'herència ha d'estar acceptada i inscrita abans d'anar a la notaria.
+
+    ## El que paga qui ven
+
+    - **Plusvàlua municipal.** La cobra l'ajuntament i hi ha 30 dies hàbils per declarar-la. Si vens per menys del que vares pagar, no es paga, però s'ha de declarar.
+    - **IRPF.** Pagues pel guany: del 19 % al 30 %, per trams. No pagues si tens 65 anys o més i vens el teu habitatge habitual, o si tornes a invertir els doblers en un altre habitatge habitual en dos anys.
+    - **Si no resideixes a Espanya.** El comprador reté el 3 % del preu i l'ingressa a Hisenda a compte del teu impost.
+    - **Cancel·lar la hipoteca,** si n'hi ha. Es fa el mateix dia a la notaria, amb part dels doblers de la venda.
+
+    Abans de posar preu, val la pena saber quant et queda net. Ho miram amb tu i amb el teu gestor.
+
+    ## Abans d'anunciar, mira com està la teva zona
+
+    No és el mateix Inca que Andratx. A [preus per municipi](pag:precios) tens el preu mitjà d'anunci de quasi 50 municipis de les Balears, i a [zones](pag:zonas), el que convé saber de cada una.
+  faq:
+    - p: "Puc vendre si encara tenc hipoteca?"
+      r: "Sí. El normal és cancel·lar-la el dia de la firma amb part dels doblers de la venda. El banc prepara un certificat amb el que queda per pagar."
+    - p: "I si la casa està llogada?"
+      r: "Es pot vendre, però el contracte continua i el comprador passa a ser el nou propietari. A més, el llogater sol tenir dret a comprar-la abans que un altre, tret que hi hagi renunciat en el contracte."
+    - p: "Què són les arres?"
+      r: "El senyal que dona el comprador quan reserva la casa. El més habitual és que, si es fa enrere, el perdi; i que si et fas enrere tu, n'hi tornis el doble. Convé llegir bé aquest contracte abans de firmar-lo."
+    - p: "He de fer obres abans de vendre?"
+      r: "Quasi mai obres grosses. Sol bastar endreçar, pintar, arreglar el que no funciona i tenir els papers a punt. Et deim què val la pena en el teu cas."

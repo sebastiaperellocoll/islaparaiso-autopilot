@@ -1,6 +1,6 @@
 # ─────────────────────────────────────────────────────────────────────────────
 #  ISLA PARAÍSO PROPERTIES · marca, contacto, colores y publicación
-#  Todo el sistema (imágenes, reels, textos, página de enlaces y publicación) lee este archivo.
+#  Todo el sistema (web, imágenes, reels, textos, página de enlaces y publicación) lee este archivo.
 #  Las líneas con  ⚠  son las que conviene revisar.
 # ─────────────────────────────────────────────────────────────────────────────
 
@@ -12,15 +12,19 @@ marca:
   bio_instagram: "Vender, comprar y alquilar en Mallorca 🏡 Inmobiliaria en Inca · Property in Mallorca 🇬🇧 Te ayudamos, paso a paso 👇"
   web: "https://www.islaparaisoproperties.com"
 
-# Dirección pública donde GitHub Pages deja las imágenes, los reels y la página de enlaces.
-# Instagram descarga las piezas desde aquí. Si algún día usáis un subdominio propio
-# (p. ej. https://enlaces.islaparaisoproperties.com), se cambia solo esta línea.
+# Dirección pública de la web, de las imágenes y de los reels (GitHub Pages). Instagram descarga las piezas desde aquí.
+#   Mientras sea «github.io», la web es una vista previa: funciona, pero lleva «noindex» y Google no la enseña.
+#   El día del cambio de dominio se pone "https://www.islaparaisoproperties.com" y la web pasa a ser visible
+#   para Google (los pasos están en el README, apartado «Cambiar el dominio»).
 publicacion:
   url_base: "https://sebastiaperellocoll.github.io/islaparaiso-autopilot"
+  # Código que da Google Search Console si se elige verificar con «etiqueta HTML» (solo el valor de content="…").
+  google_verificacion: ""
 
 empresa:
-  # ⚠ Nombre legal (S.L. o autónomo) y NIF: la ley (art. 10 LSSI) pide que estén en la página de enlaces.
-  razon_social: ""
+  # Nombre legal del titular (el mismo que ya figura en el aviso legal de vuestra web) y NIF.
+  # ⚠ Falta el NIF: la ley (art. 10 LSSI) pide que esté en el aviso legal. Escribidlo vosotros aquí, entre comillas.
+  razon_social: "Sebastià Perelló Coll"
   nif: ""
   # Solo si os inscribís en el Registro oficial de agentes inmobiliarios de las Illes Balears: poned aquí
   # el número y saldrá solo en todas las imágenes y textos (los inscritos deben mostrarlo en su publicidad).
@@ -29,9 +33,18 @@ empresa:
   ubicacion: "Inca, Mallorca"
   telefono: "670 96 94 27"
   telefono_e164: "+34670969427"
-  # ⚠ Si ese móvil tiene WhatsApp, poned "+34670969427" y aparece el botón en la página de enlaces.
-  whatsapp_e164: ""
+  # WhatsApp al que llegan los mensajes de la web y de la página de enlaces (vacío = se usa el correo).
+  whatsapp_e164: "+34670969427"
   email: "islaparaisoproperties@gmail.com"
+  # La misma dirección, por partes: la leen Google y el pie de la web.
+  direccion:
+    streetAddress: "C/ Bisbe Llompart, 40"
+    postalCode: "07300"
+    addressLocality: "Inca"
+    addressRegion: "Illes Balears"
+    addressCountry: "ES"
+  # Otras páginas vuestras (ficha de Google, Facebook, idealista…): ayudan a Google a relacionarlas.
+  perfiles: []
 
 # Destinos de la página de enlaces (link en bio).
 enlaces:

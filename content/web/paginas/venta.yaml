@@ -1,0 +1,65 @@
+clave: venta
+plantilla: casas
+tema: vender
+dibujo: casa
+modificado: 2026-12-15
+es:
+  slug: propiedades-venta
+  menu: "Casas en venta"
+  titulo: "Casas y pisos en venta en Mallorca y Baleares | Isla Paraíso"
+  descripcion: "Casas, pisos y fincas en venta en Mallorca, Menorca, Ibiza y Formentera, con el impuesto de compra ya calculado. Pide visita por WhatsApp."
+  h1: "Casas *en venta*"
+  entradilla: "Cada casa lleva el precio y el impuesto que pagarías al comprarla. Si no ves la tuya, dinos qué buscas."
+  cuerpo: |
+    ## ¿No encuentras lo que buscas?
+
+    Algunas casas se venden antes de salir en un portal. Si nos dices zona, presupuesto y lo que no puede faltar, te avisamos cuando entre algo parecido. Mientras tanto, puedes ver [cómo es comprar paso a paso](pag:comprar), [cuánto pagarás de impuestos](pag:calculadora) y [a cuánto está cada municipio](pag:precios).
+
+    ## ¿Vendes una?
+
+    [Cuéntanos cómo es la tuya](pag:vender) y te decimos en qué precio se puede vender.
+en:
+  slug: property-for-sale
+  menu: "For sale"
+  titulo: "Property for sale in Mallorca and the Balearics | Isla Paraíso"
+  descripcion: "Houses, flats and country homes for sale in Mallorca, Menorca, Ibiza and Formentera, with the purchase tax already worked out. Book a viewing by WhatsApp."
+  h1: "Property *for sale*"
+  entradilla: "Every listing shows the price and the purchase tax you would pay. If yours is not here, tell us what you are looking for."
+  cuerpo: |
+    ## Cannot find what you are looking for?
+
+    Some homes are sold before they reach a property portal. Tell us your area, budget and must-haves and we will let you know when something similar comes in. Meanwhile, read [how buying works, step by step](pag:comprar), [what you will pay in tax](pag:calculadora) and [prices by town](pag:precios).
+
+    ## Selling one?
+
+    [Tell us about your home](pag:vender) and we will tell you what it could sell for.
+de:
+  slug: immobilien-kaufen
+  menu: "Angebote"
+  titulo: "Immobilien zum Verkauf auf Mallorca | Isla Paraíso Properties"
+  descripcion: "Häuser, Wohnungen und Fincas zum Verkauf auf Mallorca, Menorca, Ibiza und Formentera, mit bereits berechneter Grunderwerbsteuer. Besichtigung per WhatsApp."
+  h1: "Immobilien *zum Verkauf*"
+  entradilla: "Bei jedem Objekt sehen Sie den Preis und die Grunderwerbsteuer. Ist Ihres nicht dabei, sagen Sie uns, was Sie suchen."
+  cuerpo: |
+    ## Nicht das Richtige dabei?
+
+    Manche Häuser sind verkauft, bevor sie auf einem Portal erscheinen. Nennen Sie uns Region, Budget und was nicht fehlen darf, dann melden wir uns, sobald etwas Ähnliches kommt. Bis dahin finden Sie hier [den Kauf Schritt für Schritt](pag:comprar), [die Höhe der Steuer](pag:calculadora) und [die Preise nach Gemeinden](pag:precios).
+
+    ## Sie möchten verkaufen?
+
+    [Erzählen Sie uns von Ihrem Haus](pag:vender), und wir sagen Ihnen, was sich erzielen lässt.
+ca:
+  slug: propietats-venda
+  menu: "Cases en venda"
+  titulo: "Cases i pisos en venda a Mallorca i les Balears | Isla Paraíso"
+  descripcion: "Cases, pisos i finques en venda a Mallorca, Menorca, Eivissa i Formentera, amb l'impost de compra ja calculat. Demana visita per WhatsApp."
+  h1: "Cases *en venda*"
+  entradilla: "Cada casa duu el preu i l'impost que pagaries en comprar-la. Si no hi veus la teva, digues-nos què cerques."
+  cuerpo: |
+    ## No trobes el que cerques?
+
+    Algunes cases es venen abans de sortir a un portal. Si ens dius zona, pressupost i el que no hi pot faltar, t'avisam quan entri qualque cosa semblant. Mentrestant, pots veure [com és comprar passa a passa](pag:comprar), [quant pagaràs d'imposts](pag:calculadora) i [a quant està cada municipi](pag:precios).
+
+    ## En vens una?
+
+    [Conta'ns com és la teva](pag:vender) i et direm a quin preu es pot vendre.

@@ -30,4 +30,4 @@ def enlace(brand: dict, destino: str, *, contenido: str | None = None) -> str:
 
 def bio_link(base_url: str) -> str:
     """URL para la biografía de Instagram: la página de enlaces."""
-    return base_url.rstrip("/") + "/"
+    return base_url.rstrip("/") + "/enlaces/"

@@ -1,0 +1,77 @@
+clave: zonas
+plantilla: zonas
+tema: mallorca
+dibujo: mapa
+modificado: 2026-12-15
+es:
+  slug: zonas
+  menu: "Zonas"
+  titulo: "Dónde comprar casa en Mallorca y Baleares: guía por zonas"
+  descripcion: "Guía de zonas de Mallorca, Menorca, Ibiza y Formentera para comprar o vender casa: precios por municipio, cómo se vive y qué mirar antes de decidir."
+  h1: "Las islas, *zona a zona*"
+  entradilla: "Qué cuesta, cómo se vive y qué conviene mirar en cada sitio antes de vender o comprar."
+  cuerpo: |
+    ## Cómo elegir zona
+
+    Empieza por lo que harás un martes cualquiera, no por las vacaciones. Estas preguntas ayudan:
+
+    - **¿Cuánto tardas en llegar al trabajo, al colegio o al hospital** en un día normal y en agosto?
+    - **¿Qué abre en enero?** En la costa muchos negocios cierran en invierno; en el interior, no.
+    - **¿Necesitas coche para todo?** Los pueblos con tren entre Palma, Inca, Sa Pobla y Manacor lo ponen más fácil.
+    - **¿Cuánto mantenimiento quieres?** Una finca pide tiempo y dinero todo el año.
+
+    Cuando lo tengas claro, mira los [precios por municipio](pag:precios) y [cuéntanos qué buscas](pag:contacto).
+en:
+  slug: areas
+  menu: "Areas"
+  titulo: "Where to buy in Mallorca and the Balearics: area guide"
+  descripcion: "Area guide to Mallorca, Menorca, Ibiza and Formentera for buyers and sellers: prices by town, what it is like to live there and what to check first."
+  h1: "The islands, *area by area*"
+  entradilla: "What it costs, what it is like to live there and what to check in each place before you buy or sell."
+  cuerpo: |
+    ## How to choose an area
+
+    Think about an ordinary Tuesday, not your holidays. These questions help:
+
+    - **How long does it take to get to work, school or hospital** on a normal day, and in August?
+    - **What is open in January?** On the coast many businesses close for the winter; inland they do not.
+    - **Will you need a car for everything?** Towns on the railway between Palma, Inca, Sa Pobla and Manacor make life easier.
+    - **How much upkeep do you want?** A country house takes time and money all year round.
+
+    Once you know, look at [prices by town](pag:precios) and [tell us what you are looking for](pag:contacto).
+de:
+  slug: regionen
+  menu: "Regionen"
+  titulo: "Wo auf Mallorca und den Balearen kaufen? Die Regionen"
+  descripcion: "Die Regionen Mallorcas, dazu Menorca, Ibiza und Formentera: Preise nach Gemeinden, wie es sich dort lebt und was vor Kauf oder Verkauf zu prüfen ist."
+  h1: "Die Inseln, *Region für Region*"
+  entradilla: "Was es kostet, wie es sich dort lebt und was Sie vor Kauf oder Verkauf prüfen sollten."
+  cuerpo: |
+    ## So finden Sie die richtige Region
+
+    Denken Sie an einen normalen Dienstag, nicht an den Urlaub. Diese Fragen helfen:
+
+    - **Wie lange brauchen Sie zur Arbeit, zur Schule oder ins Krankenhaus,** an einem normalen Tag und im August?
+    - **Was hat im Januar geöffnet?** An der Küste schließen viele Betriebe im Winter, im Landesinneren nicht.
+    - **Brauchen Sie für alles ein Auto?** Orte an der Bahnlinie zwischen Palma, Inca, Sa Pobla und Manacor machen es leichter.
+    - **Wie viel Pflege darf es sein?** Eine Finca kostet das ganze Jahr über Zeit und Geld.
+
+    Wenn Sie es wissen, sehen Sie sich die [Preise nach Gemeinden](pag:precios) an und [sagen Sie uns, was Sie suchen](pag:contacto).
+ca:
+  slug: zones
+  menu: "Zones"
+  titulo: "On comprar casa a Mallorca i les Balears: guia per zones"
+  descripcion: "Guia de zones de Mallorca, Menorca, Eivissa i Formentera per comprar o vendre casa: preus per municipi, com s'hi viu i què s'ha de mirar abans."
+  h1: "Les illes, *zona a zona*"
+  entradilla: "Què costa, com s'hi viu i què convé mirar a cada lloc abans de vendre o comprar."
+  cuerpo: |
+    ## Com triar zona
+
+    Comença pel que faràs un dimarts qualsevol, no per les vacances. Aquestes preguntes ajuden:
+
+    - **Quant estàs a arribar a la feina, a l'escola o a l'hospital** un dia normal i el mes d'agost?
+    - **Què obre el gener?** A la costa molts de negocis tanquen a l'hivern; a l'interior, no.
+    - **Necessites cotxe per a tot?** Els pobles amb tren entre Palma, Inca, sa Pobla i Manacor ho fan més fàcil.
+    - **Quant de manteniment vols?** Una finca demana temps i doblers tot l'any.
+
+    Quan ho tenguis clar, mira els [preus per municipi](pag:precios) i [conta'ns què cerques](pag:contacto).

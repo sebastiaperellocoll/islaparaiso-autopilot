@@ -1,0 +1,183 @@
+clave: calculadora
+plantilla: calculadora
+tema: comprar
+dibujo: monedas
+modificado: 2026-12-15
+es:
+  slug: calculadora-itp-baleares
+  menu: "Calculadora de impuestos"
+  titulo: "Calculadora del ITP en Baleares 2026 | Isla Paraíso"
+  descripcion: "Calcula el impuesto de compra de una casa en Baleares (ITP, IVA y AJD) con los tramos de 2026 y los tipos reducidos para vivienda habitual y menores de 36."
+  h1: "Calculadora del *impuesto de compra* en Baleares"
+  entradilla: "Pon el precio y dinos para qué es la casa. Sale el impuesto, tramo a tramo."
+  cuerpo: |
+    ## Cómo funciona el impuesto en Baleares
+
+    En una casa de segunda mano se paga el **impuesto de transmisiones patrimoniales (ITP)**. Va por tramos: cada parte del precio paga su tipo, no toda la casa el más alto.
+
+    | Parte del precio | Tipo |
+    |---|---|
+    | Hasta 400.000 € | 8 % |
+    | De 400.000 a 600.000 € | 9 % |
+    | De 600.000 a 1.000.000 € | 10 % |
+    | De 1.000.000 a 2.000.000 € | 12 % |
+    | Más de 2.000.000 € | 13 % |
+
+    Por ejemplo, una casa de 500.000 € paga el 8 % de los primeros 400.000 € (32.000 €) y el 9 % de los otros 100.000 € (9.000 €). Total: 41.000 €.
+
+    En **obra nueva** no hay ITP: se paga el 10 % de IVA y un 1,5 % de actos jurídicos documentados, que sube al 2 % desde un millón.
+
+    ## Cuándo pagas menos
+
+    - **4 %** si será tu vivienda habitual y no tienes otra.
+    - **2 %** si además es tu primera casa y tienes menos de 36 años. También vale para familias numerosas y monoparentales, y en algunos casos de discapacidad.
+    - **Nada**, con una bonificación del 100 %, si tienes menos de 30 años o una discapacidad del 33 % o más, es tu primera vivienda y cumples los requisitos de renta, de años viviendo en Baleares y de hipoteca.
+
+    Hay dos límites. El primero: el tipo reducido solo se aplica a los primeros 270.151,20 €; el resto paga el 8 %. El segundo: la casa no puede valer más de 331.859,70 € en Mallorca y Menorca, ni más de 378.211,68 € en Ibiza y Formentera.
+
+    El Govern ha anunciado una rebaja para menores de 36 años y para compradores de 36 a 40. A 15 de diciembre de 2026 **todavía no está en vigor**; te contamos cómo va en [esta noticia](art:rebaja-itp-jovenes).
+
+    ## Sobre qué valor se calcula
+
+    Sobre el precio o sobre el **valor de referencia del Catastro**, el que sea más alto. Es fácil llevarse un susto: míralo en la web del Catastro antes de firmar las arras.
+
+    ## Cómo y cuándo se paga
+
+    Con el modelo 600, en el mes siguiente a la firma. Lo normal es que lo presente la gestoría con el dinero que dejas en la notaría.
+  faq:
+    - p: "¿El impuesto lo paga el comprador o el vendedor?"
+      r: "El ITP lo paga el comprador. El vendedor paga la plusvalía municipal y su impuesto sobre la ganancia."
+    - p: "¿Los no residentes pagan más?"
+      r: "No. El ITP de Baleares es el mismo para residentes y no residentes. Lo que cambia es que los tipos reducidos son para la vivienda habitual."
+    - p: "¿Y si compramos en pareja y solo uno cumple los requisitos?"
+      r: "El tipo reducido se aplica a la parte de quien los cumple. Conviene verlo con la gestoría antes de firmar."
+en:
+  slug: property-tax-calculator-balearics
+  menu: "Tax calculator"
+  titulo: "Mallorca property purchase tax calculator (ITP) 2026"
+  descripcion: "Work out the purchase tax on a home in Mallorca, Menorca or Ibiza: ITP bands, VAT and stamp duty for new builds, and reduced rates for a main home."
+  h1: "Balearic *property purchase tax* calculator"
+  entradilla: "Enter the price and tell us what the home is for. You get the tax, band by band."
+  cuerpo: |
+    ## How the tax works in the Balearics
+
+    On a resale home you pay **transfer tax (ITP)**. It works in bands: each slice of the price pays its own rate, so the whole home does not pay the highest one.
+
+    | Part of the price | Rate |
+    |---|---|
+    | Up to €400,000 | 8% |
+    | €400,000 to €600,000 | 9% |
+    | €600,000 to €1,000,000 | 10% |
+    | €1,000,000 to €2,000,000 | 12% |
+    | Above €2,000,000 | 13% |
+
+    For example, a home at €500,000 pays 8% on the first €400,000 (€32,000) and 9% on the other €100,000 (€9,000): €41,000 in total.
+
+    For a **new build** there is no ITP: you pay 10% VAT plus 1.5% stamp duty, which rises to 2% from one million euros.
+
+    ## When you pay less
+
+    The reduced rates (4%, or 2% for a first home if you are under 36) are for a **main home**, and only if the property is worth no more than €331,859.70 in Mallorca and Menorca or €378,211.68 in Ibiza and Formentera. They apply to the first €270,151.20; the rest pays 8%. A holiday home always pays the general rate.
+
+    ## Which value is used
+
+    The price you pay or the **cadastral reference value**, whichever is higher. Check it on the Spanish cadastre website before signing a deposit contract, so that the bill does not come as a surprise.
+
+    ## How and when you pay
+
+    On form 600, within a month of signing. Usually the administrator (gestoría) files it with money you leave at the notary.
+  faq:
+    - p: "Do non-residents pay more?"
+      r: "No. The tax is the same for residents and non-residents."
+    - p: "Who pays it, the buyer or the seller?"
+      r: "The buyer pays ITP. The seller pays the municipal plusvalía and tax on the gain."
+    - p: "What else should I budget for?"
+      r: "Notary, land registry, gestoría and your lawyer. With a mortgage, also the bank's valuation."
+de:
+  slug: grunderwerbsteuer-rechner-mallorca
+  menu: "Steuerrechner"
+  titulo: "Grunderwerbsteuer auf Mallorca: Rechner 2026 (ITP)"
+  descripcion: "Grunderwerbsteuer auf Mallorca, Menorca und Ibiza berechnen: ITP-Stufen 2026, Mehrwertsteuer und AJD beim Neubau, ermäßigte Sätze für den Hauptwohnsitz."
+  h1: "Rechner für die *Grunderwerbsteuer* auf den Balearen"
+  entradilla: "Geben Sie den Preis ein und wofür das Haus gedacht ist. Sie sehen die Steuer, Stufe für Stufe."
+  cuerpo: |
+    ## So funktioniert die Steuer auf den Balearen
+
+    Bei einer Bestandsimmobilie zahlen Sie die **Grunderwerbsteuer (ITP)**. Sie ist gestaffelt: Jeder Teil des Preises hat seinen eigenen Satz. Es wird also nicht das ganze Haus mit dem höchsten Satz besteuert.
+
+    | Teil des Kaufpreises | Satz |
+    |---|---|
+    | bis 400.000 € | 8 % |
+    | 400.000 bis 600.000 € | 9 % |
+    | 600.000 bis 1.000.000 € | 10 % |
+    | 1.000.000 bis 2.000.000 € | 12 % |
+    | über 2.000.000 € | 13 % |
+
+    Ein Beispiel: Bei 500.000 € fallen auf die ersten 400.000 € 8 % an (32.000 €) und auf die übrigen 100.000 € 9 % (9.000 €), zusammen 41.000 €.
+
+    Beim **Neubau** gibt es keine ITP: Sie zahlen 10 % Mehrwertsteuer plus 1,5 % Beurkundungssteuer (AJD), ab einer Million Euro 2 %.
+
+    ## Wann Sie weniger zahlen
+
+    Die ermäßigten Sätze (4 %, oder 2 % beim ersten Eigenheim unter 36 Jahren) gelten für den **Hauptwohnsitz**, und nur wenn die Immobilie höchstens 331.859,70 € auf Mallorca und Menorca oder 378.211,68 € auf Ibiza und Formentera wert ist. Sie gelten für die ersten 270.151,20 €, der Rest wird mit 8 % besteuert. Ferienhäuser zahlen immer den allgemeinen Satz.
+
+    ## Welcher Wert zählt
+
+    Der Kaufpreis oder der **Referenzwert des Katasters**, je nachdem, was höher ist. Sehen Sie vor dem Anzahlungsvertrag auf der Website des spanischen Katasters nach, damit die Rechnung keine Überraschung wird.
+
+    ## Wie und wann gezahlt wird
+
+    Mit dem Formular 600, innerhalb eines Monats nach der Unterschrift. Meist reicht es die Gestoría ein, mit dem Geld, das Sie beim Notar hinterlegen.
+  faq:
+    - p: "Zahlen Nichtresidenten mehr?"
+      r: "Nein. Die Steuer ist für Ansässige und Nichtansässige gleich."
+    - p: "Wer zahlt, Käufer oder Verkäufer?"
+      r: "Die ITP zahlt der Käufer. Der Verkäufer zahlt die Plusvalía der Gemeinde und die Steuer auf seinen Gewinn."
+    - p: "Was sollte ich noch einplanen?"
+      r: "Notar, Grundbuch, Gestoría und Ihren Anwalt. Mit Hypothek auch das Gutachten der Bank."
+ca:
+  slug: calculadora-itp-balears
+  menu: "Calculadora d'imposts"
+  titulo: "Calculadora de l'ITP a les Balears 2026 | Isla Paraíso"
+  descripcion: "Calcula l'impost de compra d'una casa a les Balears (ITP, IVA i AJD) amb els trams del 2026 i els tipus reduïts per a habitatge habitual i menors de 36."
+  h1: "Calculadora de *l'impost de compra* a les Balears"
+  entradilla: "Posa el preu i digues-nos per a què és la casa. Surt l'impost, tram a tram."
+  cuerpo: |
+    ## Com funciona l'impost a les Balears
+
+    En una casa de segona mà es paga l'**impost de transmissions patrimonials (ITP)**. Va per trams: cada part del preu paga el seu tipus, no tota la casa el més alt.
+
+    | Part del preu | Tipus |
+    |---|---|
+    | Fins a 400.000 € | 8 % |
+    | De 400.000 a 600.000 € | 9 % |
+    | De 600.000 a 1.000.000 € | 10 % |
+    | D'1.000.000 a 2.000.000 € | 12 % |
+    | Més de 2.000.000 € | 13 % |
+
+    Per exemple, una casa de 500.000 € paga el 8 % dels primers 400.000 € (32.000 €) i el 9 % dels altres 100.000 € (9.000 €). Total: 41.000 €.
+
+    En **obra nova** no hi ha ITP: es paga el 10 % d'IVA i un 1,5 % d'actes jurídics documentats, que puja al 2 % a partir d'un milió.
+
+    ## Quan pagues menys
+
+    - **4 %** si serà el teu habitatge habitual i no en tens cap altre.
+    - **2 %** si a més és la teva primera casa i tens menys de 36 anys. També val per a famílies nombroses i monoparentals, i en alguns casos de discapacitat.
+    - **Res**, amb una bonificació del 100 %, si tens menys de 30 anys o una discapacitat del 33 % o més, és el teu primer habitatge i compleixes els requisits de renda, d'anys vivint a les Balears i d'hipoteca.
+
+    Hi ha dos límits. El primer: el tipus reduït només s'aplica als primers 270.151,20 €; la resta paga el 8 %. El segon: la casa no pot valer més de 331.859,70 € a Mallorca i Menorca, ni més de 378.211,68 € a Eivissa i Formentera.
+
+    El Govern ha anunciat una rebaixa per a menors de 36 anys i per a compradors de 36 a 40. A dia 15 de desembre de 2026 **encara no és en vigor**.
+
+    ## Sobre quin valor es calcula
+
+    Sobre el preu o sobre el **valor de referència del Cadastre**, el que sigui més alt. Mira'l a la web del Cadastre abans de firmar les arres.
+
+    ## Com i quan es paga
+
+    Amb el model 600, dins el mes següent a la firma. El més habitual és que el presenti la gestoria amb els doblers que deixes a la notaria.
+  faq:
+    - p: "L'impost el paga el comprador o el venedor?"
+      r: "L'ITP el paga el comprador. El venedor paga la plusvàlua municipal i el seu impost sobre el guany."
+    - p: "Els no residents paguen més?"
+      r: "No. L'ITP de les Balears és el mateix per a residents i no residents. El que canvia és que els tipus reduïts són per a l'habitatge habitual."

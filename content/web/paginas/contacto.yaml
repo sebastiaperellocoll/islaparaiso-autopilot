@@ -1,0 +1,41 @@
+clave: contacto
+plantilla: contacto
+tema: marca
+dibujo: puerta
+modificado: 2026-12-15
+es:
+  slug: contacto
+  menu: "Contacto"
+  titulo: "Contacto | Isla Paraíso, inmobiliaria en Inca, Mallorca"
+  descripcion: "Escríbenos por WhatsApp, llámanos al 670 96 94 27 o ven a vernos a Inca, en la calle Bisbe Llompart, 40. Inmobiliaria para toda Baleares."
+  h1: "Hablemos de *tu casa*"
+  entradilla: "Escríbenos por donde te vaya mejor. Con el municipio y dos líneas sobre lo que necesitas ya podemos empezar."
+  oficina: "La oficina"
+  mapa: "Cómo llegar"
+en:
+  slug: contact
+  menu: "Contact"
+  titulo: "Contact Isla Paraíso, estate agents in Inca, Mallorca"
+  descripcion: "Message us on WhatsApp, call +34 670 96 94 27 or visit our office in Inca, at Bisbe Llompart 40. Estate agents for all the Balearic Islands."
+  h1: "Let's talk about *your home*"
+  entradilla: "Write to us however suits you best. The town and a couple of lines about what you need are enough to start."
+  oficina: "Our office"
+  mapa: "Get directions"
+de:
+  slug: kontakt
+  menu: "Kontakt"
+  titulo: "Kontakt | Isla Paraíso, Immobilienmakler in Inca, Mallorca"
+  descripcion: "Schreiben Sie uns per WhatsApp, rufen Sie an unter +34 670 96 94 27 oder besuchen Sie uns in Inca, Bisbe Llompart 40. Für alle Inseln der Balearen."
+  h1: "Sprechen wir über *Ihre Immobilie*"
+  entradilla: "Schreiben Sie uns so, wie es Ihnen am liebsten ist. Der Ort und zwei Zeilen dazu, was Sie brauchen, genügen für den Anfang."
+  oficina: "Unser Büro"
+  mapa: "Anfahrt"
+ca:
+  slug: contacte
+  menu: "Contacte"
+  titulo: "Contacte | Isla Paraíso, immobiliària a Inca, Mallorca"
+  descripcion: "Escriu-nos per WhatsApp, telefona'ns al 670 96 94 27 o vine a veure'ns a Inca, al carrer Bisbe Llompart, 40. Immobiliària per a totes les Balears."
+  h1: "Parlem de *ca teva*"
+  entradilla: "Escriu-nos per on et vagi millor. Amb el municipi i dues línies sobre el que necessites ja podem començar."
+  oficina: "L'oficina"
+  mapa: "Com arribar-hi"

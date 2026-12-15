@@ -1,4 +1,4 @@
-"""Construye la carpeta dist/: página de enlaces (link en bio) + imágenes y vídeos de cada pieza.
+"""Construye la carpeta dist/: la web, la página de enlaces (link en bio) y las imágenes y vídeos de cada pieza.
 
 dist/ se publica tal cual en GitHub Pages y sus URL son las que Instagram descarga al publicar.
 """
@@ -42,18 +42,26 @@ def botones(brand: dict) -> list[dict]:
     ]
 
 
-def build_site(settings: Settings, out: Path, today: date | None = None) -> Path:
+def build_site(settings: Settings, out: Path, today: date | None = None, og: bool = False,
+               cache_dir: Path | None = None) -> Path:
+    """La web entera (cuatro idiomas), la página de enlaces de Instagram y los archivos que comparten."""
+    from .web import Web, imagenes_og
+
     out.mkdir(parents=True, exist_ok=True)
+    web = Web(settings, hoy=today)
+    paginas = web.construir(out)
+
     env = Environment(loader=FileSystemLoader(str(settings.site_dir)), autoescape=select_autoescape(["html", "j2"]),
                       trim_blocks=True, lstrip_blocks=True)
     brand = settings.brand
     empresa = brand.get("empresa", {})
     dibujo = (settings.dibujos_dir / "pueblo.svg").read_text(encoding="utf-8")
-    common = {"brand": brand, "empresa": empresa, "base_url": settings.public_base_url, "botones": botones(brand),
+    common = {"brand": brand, "empresa": empresa, "base_url": settings.public_base_url, "base": web.base, "botones": botones(brand),
               "web": enlace(brand, "web", contenido="enlaces"), "anio": (today or date.today()).year, "dibujo": dibujo,
               "whatsapp": contacto(brand, "Hola, os he visto en Instagram. ", "Hola") if empresa.get("whatsapp_e164") else ""}
-    (out / "index.html").write_text(env.get_template("index.html.j2").render(**common), encoding="utf-8")
-    (out / "404.html").write_text(env.get_template("404.html.j2").render(**common), encoding="utf-8")
+    enlaces = out / "enlaces" / "index.html"
+    enlaces.parent.mkdir(parents=True, exist_ok=True)
+    enlaces.write_text(env.get_template("enlaces.html.j2").render(**common), encoding="utf-8")
 
     assets = out / "assets"
     (assets / "fonts").mkdir(parents=True, exist_ok=True)
@@ -62,9 +70,12 @@ def build_site(settings: Settings, out: Path, today: date | None = None) -> Path
         shutil.copy2(brand_dir / name, assets / name)
     for font in settings.fonts_dir.iterdir():
         shutil.copy2(font, assets / "fonts" / font.name)
+    for carpeta in ("fuentes", "fotos"):
+        shutil.copytree(settings.site_dir / carpeta, out / carpeta, dirs_exist_ok=True)
+    if og:
+        imagenes_og(web, paginas, out, cache_dir)
     (out / ".nojekyll").write_text("", encoding="utf-8")
-    (out / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
-    # Subdominio propio para GitHub Pages: el archivo CNAME lo configura solo.
+    # Dominio propio en GitHub Pages: el archivo CNAME lo configura solo.
     host = urlparse(str((brand.get("publicacion") or {}).get("url_base") or "")).hostname or ""
     if host and not host.endswith(".github.io"):
         (out / "CNAME").write_text(host + "\n", encoding="utf-8")

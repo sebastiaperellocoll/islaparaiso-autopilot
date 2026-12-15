@@ -274,3 +274,19 @@ def contact_sheet(settings: Settings, out: Path, ids: list[str] | None = None, c
     out.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(out, "JPEG", quality=85)
     return out
+
+
+def fotos(settings: Settings, out: Path, ids: list[str] | None = None, lado: int = 2200) -> list[Path]:
+    """Un fotograma entero de cada clip descargado (para elegir fotos de la web)."""
+    out.mkdir(parents=True, exist_ok=True)
+    hechas = []
+    for cid, clip in load_clips(settings).items():
+        if (ids and cid not in ids) or not available(settings, clip):
+            continue
+        destino = out / f"{cid}.jpg"
+        cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", f"{clip.inicio + 0.8:.2f}",
+               "-i", str(clips_dir(settings) / clip.filename), "-frames:v", "1",
+               "-vf", f"scale='min({lado},iw)':'min({lado},ih)':force_original_aspect_ratio=decrease", "-q:v", "3", str(destino)]
+        if subprocess.run(cmd, capture_output=True).returncode == 0:
+            hechas.append(destino)
+    return hechas

@@ -1,0 +1,118 @@
+clave: tramuntana
+orden: 6
+isla: mallorca
+foto: tranvia
+dibujo: olivo
+modificado: 2026-12-15
+es:
+  slug: sierra-de-tramuntana
+  nombre: "Sierra de Tramuntana"
+  resumen: "Sóller, Bunyola, Esporles, Puigpunyent y Andratx: montaña protegida, pueblos de piedra y mar."
+  titulo: "Casas en la sierra de Tramuntana: Sóller y Andratx"
+  descripcion: "Vender o comprar casa en la Tramuntana: precios en Sóller, Bunyola, Esporles y Andratx, qué se puede reformar y qué papeles pedir en una zona protegida."
+  h1: "Vender o comprar *en la Tramuntana*"
+  entradilla: "Pueblos de piedra entre olivos y mar. Es Patrimonio Mundial desde 2011, y eso cuenta tanto para disfrutarla como para reformar una casa."
+  pregunta: "¿Tienes una casa en la Tramuntana?"
+  cuerpo: |
+    ## Dónde está cada precio
+
+    - **Andratx** es el municipio más caro de Mallorca según los anuncios: {precio:Andratx} el metro cuadrado. Pesa mucho el puerto.
+    - **Sóller**, con su puerto, su tranvía y el tren a Palma, está en {precio:Sóller}.
+    - **Bunyola** y **Esporles** quedan a un cuarto de hora de la capital: {precio:Bunyola} y {precio:Esporles}.
+    - En **Puigpunyent** y Galilea hay pocas casas a la venta, muchas con vistas, y cada una es un caso aparte.
+
+    ## Reformar en zona protegida
+
+    Buena parte de la sierra es paraje natural y los pueblos tienen normas propias sobre piedra, tejados, colores y carpintería. Antes de comprar para reformar:
+
+    1. Pide al ayuntamiento qué se puede hacer, por escrito.
+    2. Comprueba que las ampliaciones antiguas tuvieran licencia.
+    3. Cuenta con plazos más largos que en la ciudad.
+
+    ## Lo práctico
+
+    Mira el acceso con lluvia, dónde se aparca, de dónde viene el agua y cómo se calienta la casa en enero. Son las preguntas que hará cualquier comprador, así que, si vendes, conviene tener la respuesta preparada.
+en:
+  slug: tramuntana-mountains
+  nombre: "Serra de Tramuntana"
+  resumen: "Sóller, Bunyola, Esporles, Puigpunyent and Andratx: protected mountains, stone villages and the sea."
+  titulo: "Property in Sóller, Andratx and the Tramuntana mountains"
+  descripcion: "Buying or selling in Mallorca's Tramuntana mountains: asking prices in Sóller, Bunyola, Esporles and Andratx, renovation limits and paperwork to ask for."
+  h1: "Buying or selling *in the Tramuntana mountains*"
+  entradilla: "Stone villages between olive trees and the sea. It has been a World Heritage site since 2011, which matters both for enjoying it and for renovating a house."
+  pregunta: "Do you own a home in the Tramuntana?"
+  cuerpo: |
+    ## What each place costs
+
+    - **Andratx** is the most expensive town in Mallorca going by adverts: {precio:Andratx} per square metre. The port weighs heavily in that figure.
+    - **Sóller**, with its harbour, tram and train to Palma, is at {precio:Sóller}.
+    - **Bunyola** and **Esporles** are a quarter of an hour from the capital: {precio:Bunyola} and {precio:Esporles}.
+    - In **Puigpunyent** and Galilea few homes come up for sale, many have views, and each one is a case of its own.
+
+    ## Renovating in a protected area
+
+    Much of the range is a protected landscape, and the villages have their own rules on stone, roofs, colours and window frames. Before buying to renovate:
+
+    1. Ask the town hall in writing what is allowed.
+    2. Check that old extensions had a licence.
+    3. Allow more time than you would in the city.
+
+    ## The practical side
+
+    Look at the access when it rains, where you will park, where the water comes from and how the house is heated in January. Every buyer asks these questions, so if you are selling, have the answers ready.
+de:
+  slug: tramuntana-gebirge
+  nombre: "Serra de Tramuntana"
+  resumen: "Sóller, Bunyola, Esporles, Puigpunyent und Andratx: geschützte Berge, Dörfer aus Stein und das Meer."
+  titulo: "Immobilien in Sóller, Andratx und der Tramuntana"
+  descripcion: "Kaufen oder verkaufen in der Serra de Tramuntana: Angebotspreise in Sóller, Bunyola, Esporles und Andratx, Regeln für Umbauten und nötige Unterlagen."
+  h1: "Kaufen oder verkaufen *in der Tramuntana*"
+  entradilla: "Dörfer aus Stein zwischen Olivenbäumen und Meer. Seit 2011 ist sie Welterbe, und das zählt beim Genießen ebenso wie beim Umbauen."
+  pregunta: "Haben Sie eine Immobilie in der Tramuntana?"
+  cuerpo: |
+    ## Was wo wie viel kostet
+
+    - **Andratx** ist laut Anzeigen die teuerste Gemeinde Mallorcas: {precio:Andratx} pro Quadratmeter. Daran hat der Hafen großen Anteil.
+    - **Sóller** mit Hafen, Straßenbahn und Zug nach Palma liegt bei {precio:Sóller}.
+    - **Bunyola** und **Esporles** sind eine Viertelstunde von der Hauptstadt entfernt: {precio:Bunyola} und {precio:Esporles}.
+    - In **Puigpunyent** und Galilea kommen wenige Häuser auf den Markt, viele mit Aussicht, und jedes ist ein Fall für sich.
+
+    ## Umbauen im Schutzgebiet
+
+    Große Teile des Gebirges stehen unter Landschaftsschutz, und die Dörfer haben eigene Regeln für Stein, Dächer, Farben und Fenster. Bevor Sie zum Umbauen kaufen:
+
+    1. Fragen Sie die Gemeinde schriftlich, was erlaubt ist.
+    2. Prüfen Sie, ob alte Anbauten genehmigt waren.
+    3. Rechnen Sie mit längeren Fristen als in der Stadt.
+
+    ## Das Praktische
+
+    Sehen Sie sich die Zufahrt bei Regen an, den Parkplatz, die Wasserversorgung und die Heizung im Januar. Danach fragt jeder Käufer. Wenn Sie verkaufen, sollten Sie die Antworten parat haben.
+ca:
+  slug: serra-de-tramuntana
+  nombre: "Serra de Tramuntana"
+  resumen: "Sóller, Bunyola, Esporles, Puigpunyent i Andratx: muntanya protegida, pobles de pedra i mar."
+  titulo: "Cases a la serra de Tramuntana: Sóller i Andratx"
+  descripcion: "Vendre o comprar casa a la Tramuntana: preus a Sóller, Bunyola, Esporles i Andratx, què es pot reformar i quins papers demanar en una zona protegida."
+  h1: "Vendre o comprar *a la Tramuntana*"
+  entradilla: "Pobles de pedra entre oliveres i mar. És Patrimoni Mundial des del 2011, i això compta tant per gaudir-ne com per reformar una casa."
+  pregunta: "Tens una casa a la Tramuntana?"
+  cuerpo: |
+    ## On és cada preu
+
+    - **Andratx** és el municipi més car de Mallorca segons els anuncis: {precio:Andratx} el metre quadrat. Hi pesa molt el port.
+    - **Sóller**, amb el port, el tramvia i el tren a Palma, és a {precio:Sóller}.
+    - **Bunyola** i **Esporles** queden a un quart d'hora de Ciutat: {precio:Bunyola} i {precio:Esporles}.
+    - A **Puigpunyent** i Galilea hi ha poques cases en venda, moltes amb vistes, i cada una és un cas a part.
+
+    ## Reformar en zona protegida
+
+    Bona part de la serra és paratge natural i els pobles tenen normes pròpies sobre pedra, teulades, colors i fusteria. Abans de comprar per reformar:
+
+    1. Demana a l'ajuntament què s'hi pot fer, per escrit.
+    2. Comprova que les ampliacions antigues tenguessin llicència.
+    3. Compta amb terminis més llargs que a la ciutat.
+
+    ## El més pràctic
+
+    Mira l'accés quan plou, on s'aparca, d'on ve l'aigua i com s'encalenteix la casa el gener. Són les preguntes que farà qualsevol comprador, i per això, si vens, convé tenir la resposta preparada.

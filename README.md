@@ -1,6 +1,15 @@
 # Isla Paraíso Autopilot
 
-Sistema que **diseña y publica solo** en el Instagram de **Isla Paraíso Properties** ([@islaparaiso.properties](https://www.instagram.com/islaparaiso.properties/)), la inmobiliaria de Inca. Es el mismo motor que usa Te Cubrimos, con la marca, los temas y los textos de la agencia.
+La **web** y el **Instagram** de Isla Paraíso Properties, la inmobiliaria de Inca, en un solo sitio.
+
+**La web** ([vista previa](https://sebastiaperellocoll.github.io/islaparaiso-autopilot/), cuando el repositorio sea público)
+
+- En castellano, inglés, alemán y catalán: 16 páginas, 11 zonas de Baleares, casas y noticias.
+- Calculadora del impuesto de compra, precios de 47 municipios y formulario que abre WhatsApp con el mensaje escrito.
+- Noticias que se publican solas el día que pone en su fecha. Una tarea semanal de Claude escribe las nuevas.
+- Sin cookies, sin servidor y sin cuota mensual.
+
+**Instagram** ([@islaparaiso.properties](https://www.instagram.com/islaparaiso.properties/))
 
 1. **Diseña las piezas** (imágenes, carruseles y reels con vídeo real) a partir de los textos de `content/posts.yaml`.
 2. **Publica** seis veces por semana, alternando: imagen o carrusel lunes, miércoles y viernes a las 14:00; reel martes y jueves a las 20:00 y sábados a las 11:30. Va media hora desplazado respecto a Te Cubrimos para que las dos cuentas no salgan a la vez.
@@ -8,11 +17,10 @@ Sistema que **diseña y publica solo** en el Instagram de **Isla Paraíso Proper
 4. **Página de enlaces** para la bio: vender, ver casas, alquilar, escribir y llamar.
 5. **Se mantiene solo**: renueva el token, no repite nunca una pieza, se salta festivos y cada mes una tarea de Claude rellena la cola.
 
-Viene con **64 publicaciones** (34 estáticas y 30 reels, unas 11 semanas). Todo funciona con herramientas gratuitas.
-
 ```
-content/posts.yaml ──► [Web y piezas]  imágenes + reels + página de enlaces ──► GitHub Pages
-                                                                                     │
+content/web, articulos, propiedades ─┐
+                                     ├─► [Web y piezas] ──► GitHub Pages ──► la web
+content/posts.yaml ──────────────────┘                           │
 config/schedule.yaml ─► [Publicar]  ¿hay franja abierta? ──► Instagram descarga la pieza y la publica
 ```
 
@@ -24,13 +32,28 @@ config/schedule.yaml ─► [Publicar]  ¿hay franja abierta? ──► Instagra
 1. *Settings → General → Danger Zone → Change visibility → Public.* Es necesario para que GitHub Pages sea gratis e Instagram pueda descargar las imágenes. El repositorio no contiene contraseñas ni datos de clientes.
 2. *Settings → Pages → Build and deployment → Source:* **Deploy from a branch** → rama `gh-pages`, carpeta `/ (root)` → *Save*.
 
-En unos minutos se abrirá la página de enlaces en `https://sebastiaperellocoll.github.io/islaparaiso-autopilot/`. Las imágenes y los reels ya están generados; se regeneran solos cada vez que cambia algo.
+En unos minutos se abre la web nueva en `https://sebastiaperellocoll.github.io/islaparaiso-autopilot/`. Es una **vista previa**: funciona entera, pero lleva «noindex» para que Google no la enseñe. La web actual de islaparaisoproperties.com sigue igual hasta que se cambie el dominio (apartado siguiente).
+
+### Cambiar el dominio (cuando la web nueva os guste)
+1. En `config/brand.yaml`, `publicacion.url_base: "https://www.islaparaisoproperties.com"`. Con eso la web pasa a ser visible para Google y se configura el dominio en GitHub.
+2. En IONOS → *Dominios y SSL → islaparaisoproperties.com → DNS*. Si el dominio está unido a MyWebsite, primero hay que desvincularlo de ese producto.
+
+   | Tipo | Nombre | Valor |
+   |---|---|---|
+   | CNAME | `www` | `sebastiaperellocoll.github.io` |
+   | A (cuatro) | `@` | `185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153` |
+
+   Borrad los registros A, AAAA o CNAME que hubiera para `www` y `@`. **No toquéis los MX ni los TXT** (son del correo).
+3. En GitHub → *Settings → Pages*: cuando aparezca el certificado, marcad **Enforce HTTPS**.
+4. En [Google Search Console](https://search.google.com/search-console): añadid la propiedad, verificadla (con un registro TXT en IONOS, o con la etiqueta HTML en `publicacion.google_verificacion`) y enviad el mapa `https://www.islaparaisoproperties.com/sitemap.xml`.
+
+Las direcciones de la web de antes (`/propiedades-venta/`, `/contacto/`, `/noticias/`, `/aviso-legal/`…) son las mismas en la nueva, así que no se pierde lo que Google ya conocía.
 
 ### 2. Prepara la cuenta de Instagram
 1. En la app: *Configuración → Tipo de cuenta y herramientas → Cambiar a cuenta profesional → Empresa*. Tiene que ser pública.
 2. Foto de perfil: `brand/avatar-instagram.png`.
 3. Biografía: la de `config/brand.yaml → marca.bio_instagram`.
-4. Enlace de la bio: `https://sebastiaperellocoll.github.io/islaparaiso-autopilot/`.
+4. Enlace de la bio: `https://sebastiaperellocoll.github.io/islaparaiso-autopilot/enlaces/`. Con el dominio cambiado será `https://www.islaparaisoproperties.com/enlaces/`.
 
 ### 3. Conecta Instagram (igual que con Te Cubrimos)
 1. En [developers.facebook.com](https://developers.facebook.com), abre la app que ya usas para Te Cubrimos (o crea otra).
@@ -53,15 +76,38 @@ Mientras no exista `IG_ACCESS_TOKEN`, el publicador termina sin hacer nada.
 
 | Campo | Por qué |
 |---|---|
-| `empresa.razon_social` y `empresa.nif` | La ley (art. 10 LSSI) pide que se identifique el titular en la página de enlaces. |
-| `empresa.whatsapp_e164` | Si el 670 96 94 27 tiene WhatsApp, escribe `"+34670969427"` y el botón aparece solo. |
+| `empresa.nif` | La ley (art. 10 LSSI) pide que esté en el aviso legal. Escribidlo vosotros: no está puesto. |
+| `empresa.perfiles` | Ficha de Google, Facebook, idealista… Ayudan a Google a relacionar la web con la agencia. |
 | `empresa.registro_agentes` | Solo si os inscribís en el Registro oficial de agentes inmobiliarios de Baleares: el número saldrá solo en todas las piezas, como exige la norma a los inscritos. |
 
 ---
 
-## Uso diario
+## La web, día a día
 
-Todo se puede hacer en la web de GitHub (lápiz ✏️ sobre el archivo → *Commit changes*). Al guardar, las piezas se regeneran solas.
+Todo se puede hacer en la web de GitHub (lápiz ✏️ sobre el archivo → *Commit changes*). Al guardar, la web se regenera sola en unos minutos. Si algo está mal escrito, el flujo falla, avisa de qué es y la web anterior sigue en pie.
+
+**Añadir una casa.** Copiad `content/propiedades/galilea.yaml` con otro nombre y cambiad los datos. Las fotos van en `site/fotos/casas/`, en JPG horizontal (1200 × 800). Sale sola en *Casas en venta* o *en alquiler*, en su zona, en la portada y en los cuatro idiomas, con el impuesto de compra calculado. Los datos que se dejan vacíos no aparecen. La letra del certificado energético es obligatoria en los anuncios.
+
+**Retirar una casa.** `borrador: true` en su archivo, o borradlo.
+
+**Añadir una noticia.** Un archivo en `content/articulos/<es|en|de|ca>/` llamado `AAAA-MM-DD-direccion.md`. Si la fecha es futura, espera a ese día. El formato está explicado al principio de `src/islaparaiso/articulos.py`.
+
+**Cambiar un texto.** `content/web/paginas/` (una página por archivo, con sus cuatro idiomas), `content/web/zonas/` (una zona por archivo) y `content/web/textos.yaml` (menús, botones y formulario).
+
+| Archivo | Qué tiene |
+|---|---|
+| `content/web/precios.yaml` | Precio por municipio. Lo usan la portada, las zonas, la tabla y los textos con `{precio:Inca}`. |
+| `content/web/impuestos.yaml` | Tramos del impuesto de compra: los usan la calculadora y las fichas de las casas. |
+| `content/seo/plan.md` | Qué página trabaja cada búsqueda, temas pendientes y reglas para las noticias. |
+| `site/web/` | Plantillas, estilos y el poco JavaScript que hay. |
+
+**Enlaces dentro de los textos:** `[vender](pag:vender)`, `[Inca](zona:inca)`, `[otra noticia](art:grupo)`, `[la casa](casa:galilea)`. Se traducen solos a la dirección de cada idioma y, si la página no existe, el programa avisa.
+
+Cada lunes, una tarea programada de Claude mira qué ha pasado con la vivienda en España y Baleares, escribe las noticias de la semana, actualiza los precios cuando sale el informe del mes y te manda un resumen.
+
+---
+
+## Instagram, día a día
 
 **Pausar todo:** `config/schedule.yaml → pausa_total: true`.
 **Días sin publicar y horarios:** `config/schedule.yaml`.
@@ -147,7 +193,7 @@ La cola no incluye inmuebles concretos. Se puede añadir una pieza por casa con 
 
 ## Cada mes
 
-Una tarea programada de Claude mira si la cola cubre el mes siguiente. Si no, escribe piezas nuevas (estáticas y reels, en los dos idiomas), comprueba los datos, las sube, revisa cómo quedan y te manda un resumen. Nunca publica por su cuenta: la publicación la hace GitHub a sus horas.
+Una tarea programada de Claude mira si la cola de Instagram cubre el mes siguiente. Si no, escribe piezas nuevas (estáticas y reels, en los dos idiomas), comprueba los datos, las sube, revisa cómo quedan y te manda un resumen. Nunca publica por su cuenta: la publicación la hace GitHub a sus horas.
 
 ---
 
@@ -157,9 +203,10 @@ Una tarea programada de Claude mira si la cola cubre el mes siguiente. Si no, es
 |---|---|
 | `config/brand.yaml` | Marca, contacto, enlaces, colores de cada tema, música de los reels. |
 | `config/schedule.yaml` | Días, horas, festivos y botón de pausa. |
-| `content/` | Publicaciones, hashtags, vídeos y datos comprobados. |
-| `templates/` | Diseño de las piezas (HTML y CSS) y dibujos. |
-| `site/` | Página de enlaces. |
+| `content/web`, `content/propiedades`, `content/articulos` | Textos de la web, casas y noticias. |
+| `content/posts.yaml`, `clips.yaml`, `hashtags.yaml`, `datos.yaml` | Publicaciones de Instagram, vídeos, hashtags y datos comprobados. |
+| `templates/` | Diseño de las piezas de Instagram y dibujos (la web usa los mismos). |
+| `site/` | Plantillas, letras y fotos de la web, y página de enlaces. |
 | `brand/` | Logotipo, foto de perfil y tipografías (licencia libre OFL). |
 | `src/islaparaiso/` | El programa. |
 | `state/` | Registro de lo publicado (lo actualiza el sistema). |
@@ -172,7 +219,8 @@ pip install -r requirements.txt && python -m playwright install chromium
 export PYTHONPATH=src
 python -m islaparaiso check                          # valida todo
 python -m islaparaiso clips --todos                  # descarga los vídeos de fondo
-python -m islaparaiso build                          # genera dist/ (página + piezas + reels)
+python -m islaparaiso build --site-only --sin-og     # solo la web, en un par de segundos (carpeta dist/)
+python -m islaparaiso build                          # genera dist/ entero (web + piezas + reels)
 python -m islaparaiso preview --days 60              # calendario y cuadrícula del perfil
 python -m islaparaiso caption documentos-vender-casa # ver el texto de una pieza
 python -m islaparaiso publish-due --dry-run          # simular la franja actual

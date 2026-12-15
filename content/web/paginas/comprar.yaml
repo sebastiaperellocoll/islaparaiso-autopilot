@@ -1,0 +1,188 @@
+clave: comprar
+tema: comprar
+dibujo: llave
+opcion: comprar
+categoria: comprar
+modificado: 2026-12-15
+es:
+  slug: comprar-casa-mallorca
+  menu: "Comprar"
+  titulo: "Comprar casa en Mallorca y Baleares | Isla Paraíso"
+  descripcion: "Buscamos tu casa en Mallorca, Menorca, Ibiza o Formentera. Cuánto ahorro necesitas, qué impuestos pagarás y qué revisar antes de dar una señal."
+  h1: "Comprar casa en Baleares, *paso a paso*"
+  entradilla: "Nos dices zona, presupuesto y qué no puede faltar. Buscamos, visitamos contigo y revisamos los papeles antes de que pongas dinero."
+  boton2: {a: calculadora, texto: "Calcular el impuesto"}
+  cuerpo: |
+    ## Primero, los números
+
+    Los bancos suelen prestar hasta el 80 % del precio de una vivienda habitual. El resto y los gastos salen de tus ahorros. En una casa de segunda mano de 300.000 €, más o menos, esto:
+
+    | Concepto | Importe |
+    |---|---|
+    | Entrada (20 %) | 60.000 € |
+    | Impuesto de compra (8 %) | 24.000 € |
+    | Notaría, Registro, gestoría y tasación | unos 3.000 € |
+    | **Ahorro necesario** | **unos 87.000 €** |
+
+    Si es tu primera casa puede que pagues bastante menos impuesto: hay tipos del 4 % y del 2 %, y hasta un 100 % de bonificación para menores de 30 años con requisitos. Hay un límite de precio, distinto en cada isla. Lo tienes en la [calculadora del impuesto](pag:calculadora).
+
+    ## Los pasos
+
+    1. **Pide una idea de hipoteca** antes de visitar. Así miras casas que puedes pagar y negocias con más fuerza.
+    2. **Visita con una lista.** Humedades, orientación, ruido, cubierta, gastos de comunidad. Vuelve a otra hora del día.
+    3. **Revisa los papeles.** Dueño, cargas, deudas, metros y licencias. En una casa de campo, mira siempre la situación urbanística.
+    4. **Firma las arras** cuando esté todo claro, con un plazo realista para la hipoteca.
+    5. **Notaría y llaves.** Después hay un mes para pagar el impuesto y se inscribe la casa en el Registro.
+
+    ## Qué hacemos nosotros
+
+    Te avisamos cuando entra algo que encaja, aunque aún no esté publicado. Visitamos contigo, pedimos la nota simple, comparamos el precio con lo que se vende cerca y te acompañamos a la notaría.
+
+    ## Elegir la zona
+
+    Con el mismo dinero, la casa cambia mucho según el pueblo. El precio medio de anuncio en [Inca](zona:inca) es de {precio:Inca} el metro cuadrado; en [Palma](zona:palma), de {precio:Palma}. Compara en [precios por municipio](pag:precios) y mira cómo es cada [zona](pag:zonas).
+  faq:
+    - p: "¿Cuánto tarda una compra?"
+      r: "Con hipoteca, lo habitual es dejar entre uno y dos meses entre las arras y la notaría. Sin hipoteca y con los papeles en orden, puede ser mucho menos."
+    - p: "¿Puedo recuperar las arras si el banco no me da la hipoteca?"
+      r: "Solo si el contrato lo dice. Se puede incluir una cláusula para ese caso, y conviene pedirla antes de firmar."
+    - p: "¿Qué es el valor de referencia?"
+      r: "El valor que pone el Catastro a cada casa. El impuesto se calcula sobre el precio o sobre ese valor, el que sea más alto. Se consulta gratis en la web del Catastro."
+    - p: "¿Segunda mano u obra nueva?"
+      r: "Cambia el impuesto. En segunda mano pagas el de transmisiones, del 8 % al 13 %. En obra nueva, el 10 % de IVA más un 1,5 % (2 % desde un millón)."
+en:
+  slug: buy-property-mallorca
+  menu: "Buy"
+  titulo: "Buy a house in Mallorca and the Balearics | Isla Paraíso"
+  descripcion: "We search for your home in Mallorca, Menorca, Ibiza or Formentera. What it really costs, which steps to follow and what to check before paying a deposit."
+  h1: "Buying a home in the Balearics, *step by step*"
+  entradilla: "Tell us your area, your budget and what you cannot do without. We search, visit with you and check the paperwork before you put any money down."
+  boton2: {a: calculadora, texto: "Calculate the tax"}
+  cuerpo: |
+    ## First, the numbers
+
+    Spanish banks usually lend up to 80% of the price for a main home, and less if you do not live in Spain (often 60% to 70%). The rest, plus costs, comes from your savings. For a resale home at €450,000, roughly:
+
+    | Item | Amount |
+    |---|---|
+    | Purchase tax (ITP) | €36,500 |
+    | Notary, land registry, admin and valuation | about €3,500 |
+    | **On top of the price** | **about €40,000** |
+
+    The tax rises in bands: 8% up to €400,000, 9% up to €600,000, 10% up to a million and more above that. The [tax calculator](pag:calculadora) works it out for any price.
+
+    ## The steps
+
+    1. **Get your NIE and a Spanish bank account** if you come from abroad. Start early: it takes time.
+    2. **Visit with a list.** Damp, orientation, noise, roof, community fees. Go back at a different time of day.
+    3. **Check the paperwork.** Owner, charges, debts, size and licences. For a country house, always check the planning situation.
+    4. **Sign the deposit contract (arras)** once everything is clear, usually with 10% of the price.
+    5. **Notary and keys.** You then have one month to pay the tax, and the home is entered in the land registry.
+
+    ## What we do
+
+    We tell you when something suitable comes in, even before it is published. We visit with you, order the land registry extract, compare the price with what is for sale nearby and go with you to the notary.
+
+    ## Choosing an area
+
+    The same money buys very different homes depending on the town. The average asking price in [Inca](zona:inca) is {precio:Inca} per square metre; in [Palma](zona:palma) it is {precio:Palma}. Compare [prices by town](pag:precios) and read about each [area](pag:zonas).
+  faq:
+    - p: "Do I need a lawyer?"
+      r: "It is not compulsory, but we recommend an independent one, especially if you do not speak Spanish. The notary checks that the signing is legal, but does not represent you."
+    - p: "How long does it take to buy?"
+      r: "With a mortgage, one to two months between the deposit contract and the notary is normal. Without one, and with the paperwork in order, it can be much faster."
+    - p: "Can I get my deposit back if the bank says no?"
+      r: "Only if the contract says so. A clause for that can be included, and it is worth asking for it before you sign."
+    - p: "Resale or new build?"
+      r: "The tax is different. Resale: the transfer tax, 8% to 13%. New build: 10% VAT plus 1.5% stamp duty (2% from one million euros)."
+de:
+  slug: haus-kaufen-mallorca
+  menu: "Kaufen"
+  titulo: "Haus oder Wohnung auf Mallorca kaufen | Isla Paraíso"
+  descripcion: "Wir suchen Ihre Immobilie auf Mallorca, Menorca, Ibiza oder Formentera: Was der Kauf wirklich kostet, welche Schritte nötig sind und was man prüft."
+  h1: "Eine Immobilie auf den Balearen kaufen, *Schritt für Schritt*"
+  entradilla: "Sie nennen uns Region, Budget und was nicht fehlen darf. Wir suchen, besichtigen mit Ihnen und prüfen die Unterlagen, bevor Sie Geld überweisen."
+  boton2: {a: calculadora, texto: "Steuer berechnen"}
+  cuerpo: |
+    ## Zuerst die Zahlen
+
+    Spanische Banken finanzieren bei einem Hauptwohnsitz meist bis zu 80 % des Kaufpreises, bei Käufern mit Wohnsitz im Ausland weniger (häufig 60 % bis 70 %). Der Rest und die Nebenkosten kommen aus Eigenkapital. Bei einer Bestandsimmobilie für 450.000 € etwa:
+
+    | Posten | Betrag |
+    |---|---|
+    | Grunderwerbsteuer (ITP) | 36.500 € |
+    | Notar, Grundbuch, Abwicklung und Gutachten | rund 3.500 € |
+    | **Zusätzlich zum Kaufpreis** | **rund 40.000 €** |
+
+    Die Steuer steigt in Stufen: 8 % bis 400.000 €, 9 % bis 600.000 €, 10 % bis zu einer Million, darüber mehr. Der [Steuerrechner](pag:calculadora) zeigt den Betrag für jeden Preis.
+
+    ## Die Schritte
+
+    1. **NIE und spanisches Bankkonto** besorgen, wenn Sie aus dem Ausland kommen. Früh anfangen, das dauert.
+    2. **Mit einer Liste besichtigen.** Feuchtigkeit, Ausrichtung, Lärm, Dach, Gemeinschaftskosten. Kommen Sie zu einer anderen Tageszeit wieder.
+    3. **Unterlagen prüfen.** Eigentümer, Lasten, Schulden, Fläche und Genehmigungen. Bei einer Finca immer die baurechtliche Lage.
+    4. **Anzahlungsvertrag (Arras) unterschreiben,** wenn alles klar ist, üblicherweise mit 10 % des Preises.
+    5. **Notar und Schlüssel.** Danach haben Sie einen Monat, um die Steuer zu zahlen, und das Haus wird ins Grundbuch eingetragen.
+
+    ## Was wir übernehmen
+
+    Wir melden uns, wenn etwas Passendes kommt, auch bevor es veröffentlicht ist. Wir besichtigen mit Ihnen, holen den Grundbuchauszug ein, vergleichen den Preis mit dem Angebot in der Nähe und begleiten Sie zum Notar.
+
+    ## Die richtige Region
+
+    Für dasselbe Geld bekommen Sie je nach Ort ganz unterschiedliche Häuser. In [Inca](zona:inca) liegt der durchschnittliche Angebotspreis bei {precio:Inca} pro Quadratmeter, in [Palma](zona:palma) bei {precio:Palma}. Vergleichen Sie die [Preise nach Gemeinden](pag:precios) und lesen Sie mehr über jede [Region](pag:zonas).
+  faq:
+    - p: "Brauche ich einen Anwalt?"
+      r: "Vorgeschrieben ist er nicht, wir empfehlen aber einen unabhängigen, vor allem wenn Sie kein Spanisch sprechen. Der spanische Notar prüft die Beurkundung, vertritt aber nicht Ihre Interessen."
+    - p: "Wie lange dauert ein Kauf?"
+      r: "Mit Hypothek liegen zwischen Anzahlungsvertrag und Notar meist ein bis zwei Monate. Ohne Finanzierung und mit vollständigen Unterlagen geht es deutlich schneller."
+    - p: "Bekomme ich die Anzahlung zurück, wenn die Bank ablehnt?"
+      r: "Nur wenn es im Vertrag steht. Eine solche Klausel lässt sich aufnehmen. Fragen Sie danach, bevor Sie unterschreiben."
+    - p: "Bestand oder Neubau?"
+      r: "Die Steuer ist eine andere. Bestand: Grunderwerbsteuer von 8 % bis 13 %. Neubau: 10 % Mehrwertsteuer plus 1,5 % Beurkundungssteuer (2 % ab einer Million Euro)."
+ca:
+  slug: comprar-casa-mallorca
+  menu: "Comprar"
+  titulo: "Comprar casa a Mallorca i les Balears | Isla Paraíso"
+  descripcion: "Cercam la teva casa a Mallorca, Menorca, Eivissa o Formentera. Quants doblers necessites, quins imposts pagaràs i què has de revisar abans de donar res."
+  h1: "Comprar casa a les Balears, *passa a passa*"
+  entradilla: "Ens dius zona, pressupost i què no hi pot faltar. Cercam, visitam amb tu i revisam els papers abans que hi posis doblers."
+  boton2: {a: calculadora, texto: "Calcular l'impost"}
+  cuerpo: |
+    ## Primer, els números
+
+    Els bancs solen deixar fins al 80 % del preu d'un habitatge habitual. La resta i les despeses surten dels teus estalvis. En una casa de segona mà de 300.000 €, més o manco, això:
+
+    | Concepte | Import |
+    |---|---|
+    | Entrada (20 %) | 60.000 € |
+    | Impost de compra (8 %) | 24.000 € |
+    | Notaria, Registre, gestoria i taxació | uns 3.000 € |
+    | **Estalvi necessari** | **uns 87.000 €** |
+
+    Si és la teva primera casa pot ser que paguis bastant menys impost: hi ha tipus del 4 % i del 2 %, i fins a un 100 % de bonificació per a menors de 30 anys amb requisits. Hi ha un límit de preu, diferent a cada illa. Ho tens a la [calculadora de l'impost](pag:calculadora).
+
+    ## Les passes
+
+    1. **Demana una idea d'hipoteca** abans de visitar. Així mires cases que pots pagar i negocies amb més força.
+    2. **Visita amb una llista.** Humitats, orientació, renou, coberta, despeses de comunitat. Torna-hi a una altra hora del dia.
+    3. **Revisa els papers.** Propietari, càrregues, deutes, metres i llicències. En una casa de fora vila, mira sempre la situació urbanística.
+    4. **Firma les arres** quan estigui tot clar, amb un termini realista per a la hipoteca.
+    5. **Notaria i claus.** Després hi ha un mes per pagar l'impost i s'inscriu la casa al Registre.
+
+    ## Què feim nosaltres
+
+    T'avisam quan entra qualque cosa que encaixa, encara que no estigui publicada. Visitam amb tu, demanam la nota simple, comparam el preu amb el que es ven a prop i t'acompanyam a la notaria.
+
+    ## Triar la zona
+
+    Amb els mateixos doblers, la casa canvia molt segons el poble. El preu mitjà d'anunci a [Inca](zona:inca) és de {precio:Inca} el metre quadrat; a [Palma](zona:palma), de {precio:Palma}. Compara a [preus per municipi](pag:precios) i mira com és cada [zona](pag:zonas).
+  faq:
+    - p: "Quant de temps dura una compra?"
+      r: "Amb hipoteca, el més habitual és deixar entre un i dos mesos entre les arres i la notaria. Sense hipoteca i amb els papers en ordre, pot ser molt menys."
+    - p: "Puc recuperar les arres si el banc no em dona la hipoteca?"
+      r: "Només si el contracte ho diu. S'hi pot posar una clàusula per a aquest cas, i convé demanar-la abans de firmar."
+    - p: "Què és el valor de referència?"
+      r: "El valor que posa el Cadastre a cada casa. L'impost es calcula sobre el preu o sobre aquest valor, el que sigui més alt. Es consulta gratis a la web del Cadastre."
+    - p: "Segona mà o obra nova?"
+      r: "Canvia l'impost. En segona mà pagues el de transmissions, del 8 % al 13 %. En obra nova, el 10 % d'IVA més un 1,5 % (2 % a partir d'un milió)."

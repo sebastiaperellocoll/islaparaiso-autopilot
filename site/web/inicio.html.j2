@@ -1,0 +1,22 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}
+<div class="portada"><div class="ancho">
+  <div class="txt"><h1>{{ x.h1|rich }}</h1><p class="lead">{{ x.entradilla }}</p>
+    <div class="fila"><a class="btn" href="{{ u('valoracion') }}">{{ x.boton1 }} {{ z.flecha() }}</a><a class="btn linea" href="{{ wa() }}" rel="noopener">{{ z.wasap() }}{{ t('whatsapp') }}</a></div></div>
+  <div class="arcos"><div class="arco">{{ foto('catedral', '(min-width:980px) 180px, 30vw', 'eager') }}</div><div class="arco">{{ foto('soller', '(min-width:980px) 210px, 36vw', 'eager') }}</div><div class="arco">{{ foto('cala', '(min-width:980px) 160px, 28vw', 'eager') }}</div></div>
+</div></div>
+<section><div class="ancho"><div class="cabeza"><h2>{{ x.puertas_titulo|rich }}</h2></div>
+  <div class="puertas">{% for k, dib in (('vender','cartel'),('comprar','llave'),('alquilar','ventana'),('extranjeros','maleta')) %}{% set q = x.puertas[k] %}
+    <a class="puerta" style="--c:{{ temas[k].color }}" href="{{ u(k) }}"><span><h3>{{ q.titulo }}</h3><p>{{ q.texto }}</p><span class="mas">{{ t('saber_mas') }} {{ z.flecha() }}</span></span>{{ dibujo(dib) }}</a>{% endfor %}</div></div></section>
+{% set cs = w.casas_de(i) %}{% if cs %}
+<section class="banda"><div class="ancho"><div class="cabeza lado"><h2>{{ x.casas_titulo|rich }}</h2><a class="btn linea" href="{{ u('venta') }}">{{ t('ver_casas') }} {{ z.flecha() }}</a></div>
+  <div class="casas {{ 'una' if cs|length == 1 }}">{% for c in cs[:4] %}{{ z.casa(c) }}{% endfor %}</div></div></section>{% endif %}
+<section class="oscura"><div class="ancho dos"><div><h2>{{ x.calc_titulo|rich }}</h2><p class="lead" style="margin:16px 0 26px">{{ x.calc_texto }}</p><a class="btn hueco" href="{{ u('calculadora') }}">{{ t('calc_abrir') }} {{ z.flecha() }}</a></div>{{ z.calculadora(False) }}</div></section>
+<section><div class="ancho dos"><div><h2>{{ x.como_titulo|rich }}</h2><div class="prosa" style="margin-top:20px">{{ md(x.cuerpo) }}</div></div><div>{{ z.formulario('vender') }}</div></div></section>
+<section class="arena"><div class="ancho"><div class="cabeza"><h2>{{ x.zonas_titulo|rich }}</h2><p class="lead">{{ x.zonas_texto }}</p></div>
+  <div class="zonas"><div><h3>{{ t('isla_mallorca') }}</h3><ul>{% for k, q in zonas.items() if q.isla == 'mallorca' %}<li><a class="etiqueta" href="{{ u('zona:' ~ k) }}">{{ q[i].nombre }}</a></li>{% endfor %}</ul><h3 style="margin-top:30px">{{ t('isla_otras') }}</h3><ul>{% for k, q in zonas.items() if q.isla != 'mallorca' %}<li><a class="etiqueta" href="{{ u('zona:' ~ k) }}">{{ q[i].nombre }}</a></li>{% endfor %}</ul></div>
+  <div><h3>{{ x.precios_titulo }}</h3>{% set ms = w.municipios()|selectattr('nombre', 'in', ('Inca','Palma','Alcúdia','Sóller','Manacor','Maó','Eivissa'))|list %}<div style="margin-top:12px">{{ z.barras(ms, 7800) }}</div><p class="chico" style="margin-top:14px">{{ t('precio_medio') }}, €/m². {{ t('fuente') }}: {{ w.precios.fuente[i] }}. <a href="{{ u('precios') }}">{{ paginas['precios'][i].menu }}</a></p></div></div></div></section>
+{% set ns = w.tarjetas(i, 3) %}{% if ns %}
+<section><div class="ancho"><div class="cabeza lado"><h2>{{ x.noticias_titulo|rich }}</h2><a class="btn linea" href="{{ u('noticias') }}">{{ t('todas_noticias') }} {{ z.flecha() }}</a></div><div class="notas">{% for n in ns %}{{ z.nota(n) }}{% endfor %}</div></div></section>{% endif %}
+<section class="banda"><div class="ancho dos"><h2>{{ t('faq') }}</h2>{{ z.faq(x.faq) }}</div></section>
+{% endblock %}

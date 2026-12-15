@@ -1,0 +1,68 @@
+# Casa en venta. Para añadir otra: copiad este archivo con otro nombre y cambiad los datos.
+# Las fotos van en site/fotos/casas/ en JPG horizontal (1200 × 800) y aquí se escribe su nombre sin «.jpg».
+# Los campos vacíos no salen en la web. Para retirar una casa, poned «borrador: true» o borrad el archivo.
+clave: galilea
+ref: "IP-001"
+operacion: venta          # venta | alquiler
+zona: tramuntana          # una de content/web/zonas
+municipio: "Galilea (Puigpunyent)"
+precio: 1180000
+habitaciones:             # ⚠ faltan estos datos: ponedlos y aparecen solos
+banos:
+construidos:
+parcela:
+energia:                  # ⚠ letra del certificado energético (obligatoria en los anuncios)
+fotos: [galilea-1]
+modificado: 2026-12-16
+es:
+  slug: casa-en-galilea
+  titulo: "Casa en venta en Galilea, Puigpunyent | Isla Paraíso"
+  descripcion: "Casa con vistas en Galilea (Puigpunyent), en la sierra de Tramuntana: terraza, porche y cochera. 1.180.000 €. Pide información o visita por WhatsApp."
+  h1: "Casa con vistas en *Galilea*"
+  resumen: "Terraza, porche y cochera en un pueblo de la sierra de Tramuntana."
+  alt: "Casa en venta en Galilea con terraza superior, porche, cochera y patio de piedra"
+  cuerpo: |
+    Vivienda en Galilea, un pueblo pequeño de la sierra de Tramuntana que pertenece al municipio de Puigpunyent. Tiene unas vistas impresionantes y muchas opciones para adaptarla a tu gusto.
+
+    En el exterior hay una terraza grande en la planta alta, porche, cochera y un patio empedrado.
+
+    Si piensas en hacer obras, recuerda que es una zona protegida: te ayudamos a saber qué se puede hacer antes de decidirte. Más sobre la zona en [sierra de Tramuntana](zona:tramuntana).
+en:
+  slug: house-in-galilea
+  titulo: "House for sale in Galilea, Puigpunyent, Mallorca"
+  descripcion: "House with views in Galilea (Puigpunyent), in Mallorca's Tramuntana mountains: terrace, porch and garage. €1,180,000. Ask for details or a viewing."
+  h1: "House with views in *Galilea*"
+  resumen: "Terrace, porch and garage in a village in the Tramuntana mountains."
+  alt: "House for sale in Galilea with an upper terrace, porch, garage and stone-paved yard"
+  cuerpo: |
+    A house in Galilea, a small village in the Tramuntana mountains that belongs to Puigpunyent. It has impressive views and plenty of scope to adapt it to your taste.
+
+    Outside there is a large upper terrace, a porch, a garage and a stone-paved yard.
+
+    If you are thinking of building work, bear in mind that this is a protected area: we will help you find out what is allowed before you decide. More about the area in [Serra de Tramuntana](zona:tramuntana).
+de:
+  slug: haus-in-galilea
+  titulo: "Haus in Galilea, Puigpunyent (Mallorca) zu verkaufen"
+  descripcion: "Haus mit Aussicht in Galilea (Puigpunyent) in der Serra de Tramuntana: Terrasse, überdachte Veranda und Garage. 1.180.000 €. Infos und Besichtigung."
+  h1: "Haus mit Aussicht in *Galilea*"
+  resumen: "Terrasse, Veranda und Garage in einem Dorf der Serra de Tramuntana."
+  alt: "Haus in Galilea mit großer oberer Terrasse, Veranda, Garage und gepflastertem Hof"
+  cuerpo: |
+    Ein Haus in Galilea, einem kleinen Dorf in der Serra de Tramuntana, das zur Gemeinde Puigpunyent gehört. Es bietet eine beeindruckende Aussicht und viel Spielraum, um es nach Ihrem Geschmack zu gestalten.
+
+    Außen gibt es eine große Terrasse im Obergeschoss, eine überdachte Veranda, eine Garage und einen mit Naturstein gepflasterten Hof.
+
+    Wenn Sie umbauen möchten: Das Gebiet ist geschützt. Wir helfen Ihnen zu klären, was erlaubt ist, bevor Sie sich entscheiden. Mehr zur Gegend unter [Serra de Tramuntana](zona:tramuntana).
+ca:
+  slug: casa-a-galilea
+  titulo: "Casa en venda a Galilea, Puigpunyent | Isla Paraíso"
+  descripcion: "Casa amb vistes a Galilea (Puigpunyent), a la serra de Tramuntana: terrassa, porxo i cotxeria. 1.180.000 €. Demana informació o visita per WhatsApp."
+  h1: "Casa amb vistes a *Galilea*"
+  resumen: "Terrassa, porxo i cotxeria en un poble de la serra de Tramuntana."
+  alt: "Casa en venda a Galilea amb terrassa superior, porxo, cotxeria i pati de pedra"
+  cuerpo: |
+    Habitatge a Galilea, un poble petit de la serra de Tramuntana que pertany al municipi de Puigpunyent. Té unes vistes impressionants i moltes opcions per adaptar-la al teu gust.
+
+    A l'exterior hi ha una terrassa gran a la planta alta, porxo, cotxeria i un pati empedrat.
+
+    Si penses a fer obres, recorda que és una zona protegida: t'ajudam a saber què s'hi pot fer abans de decidir-te. Més sobre la zona a [serra de Tramuntana](zona:tramuntana).

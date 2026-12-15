@@ -1,0 +1,127 @@
+clave: pla
+orden: 3
+isla: mallorca
+dibujo: pueblo
+modificado: 2026-12-15
+es:
+  slug: pla-de-mallorca
+  nombre: "El Pla"
+  resumen: "Sineu, Petra, Algaida, Porreres y Sencelles: el interior más tranquilo y casi siempre el más asequible."
+  titulo: "Casas en el Pla de Mallorca: Sineu, Petra y Algaida"
+  descripcion: "Vender o comprar en el centro de Mallorca: precios en Algaida, Petra, Porreres, Sencelles y Sineu, y qué revisar en una casa de pueblo o una finca."
+  h1: "Vender o comprar *en el Pla*"
+  entradilla: "El llano del centro de la isla: pueblos de piedra, campos de almendros y cereal, y los precios más bajos de Mallorca."
+  pregunta: "¿Tienes una casa en el Pla?"
+  cuerpo: |
+    ## Cómo se vive
+
+    Es la Mallorca que no vive del verano. En Sineu hay mercado los miércoles, y Sineu y Petra tienen tren a Palma. Algaida y Sencelles quedan más cerca de la capital; Petra y Porreres, más lejos y más tranquilos. Para casi todo lo demás hace falta coche.
+
+    ## Si miras una finca
+
+    Una casa de campo se compra dos veces: una con el corazón y otra con los papeles. Antes de dar una señal, comprueba:
+
+    - **Que lo construido sea legal.** Piscinas, porches y casetas sin licencia son frecuentes. Pide un informe urbanístico en el ayuntamiento.
+    - **El agua.** De red, de pozo con permiso o en camión.
+    - **La luz.** De red o con placas y baterías.
+    - **El acceso y las servidumbres.** Que el camino sea tuyo o tengas derecho de paso.
+
+    ## Si vendes
+
+    El comprador suele venir de Palma o de fuera de España y decide por las fotos y los papeles. Tener claro qué es legal y qué no, desde el principio, evita meses de idas y venidas.
+
+    ## Precios
+
+    De {precio:Petra} el metro cuadrado en Petra a {precio:Sencelles} en Sencelles, según los anuncios.
+en:
+  slug: central-mallorca
+  nombre: "Central Mallorca"
+  resumen: "Sineu, Petra, Algaida, Porreres and Sencelles: the quiet interior, and usually the most affordable."
+  titulo: "Country homes in central Mallorca: Sineu, Petra, Algaida"
+  descripcion: "Buying or selling in the centre of Mallorca: asking prices in Algaida, Petra, Porreres, Sencelles and Sineu, and what to check in a finca or village house."
+  h1: "Buying or selling *in central Mallorca*"
+  entradilla: "The plain in the middle of the island, known as the Pla: stone villages, almond trees and cereal fields, and the lowest prices in Mallorca."
+  pregunta: "Do you own a home in central Mallorca?"
+  cuerpo: |
+    ## What it is like to live here
+
+    This is the Mallorca that does not depend on summer. Sineu has its market on Wednesdays, and both Sineu and Petra have a train to Palma. Algaida and Sencelles are closer to the capital; Petra and Porreres are further away and quieter. For almost everything else you will need a car.
+
+    ## If you are looking at a finca
+
+    You fall in love with a country house first; then come the papers. Before paying a deposit, check:
+
+    - **That what is built is legal.** Pools, porches and sheds without a licence are common. Ask the town hall for a planning report.
+    - **Water.** Mains, a licensed well or delivered by lorry.
+    - **Electricity.** Mains, or solar panels with batteries.
+    - **Access.** That the track is yours or you have a right of way.
+
+    If you are not an EU citizen, rural land may also need a military authorisation.
+
+    ## If you are selling
+
+    Buyers often come from Palma or from abroad and decide on photos and paperwork. Being clear from the start about what is legal and what is not saves months.
+
+    ## Prices
+
+    From {precio:Petra} per square metre in Petra to {precio:Sencelles} in Sencelles, going by adverts.
+de:
+  slug: inselmitte-mallorca
+  nombre: "Inselmitte"
+  resumen: "Sineu, Petra, Algaida, Porreres und Sencelles: das ruhige Landesinnere, meist am günstigsten."
+  titulo: "Finca in der Inselmitte Mallorcas: Sineu, Petra, Algaida"
+  descripcion: "Kaufen oder verkaufen in der Mitte Mallorcas: Angebotspreise in Algaida, Petra, Porreres, Sencelles und Sineu und worauf man bei einer Finca achtet."
+  h1: "Kaufen oder verkaufen *in der Inselmitte*"
+  entradilla: "Die Ebene in der Mitte der Insel heißt Pla: Dörfer aus Stein, Mandelbäume und Getreidefelder und die niedrigsten Preise Mallorcas."
+  pregunta: "Haben Sie eine Immobilie in der Inselmitte?"
+  cuerpo: |
+    ## So lebt es sich hier
+
+    Das ist das Mallorca, das nicht vom Sommer lebt. In Sineu ist mittwochs Markt, und von Sineu und Petra fährt ein Zug nach Palma. Algaida und Sencelles liegen näher an der Hauptstadt, Petra und Porreres weiter weg und ruhiger. Für fast alles andere brauchen Sie ein Auto.
+
+    ## Wenn Sie eine Finca suchen
+
+    Bei einer Finca entscheidet erst das Herz und dann das Papier. Bevor Sie anzahlen, prüfen Sie:
+
+    - **Ob alles legal gebaut ist.** Pools, Terrassen und Schuppen ohne Genehmigung sind häufig. Verlangen Sie eine baurechtliche Auskunft der Gemeinde.
+    - **Wasser.** Leitung, genehmigter Brunnen oder Tankwagen.
+    - **Strom.** Netzanschluss oder Solaranlage mit Batterien.
+    - **Zufahrt.** Ob der Weg Ihnen gehört oder ein Wegerecht besteht.
+
+    ## Wenn Sie verkaufen
+
+    Käufer kommen oft aus Palma oder aus dem Ausland und entscheiden nach Fotos und Unterlagen. Wer von Anfang an klarstellt, was genehmigt ist und was nicht, spart Monate.
+
+    ## Preise
+
+    Von {precio:Petra} pro Quadratmeter in Petra bis {precio:Sencelles} in Sencelles, laut Anzeigen.
+ca:
+  slug: pla-de-mallorca
+  nombre: "El Pla"
+  resumen: "Sineu, Petra, Algaida, Porreres i Sencelles: l'interior més tranquil i quasi sempre el més assequible."
+  titulo: "Cases al Pla de Mallorca: Sineu, Petra i Algaida"
+  descripcion: "Vendre o comprar al centre de Mallorca: preus a Algaida, Petra, Porreres, Sencelles i Sineu, i què s'ha de revisar en una casa de poble o una finca."
+  h1: "Vendre o comprar *al Pla*"
+  entradilla: "El pla del centre de l'illa: pobles de pedra, camps d'ametlers i cereal, i els preus més baixos de Mallorca."
+  pregunta: "Tens una casa al Pla?"
+  cuerpo: |
+    ## Com s'hi viu
+
+    És la Mallorca que no viu de l'estiu. A Sineu hi ha mercat el dimecres, i Sineu i Petra tenen tren a Palma. Algaida i Sencelles queden més a prop de Ciutat; Petra i Porreres, més enfora i més tranquils. Per a quasi tota la resta cal cotxe.
+
+    ## Si mires una finca
+
+    Una casa de fora vila es compra dues vegades: una amb el cor i l'altra amb els papers. Abans de donar res, comprova:
+
+    - **Que el que hi ha construït sigui legal.** Piscines, porxos i casetes sense llicència n'hi ha moltes. Demana un informe urbanístic a l'ajuntament.
+    - **L'aigua.** De xarxa, de pou amb permís o amb camió.
+    - **La llum.** De xarxa o amb plaques i bateries.
+    - **L'accés i les servituds.** Que el camí sigui teu o hi tenguis dret de pas.
+
+    ## Si vens
+
+    El comprador sol venir de Palma o de fora d'Espanya i decideix per les fotos i els papers. Tenir clar què és legal i què no, des del principi, evita mesos d'anades i vengudes.
+
+    ## Preus
+
+    De {precio:Petra} el metre quadrat a Petra a {precio:Sencelles} a Sencelles, segons els anuncis.

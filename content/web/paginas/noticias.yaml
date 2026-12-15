@@ -1,0 +1,49 @@
+clave: noticias
+plantilla: noticias
+tema: marca
+dibujo: mercado
+modificado: 2026-12-15
+es:
+  slug: noticias
+  menu: "Noticias"
+  titulo: "Noticias de vivienda en Baleares: precios, leyes e impuestos"
+  descripcion: "Noticias y guías de vivienda en Baleares y España: precios, hipotecas, alquiler, normativa e impuestos, con sus fuentes y explicado para que se entienda."
+  h1: "Vivienda en Baleares, *explicada*"
+  entradilla: "Precios, leyes, impuestos e hipotecas. Qué ha cambiado, a quién afecta y qué puedes hacer. Siempre con la fuente."
+  cuerpo: |
+    ## Cómo escribimos estas noticias
+
+    Contamos lo que está en vigor y avisamos cuando algo solo se ha anunciado. Cada texto lleva su fecha y sus fuentes: BOE y BOIB, INE, Registradores, Banco de España y los medios que citamos. Si ves un error, [escríbenos](pag:contacto) y lo corregimos.
+en:
+  slug: news
+  menu: "News"
+  titulo: "Balearic property news: prices, laws and taxes"
+  descripcion: "News and guides on housing in Mallorca, the Balearics and Spain: prices, mortgages, letting, rules and taxes, with sources and in plain English."
+  h1: "Balearic property news, *explained*"
+  entradilla: "Prices, laws, taxes and mortgages. What has changed, who it affects and what you can do. Always with the source."
+  cuerpo: |
+    ## How we write these pieces
+
+    We report what is in force and say so when something has only been announced. Every piece carries its date and its sources: official gazettes, the Spanish statistics office, land registrars, the Bank of Spain and the media we quote. If you spot a mistake, [write to us](pag:contacto) and we will correct it.
+de:
+  slug: aktuelles
+  menu: "Aktuelles"
+  titulo: "Immobilien-News Balearen: Preise, Gesetze und Steuern"
+  descripcion: "Nachrichten und Ratgeber zum Wohnungsmarkt auf Mallorca und den Balearen: Preise, Hypotheken, Vermietung, Gesetze und Steuern, mit Quellen."
+  h1: "Der Wohnungsmarkt der Balearen, *verständlich erklärt*"
+  entradilla: "Preise, Gesetze, Steuern und Hypotheken. Was sich geändert hat, wen es betrifft und was Sie tun können. Immer mit Quelle."
+  cuerpo: |
+    ## Wie wir diese Beiträge schreiben
+
+    Wir berichten, was gilt, und sagen es dazu, wenn etwas nur angekündigt ist. Jeder Beitrag hat ein Datum und Quellen: Amtsblätter, das spanische Statistikamt, die Grundbuchämter, die spanische Zentralbank und die Medien, die wir zitieren. Wenn Ihnen ein Fehler auffällt, [schreiben Sie uns](pag:contacto), und wir korrigieren ihn.
+ca:
+  slug: noticies
+  menu: "Notícies"
+  titulo: "Notícies d'habitatge a les Balears: preus, lleis i imposts"
+  descripcion: "Notícies i guies d'habitatge a les Balears i Espanya: preus, hipoteques, lloguer, normativa i imposts, amb les fonts i explicat perquè s'entengui."
+  h1: "L'habitatge a les Balears, *explicat*"
+  entradilla: "Preus, lleis, imposts i hipoteques. Què ha canviat, a qui afecta i què pots fer. Sempre amb la font."
+  cuerpo: |
+    ## Com escrivim aquestes notícies
+
+    Contam el que és en vigor i avisam quan una cosa només s'ha anunciat. Cada text duu la data i les fonts: BOE i BOIB, INE, Registradors, Banc d'Espanya i els mitjans que citam. Si hi veus un error, [escriu-nos](pag:contacto) i el corregim.

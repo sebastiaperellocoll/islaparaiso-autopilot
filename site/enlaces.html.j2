@@ -10,10 +10,11 @@
 <meta property="og:title" content="{{ brand.marca.nombre }}">
 <meta property="og:description" content="Vender, comprar y alquilar en Mallorca">
 <meta property="og:image" content="{{ base_url }}/assets/avatar-instagram.png">
-<link rel="icon" href="assets/simbolo.svg" type="image/svg+xml">
+<link rel="canonical" href="{{ base_url }}/enlaces/">
+<link rel="icon" href="{{ base }}/assets/simbolo.svg" type="image/svg+xml">
 <style>
-@font-face { font-family: 'Merriweather'; font-weight: 300 900; font-display: swap; src: url('assets/fonts/merriweather-latin-standard-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Montserrat'; font-weight: 100 900; font-display: swap; src: url('assets/fonts/montserrat-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Merriweather'; font-weight: 300 900; font-display: swap; src: url('{{ base }}/assets/fonts/merriweather-latin-standard-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-weight: 100 900; font-display: swap; src: url('{{ base }}/assets/fonts/montserrat-latin-wght-normal.woff2') format('woff2'); }
 :root { --pizarra: #31373E; --gris: #59626B; --niebla: #E3E8E8; --cal: #F7F7F3; }
 * { box-sizing: border-box; margin: 0; }
 body { font-family: Montserrat, "Helvetica Neue", Arial, sans-serif; font-weight: 500; color: var(--pizarra); background: var(--cal); line-height: 1.45; }
@@ -42,7 +43,7 @@ footer p + p { margin-top: 8px; }
 </head>
 <body>
 <header class="cab"><div class="ancho">
-  <img src="assets/logo.svg" alt="{{ brand.marca.nombre }}" width="344" height="121">
+  <img src="{{ base }}/assets/logo.svg" alt="{{ brand.marca.nombre }}" width="344" height="121">
   <h1>¿En qué te ayudamos?</h1>
   <p>Vender, comprar y alquilar en Mallorca.<br><span lang="en">Selling, buying and letting in Mallorca.</span></p>
   {{ dibujo|safe }}

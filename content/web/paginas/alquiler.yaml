@@ -1,0 +1,119 @@
+clave: alquiler
+plantilla: casas
+tema: alquilar
+dibujo: puerta
+modificado: 2026-12-15
+es:
+  slug: propiedades-alquiler
+  menu: "Casas en alquiler"
+  titulo: "Alquiler de larga duración en Mallorca y Baleares | Isla Paraíso"
+  descripcion: "Pisos y casas en alquiler de larga duración en Mallorca y Baleares. Qué papeles te pedirán, cuánto hay que pagar al entrar y qué dice la ley en 2026."
+  h1: "Alquiler *de larga duración*"
+  entradilla: "Casas para vivir todo el año. Dinos cuántos sois, en qué zona y para cuándo."
+  cuerpo: |
+    ## Qué te van a pedir
+
+    Las últimas nóminas, el contrato de trabajo o la declaración de la renta si eres autónomo, y el DNI o el NIE. Tenerlo preparado ayuda: muchos pisos se alquilan en pocos días.
+
+    ## Cuánto hay que pagar al entrar
+
+    - El **primer mes**.
+    - Un mes de **fianza**, que el propietario deposita en el IBAVI.
+    - Como mucho, **dos meses más** de garantía.
+
+    No te pueden cobrar los gastos de la agencia ni los del contrato, ni obligarte a pagar un seguro de impago. Los paga el propietario.
+
+    ## Cuánto puedes quedarte
+
+    Si es tu vivienda habitual, al menos cinco años, o siete si el propietario es una empresa. Puedes irte a partir de los seis meses avisando con 30 días.
+  faq:
+    - p: "¿Qué diferencia hay con un alquiler de temporada?"
+      r: "El de temporada es para algo concreto y con fecha de fin: un trabajo, un curso, una obra en tu casa. Si vas a vivir ahí todo el año, te corresponde un contrato de vivienda habitual."
+    - p: "¿Pueden subirme el alquiler cada año?"
+      r: "Solo si lo dice el contrato y como diga el contrato. Si no dice nada, el máximo es el 2 % hasta finales de 2027."
+    - p: "¿Cuál es el municipio más barato de Baleares para alquilar?"
+      r: "Según los anuncios del segundo trimestre de 2026, Inca, con {alquiler:Inca} el metro cuadrado al mes. La media de Baleares en noviembre era de {alquiler:baleares}."
+en:
+  slug: long-term-rentals
+  menu: "To rent"
+  titulo: "Long-term rentals in Mallorca and the Balearics | Isla Paraíso"
+  descripcion: "Flats and houses to rent all year round in Mallorca and the Balearics. Which documents you need, what you pay when you move in and what the 2026 law says."
+  h1: "Long-term *rentals*"
+  entradilla: "Homes to live in all year round. Tell us how many of you there are, which area and from when."
+  cuerpo: |
+    ## What you will be asked for
+
+    Recent payslips, your employment contract (or your tax return if you are self-employed) and your NIE or passport. Have them ready: many flats are let within days.
+
+    ## What you pay when you move in
+
+    - The **first month**.
+    - One month's **deposit**, which the owner lodges with IBAVI, the Balearic housing institute.
+    - At most, **two more months** as a guarantee.
+
+    You cannot be charged agency or contract fees, or made to pay for rent-default insurance. Those are the owner's costs.
+
+    ## How long you can stay
+
+    If it is your main home, at least five years, or seven if the owner is a company. You can leave after six months with 30 days' notice.
+  faq:
+    - p: "How is a seasonal let different?"
+      r: "It is for something specific with an end date: a job, a course, works in your own home. If you will live there all year, you are entitled to a main-home contract."
+    - p: "Can the rent go up every year?"
+      r: "Only if the contract says so, and only as it says. If it says nothing, the maximum is 2% until the end of 2027."
+de:
+  slug: langzeitmiete
+  menu: "Mietangebote"
+  titulo: "Langzeitmiete auf Mallorca und den Balearen | Isla Paraíso"
+  descripcion: "Wohnungen und Häuser zur Langzeitmiete auf Mallorca und den Balearen: welche Unterlagen Sie brauchen, was beim Einzug fällig wird und was 2026 gilt."
+  h1: "Langzeitmiete *auf den Balearen*"
+  entradilla: "Wohnungen und Häuser für das ganze Jahr. Sagen Sie uns, wie viele Sie sind, wo Sie suchen und ab wann."
+  cuerpo: |
+    ## Was man von Ihnen verlangt
+
+    Die letzten Gehaltsabrechnungen, den Arbeitsvertrag (oder die Steuererklärung, wenn Sie selbstständig sind) und Ihre NIE oder Ihren Pass. Halten Sie alles bereit: Viele Wohnungen sind nach wenigen Tagen vergeben.
+
+    ## Was beim Einzug fällig wird
+
+    - Die **erste Monatsmiete**.
+    - Eine Monatsmiete **Kaution**, die der Eigentümer beim IBAVI hinterlegt, dem Wohnungsinstitut der Balearen.
+    - Höchstens **zwei weitere Monatsmieten** als Sicherheit.
+
+    Kosten für Agentur und Vertrag dürfen Ihnen nicht berechnet werden, ebenso wenig eine Mietausfallversicherung. Das zahlt der Eigentümer.
+
+    ## Wie lange Sie bleiben können
+
+    Beim Hauptwohnsitz mindestens fünf Jahre, oder sieben, wenn der Eigentümer eine Firma ist. Nach sechs Monaten können Sie mit 30 Tagen Frist ausziehen.
+  faq:
+    - p: "Was ist der Unterschied zur Saisonmiete?"
+      r: "Die Saisonmiete hat einen bestimmten Zweck und ein Enddatum: eine Arbeit, ein Kurs, Bauarbeiten im eigenen Haus. Wer das ganze Jahr dort wohnt, hat Anspruch auf einen Vertrag für den Hauptwohnsitz."
+    - p: "Darf die Miete jedes Jahr steigen?"
+      r: "Nur wenn es im Vertrag steht, und nur so, wie es dort steht. Steht nichts darin, sind es bis Ende 2027 höchstens 2 %."
+ca:
+  slug: propietats-lloguer
+  menu: "Cases de lloguer"
+  titulo: "Lloguer de llarga durada a Mallorca i les Balears | Isla Paraíso"
+  descripcion: "Pisos i cases de lloguer de llarga durada a Mallorca i les Balears. Quins papers et demanaran, quant s'ha de pagar en entrar i què diu la llei el 2026."
+  h1: "Lloguer *de llarga durada*"
+  entradilla: "Cases per viure-hi tot l'any. Digues-nos quants sou, a quina zona i per a quan."
+  cuerpo: |
+    ## Què et demanaran
+
+    Les darreres nòmines, el contracte de feina o la declaració de la renda si ets autònom, i el DNI o el NIE. Tenir-ho preparat ajuda: molts de pisos es lloguen en pocs dies.
+
+    ## Quant s'ha de pagar en entrar
+
+    - El **primer mes**.
+    - Un mes de **fiança**, que el propietari diposita a l'IBAVI.
+    - Com a molt, **dos mesos més** de garantia.
+
+    No et poden cobrar les despeses de l'agència ni les del contracte, ni obligar-te a pagar una assegurança d'impagament. Les paga el propietari.
+
+    ## Quant de temps t'hi pots quedar
+
+    Si és el teu habitatge habitual, almanco cinc anys, o set si el propietari és una empresa. Te'n pots anar a partir dels sis mesos avisant amb 30 dies.
+  faq:
+    - p: "Quina diferència hi ha amb un lloguer de temporada?"
+      r: "El de temporada és per a una cosa concreta i amb data de final: una feina, un curs, una obra a ca teva. Si hi has de viure tot l'any, et correspon un contracte d'habitatge habitual."
+    - p: "Em poden pujar el lloguer cada any?"
+      r: "Només si ho diu el contracte i com ho digui el contracte. Si no diu res, el màxim és el 2 % fins a finals del 2027."

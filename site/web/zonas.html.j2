@@ -1,0 +1,8 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}
+<div class="tira"><div class="ancho"><div class="txt">{% include '_migas.html.j2' %}<h1>{{ x.h1|rich }}</h1><p class="lead">{{ x.entradilla }}</p></div>{{ dibujo('mapa') }}</div></div>
+<section><div class="ancho columnas"><div>
+  {% for titulo, isla in ((t('isla_mallorca'), True), (t('isla_otras'), False)) %}<h2{% if not loop.first %} style="margin-top:56px"{% endif %}>{{ titulo }}</h2><div class="notas cuatro" style="margin-top:22px">{% for k, q in zonas.items() if (q.isla == 'mallorca') == isla %}
+    <a class="nota" href="{{ u('zona:' ~ k) }}" style="--c:{{ temas.mallorca.color }}"><span class="cos"><h3>{{ q[i].nombre }}</h3><span>{{ q[i].resumen }}</span>{% set ps = w.municipios(k)|map(attribute='precio')|sort %}<b>{{ num(ps[0]) }}{% if ps|length > 1 %} – {{ num(ps[-1]) }}{% endif %} €/m²</b><span class="mas">{{ t('saber_mas') }} {{ z.flecha() }}</span></span></a>{% endfor %}</div>{% endfor %}
+  <div class="prosa" style="margin-top:56px">{{ md(x.cuerpo) }}</div></div><aside>{{ z.formulario('comprar') }}</aside></div></section>
+{% endblock %}

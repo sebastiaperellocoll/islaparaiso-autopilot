@@ -1,0 +1,2 @@
+{% set visibles = p.migas[:-1] if p.plantilla == 'articulo' else p.migas %}
+<nav class="migas" aria-label="Breadcrumb">{% for texto, r in visibles %}{% if r != p.ruta %}<a href="{{ base }}{{ r }}">{{ sin_marcas(texto) }}</a>{% else %}<span aria-current="page">{{ sin_marcas(texto) }}</span>{% endif %}{% if not loop.last %}<span aria-hidden="true">/</span>{% endif %}{% endfor %}</nav>

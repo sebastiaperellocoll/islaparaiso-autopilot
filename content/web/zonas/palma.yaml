@@ -1,0 +1,126 @@
+clave: palma
+orden: 5
+isla: mallorca
+foto: puerto-palma
+dibujo: balcon
+modificado: 2026-12-15
+es:
+  slug: palma
+  nombre: "Palma y alrededores"
+  resumen: "Palma, Marratxí y Calvià: de los pisos de barrio a los chalés con vistas al mar."
+  titulo: "Comprar o vender piso en Palma, Marratxí y Calvià"
+  descripcion: "Precios de la vivienda en Palma, Marratxí y Calvià, en qué se diferencian sus zonas y qué mirar en un piso antes de vender o comprar."
+  h1: "Vender o comprar *en Palma y alrededores*"
+  entradilla: "Aquí vive más de la mitad de la isla, y aquí se compra y se vende más que en ningún otro sitio de Baleares."
+  pregunta: "¿Tienes una casa en Palma?"
+  cuerpo: |
+    ## Tres mercados en uno
+
+    - **Palma.** De media, {precio:Palma} el metro cuadrado, pero entre barrios hay diferencias enormes. El casco antiguo, Santa Catalina o Portixol juegan en otra liga que Pere Garau o la zona de Levante.
+    - **Marratxí.** {precio:Marratxí}. Urbanizaciones y adosados para familias, con tren y autopista.
+    - **Calvià.** {precio:Calvià}. Santa Ponça, Portals o Peguera: segunda residencia, vistas al mar y mucho comprador extranjero.
+
+    ## Qué mirar en un piso
+
+    - **El acta de la última junta.** Ahí salen las derramas, los impagos y las obras que vienen.
+    - **La inspección del edificio,** si por su edad le toca, y si está aprobada.
+    - **El ruido.** Vuelve un viernes por la noche y un lunes a las ocho de la mañana.
+    - **El aparcamiento.** En muchos barrios, una plaza vale lo que una reforma.
+
+    ## Si compras para alquilar
+
+    En Palma está prohibido el alquiler turístico en pisos. Las cuentas hay que hacerlas con alquiler de larga duración y con las [normas de 2026](pag:alquilar).
+
+    ## Si vendes
+
+    Hay mucha oferta y el comprador compara en el móvil. Las primeras fotos y el precio de salida deciden cuántas visitas tendrás el primer mes.
+en:
+  slug: palma
+  nombre: "Palma and surroundings"
+  resumen: "Palma, Marratxí and Calvià: from neighbourhood flats to villas with sea views."
+  titulo: "Property in Palma, Calvià and Marratxí, Mallorca"
+  descripcion: "Asking prices in Palma, Marratxí and Calvià, how the areas differ and what to check in a flat before you buy or sell."
+  h1: "Buying or selling *in and around Palma*"
+  entradilla: "More than half the island lives here, and more homes change hands here than anywhere else in the Balearics."
+  pregunta: "Do you own a home in Palma?"
+  cuerpo: |
+    ## Three markets in one
+
+    - **Palma.** {precio:Palma} per square metre on average, with huge differences between neighbourhoods. The old town, Santa Catalina and Portixol are a world apart from Pere Garau or the Levante area.
+    - **Marratxí.** {precio:Marratxí}. Family housing estates and terraced homes, with train and motorway.
+    - **Calvià.** {precio:Calvià}. Santa Ponça, Portals or Peguera: second homes, sea views and many buyers from abroad.
+
+    ## What to check in a flat
+
+    - **The minutes of the last community meeting.** They show special payments, unpaid fees and works on the way.
+    - **The building inspection,** if the building is old enough to need one, and whether it passed.
+    - **Noise.** Go back on a Friday night and on a Monday at eight in the morning.
+    - **Parking.** In many neighbourhoods a space costs as much as a renovation.
+
+    ## If you are buying to let
+
+    Holiday lets are banned in flats in Palma. Do your sums with a long-term rent and the [2026 rules](pag:alquilar).
+
+    ## If you are selling
+
+    There is plenty of choice and buyers compare on their phones. The first photos and the starting price decide how many viewings you get in the first month.
+de:
+  slug: palma
+  nombre: "Palma und Umgebung"
+  resumen: "Palma, Marratxí und Calvià: von der Stadtwohnung bis zur Villa mit Meerblick."
+  titulo: "Immobilien in Palma, Calvià und Marratxí"
+  descripcion: "Angebotspreise in Palma, Marratxí und Calvià, worin sich die Lagen unterscheiden und was man bei einer Wohnung vor Kauf oder Verkauf prüft."
+  h1: "Kaufen oder verkaufen *in und um Palma*"
+  entradilla: "Hier lebt mehr als die Hälfte der Insel, und nirgendwo auf den Balearen wird mehr gekauft und verkauft."
+  pregunta: "Haben Sie eine Immobilie in Palma?"
+  cuerpo: |
+    ## Drei Märkte in einem
+
+    - **Palma.** Im Schnitt {precio:Palma} pro Quadratmeter, mit enormen Unterschieden zwischen den Vierteln. Altstadt, Santa Catalina oder Portixol spielen in einer anderen Liga als Pere Garau oder die Gegend um Levante.
+    - **Marratxí.** {precio:Marratxí}. Wohngebiete und Reihenhäuser für Familien, mit Zug und Autobahn.
+    - **Calvià.** {precio:Calvià}. Santa Ponça, Portals oder Peguera: Zweitwohnsitze, Meerblick und viele Käufer aus dem Ausland.
+
+    ## Was man bei einer Wohnung prüft
+
+    - **Das Protokoll der letzten Eigentümerversammlung.** Dort stehen Sonderumlagen, Zahlungsrückstände und geplante Arbeiten.
+    - **Die Gebäudeinspektion,** falls sie wegen des Alters nötig ist, und ob sie bestanden wurde.
+    - **Den Lärm.** Kommen Sie an einem Freitagabend und an einem Montag um acht Uhr wieder.
+    - **Den Parkplatz.** In vielen Vierteln kostet ein Stellplatz so viel wie eine Renovierung.
+
+    ## Wenn Sie zur Vermietung kaufen
+
+    In Palma ist die Ferienvermietung von Wohnungen verboten. Rechnen Sie mit einer Langzeitmiete und den [Regeln von 2026](pag:alquilar).
+
+    ## Wenn Sie verkaufen
+
+    Das Angebot ist groß, und Käufer vergleichen am Handy. Die ersten Fotos und der Startpreis entscheiden, wie viele Besichtigungen im ersten Monat kommen.
+ca:
+  slug: palma
+  nombre: "Palma i voltants"
+  resumen: "Palma, Marratxí i Calvià: dels pisos de barriada als xalets amb vistes a la mar."
+  titulo: "Comprar o vendre un pis a Palma, Marratxí i Calvià"
+  descripcion: "Preus de l'habitatge a Palma, Marratxí i Calvià, en què es diferencien les seves zones i què s'ha de mirar en un pis abans de vendre o comprar."
+  h1: "Vendre o comprar *a Palma i voltants*"
+  entradilla: "Aquí hi viu més de la meitat de l'illa, i aquí es compra i es ven més que a cap altre lloc de les Balears."
+  pregunta: "Tens una casa a Palma?"
+  cuerpo: |
+    ## Tres mercats en un
+
+    - **Palma.** De mitjana, {precio:Palma} el metre quadrat, però entre barriades hi ha diferències enormes. El nucli antic, Santa Catalina o el Portitxol juguen en una altra lliga que Pere Garau o la zona de Llevant.
+    - **Marratxí.** {precio:Marratxí}. Urbanitzacions i adossats per a famílies, amb tren i autopista.
+    - **Calvià.** {precio:Calvià}. Santa Ponça, Portals o Peguera: segona residència, vistes a la mar i molt de comprador estranger.
+
+    ## Què s'ha de mirar en un pis
+
+    - **L'acta de la darrera junta.** Allà surten les derrames, els impagaments i les obres que venen.
+    - **La inspecció de l'edifici,** si per l'edat li toca, i si està aprovada.
+    - **El renou.** Torna-hi un divendres vespre i un dilluns a les vuit del matí.
+    - **L'aparcament.** A moltes barriades, una plaça val el que una reforma.
+
+    ## Si compres per llogar
+
+    A Palma està prohibit el lloguer turístic en pisos. Els comptes s'han de fer amb lloguer de llarga durada i amb les [normes del 2026](pag:alquilar).
+
+    ## Si vens
+
+    Hi ha molta oferta i el comprador compara en el mòbil. Les primeres fotos i el preu de sortida decideixen quantes visites tendràs el primer mes.

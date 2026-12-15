@@ -1,0 +1,169 @@
+clave: inicio
+plantilla: inicio
+tema: marca
+dibujo: pueblo
+modificado: 2026-12-15
+es:
+  slug: ""
+  menu: "Inicio"
+  titulo: "Inmobiliaria en Inca y Mallorca | Isla Paraíso Properties"
+  descripcion: "Vende, compra o alquila tu casa en Mallorca, Menorca, Ibiza o Formentera con una agencia de Inca. Valoraciones, casas en venta y noticias de vivienda."
+  h1: "Tu inmobiliaria en Inca, *para toda Baleares*"
+  entradilla: "Te ayudamos a vender, comprar o alquilar: el precio, los papeles y las visitas, hasta la firma. En castellano, mallorquín, inglés y alemán."
+  boton1: "¿Cuánto vale mi casa?"
+  puertas_titulo: "¿Qué quieres hacer?"
+  puertas:
+    vender: {titulo: "Vender", texto: "Un precio con datos de tu zona, los papeles en regla y visitas que tienen sentido."}
+    comprar: {titulo: "Comprar", texto: "Nos dices zona y presupuesto. Buscamos, visitamos y revisamos la casa contigo."}
+    alquilar: {titulo: "Alquilar", texto: "Inquilino, contrato y fianza con las normas de 2026 al día."}
+    extranjeros: {titulo: "Comprar desde fuera", texto: "NIE, impuestos y notaría, explicados en tu idioma."}
+  casas_titulo: "Casas *en venta*"
+  calc_titulo: "¿Cuánto pagarás *de impuestos* al comprar?"
+  calc_texto: "En Baleares el impuesto de compra sube por tramos, del 8 % al 13 %. Cambia el precio y mira cuánto sale."
+  como_titulo: "Cómo vendemos *tu casa*"
+  cuerpo: |
+    1. **La visitamos contigo.** Apuntamos lo que suma y lo que resta: luz, estado, papeles, vecinos, acceso.
+    2. **Te damos un precio y te explicamos de dónde sale.** Lo comparamos con casas parecidas de tu pueblo y con los datos oficiales.
+    3. **Revisamos los papeles antes de anunciar.** Nota simple, certificado energético, cédula de habitabilidad. Si falta algo, mejor saberlo ahora que el día de la notaría.
+    4. **La enseñamos a quien puede comprarla.** Fotos, anuncio en portales y redes, y visitas con gente que ya ha hecho números.
+    5. **Estamos hasta la firma.** Arras, hipoteca del comprador, notaría y entrega de llaves.
+
+    [Ver todo lo que incluye vender con nosotros](pag:vender)
+  zonas_titulo: "Trabajamos en *las cuatro islas*"
+  zonas_texto: "La oficina está en Inca, en el centro de Mallorca. Mira tu zona: precios por municipio, cómo se vive y qué conviene saber antes de vender o comprar allí."
+  precios_titulo: "¿A cuánto está el metro cuadrado?"
+  noticias_titulo: "Qué está pasando *con la vivienda*"
+  faq:
+    - p: "¿Solo trabajáis en Inca?"
+      r: "No. La oficina está en Inca, pero vendemos y buscamos casas en toda Mallorca, y también en Menorca, Ibiza y Formentera. En [zonas](pag:zonas) tienes información de cada una."
+    - p: "¿Qué papeles necesito para vender?"
+      r: "Lo básico: la escritura, una nota simple del Registro, el último recibo del IBI, el certificado energético y la cédula de habitabilidad. Si hay comunidad, también un certificado de que estás al corriente de pago. En [vender](pag:vender) explicamos cada uno."
+    - p: "¿Cuánto hay que sumar al precio al comprar?"
+      r: "En una casa de segunda mano, el impuesto de compra (entre el 8 % y el 13 % por tramos), la notaría, el Registro y la gestoría. Hay tipos reducidos para la primera vivienda. La [calculadora](pag:calculadora) te da el impuesto al momento."
+    - p: "¿Quién paga la agencia en un alquiler de larga duración?"
+      r: "El propietario. La Ley de Arrendamientos Urbanos dice que los gastos de agencia y de hacer el contrato los paga quien alquila la casa, no el inquilino."
+    - p: "¿En qué idiomas me podéis atender?"
+      r: "En castellano, mallorquín, inglés y alemán."
+en:
+  slug: ""
+  menu: "Home"
+  titulo: "Estate agents in Inca, Mallorca | Isla Paraíso Properties"
+  descripcion: "Sell, buy or let a home in Mallorca, Menorca, Ibiza or Formentera with a local agency in Inca. Valuations, properties for sale and Balearic housing news."
+  h1: "Your estate agent in Inca, *for all the Balearics*"
+  entradilla: "We help you sell, buy or let: the price, the paperwork and the viewings, right up to signing. In English, German, Spanish and Catalan."
+  boton1: "What is my home worth?"
+  puertas_titulo: "What would you like to do?"
+  puertas:
+    vender: {titulo: "Sell", texto: "A price based on local data, paperwork in order and viewings worth having."}
+    comprar: {titulo: "Buy", texto: "Tell us your area and budget. We search, visit and check the property with you."}
+    alquilar: {titulo: "Let", texto: "Tenant, contract and deposit, in line with the 2026 rules."}
+    extranjeros: {titulo: "Buy from abroad", texto: "NIE number, taxes and notary, explained in your language."}
+  casas_titulo: "Properties *for sale*"
+  calc_titulo: "How much *purchase tax* will you pay?"
+  calc_texto: "In the Balearics the tax on buying rises in bands, from 8% to 13%. Change the price and see what it comes to."
+  como_titulo: "How we sell *your home*"
+  cuerpo: |
+    1. **We visit it with you.** We note what adds value and what takes it away: light, condition, paperwork, neighbours, access.
+    2. **We give you a price and show you where it comes from.** We compare it with similar homes in your town and with official data.
+    3. **We check the paperwork before advertising.** Land registry extract, energy certificate, habitation certificate. If something is missing, better to know now than at the notary.
+    4. **We show it to people who can buy it.** Photos, property portals and social media, and viewings with buyers who have done their sums.
+    5. **We stay until you sign.** Deposit contract, the buyer's mortgage, notary and handover of the keys.
+
+    [See everything that selling with us includes](pag:vender)
+  zonas_titulo: "We work on *all four islands*"
+  zonas_texto: "Our office is in Inca, in the centre of Mallorca. Look up your area: prices by town, what it is like to live there and what to know before you buy or sell."
+  precios_titulo: "What does a square metre cost?"
+  noticias_titulo: "What is happening *in the housing market*"
+  faq:
+    - p: "Do you only work in Inca?"
+      r: "No. Our office is in Inca, but we sell and search for homes all over Mallorca, and also in Menorca, Ibiza and Formentera. The [areas](pag:zonas) section covers each one."
+    - p: "Do I need to live in Spain to buy a home here?"
+      r: "No. You need a NIE (a tax identification number for foreigners) and, in practice, a Spanish bank account. We explain the steps in [buying from abroad](pag:extranjeros)."
+    - p: "What do I have to add to the price when I buy?"
+      r: "For a resale home: the purchase tax (8% to 13%, in bands), the notary, the land registry and admin fees. There are reduced rates for a main home. The [tax calculator](pag:calculadora) gives you the tax straight away."
+    - p: "What paperwork do I need to sell?"
+      r: "The basics: title deed, land registry extract, latest council tax (IBI) receipt, energy certificate and habitation certificate. For a flat, also a certificate that your community fees are paid. [Selling your home](pag:vender) explains each one."
+    - p: "Which languages do you speak?"
+      r: "English, German, Spanish and Catalan."
+de:
+  slug: ""
+  menu: "Start"
+  titulo: "Immobilienmakler in Inca, Mallorca | Isla Paraíso Properties"
+  descripcion: "Immobilien auf Mallorca, Menorca, Ibiza und Formentera kaufen, verkaufen oder vermieten – mit einer Agentur aus Inca. Bewertung, Angebote und Nachrichten."
+  h1: "Ihr Immobilienmakler in Inca, *für die ganzen Balearen*"
+  entradilla: "Wir helfen Ihnen beim Verkaufen, Kaufen und Vermieten: Preis, Unterlagen und Besichtigungen, bis zur Unterschrift. Auf Deutsch, Englisch, Spanisch und Katalanisch."
+  boton1: "Was ist mein Haus wert?"
+  puertas_titulo: "Was haben Sie vor?"
+  puertas:
+    vender: {titulo: "Verkaufen", texto: "Ein Preis mit Daten aus Ihrer Gegend, geordnete Unterlagen und sinnvolle Besichtigungen."}
+    comprar: {titulo: "Kaufen", texto: "Sie nennen Region und Budget. Wir suchen, besichtigen und prüfen mit Ihnen."}
+    alquilar: {titulo: "Vermieten", texto: "Mieter, Vertrag und Kaution nach den Regeln von 2026."}
+    extranjeros: {titulo: "Kaufen aus dem Ausland", texto: "NIE, Steuern und Notar – verständlich auf Deutsch erklärt."}
+  casas_titulo: "Immobilien *zum Verkauf*"
+  calc_titulo: "Wie viel *Grunderwerbsteuer* zahlen Sie?"
+  calc_texto: "Auf den Balearen steigt die Steuer beim Kauf in Stufen von 8 % bis 13 %. Ändern Sie den Preis und sehen Sie, was herauskommt."
+  como_titulo: "So verkaufen wir *Ihre Immobilie*"
+  cuerpo: |
+    1. **Wir besichtigen sie mit Ihnen.** Wir notieren, was den Wert hebt und was ihn senkt: Licht, Zustand, Unterlagen, Nachbarn, Zufahrt.
+    2. **Wir nennen Ihnen einen Preis und erklären, wie er zustande kommt.** Wir vergleichen mit ähnlichen Häusern in Ihrem Ort und mit offiziellen Daten.
+    3. **Wir prüfen die Unterlagen, bevor wir inserieren.** Grundbuchauszug, Energieausweis, Bewohnbarkeitsbescheinigung. Fehlt etwas, erfährt man es besser jetzt als beim Notar.
+    4. **Wir zeigen sie Menschen, die kaufen können.** Fotos, Immobilienportale und soziale Medien, Besichtigungen mit Interessenten, die schon gerechnet haben.
+    5. **Wir bleiben bis zur Unterschrift.** Anzahlungsvertrag, Hypothek des Käufers, Notar und Schlüsselübergabe.
+
+    [Alles, was beim Verkauf mit uns dazugehört](pag:vender)
+  zonas_titulo: "Wir arbeiten auf *allen vier Inseln*"
+  zonas_texto: "Unser Büro ist in Inca, in der Mitte Mallorcas. Schauen Sie sich Ihre Region an: Preise pro Gemeinde, wie es sich dort lebt und was vor dem Kauf oder Verkauf wichtig ist."
+  precios_titulo: "Was kostet der Quadratmeter?"
+  noticias_titulo: "Was sich *am Wohnungsmarkt* tut"
+  faq:
+    - p: "Arbeiten Sie nur in Inca?"
+      r: "Nein. Unser Büro ist in Inca, aber wir verkaufen und suchen Immobilien auf ganz Mallorca und auch auf Menorca, Ibiza und Formentera. Unter [Regionen](pag:zonas) finden Sie Informationen zu jeder Gegend."
+    - p: "Kann ich auf Mallorca kaufen, ohne dort zu wohnen?"
+      r: "Ja. Sie brauchen eine NIE (Steuernummer für Ausländer) und in der Praxis ein spanisches Bankkonto. Die Schritte erklären wir unter [Kaufen aus dem Ausland](pag:extranjeros)."
+    - p: "Was kommt zum Kaufpreis hinzu?"
+      r: "Bei einer Bestandsimmobilie: die Grunderwerbsteuer (8 % bis 13 %, gestaffelt), Notar, Grundbuch und Abwicklung. Der [Steuerrechner](pag:calculadora) zeigt Ihnen die Steuer sofort an."
+    - p: "Welche Unterlagen brauche ich für den Verkauf?"
+      r: "Vor allem: Kaufurkunde (Escritura), Grundbuchauszug, letzten Grundsteuerbescheid (IBI), Energieausweis und Bewohnbarkeitsbescheinigung (Cédula). Bei einer Wohnung auch eine Bescheinigung der Eigentümergemeinschaft, dass nichts offen ist. Mehr unter [Immobilie verkaufen](pag:vender)."
+    - p: "In welchen Sprachen beraten Sie?"
+      r: "Auf Deutsch, Englisch, Spanisch und Katalanisch."
+ca:
+  slug: ""
+  menu: "Inici"
+  titulo: "Immobiliària a Inca i Mallorca | Isla Paraíso Properties"
+  descripcion: "Ven, compra o lloga ca teva a Mallorca, Menorca, Eivissa o Formentera amb una agència d'Inca. Valoracions, cases en venda i notícies d'habitatge."
+  h1: "La teva immobiliària a Inca, *per a totes les Balears*"
+  entradilla: "T'ajudam a vendre, comprar o llogar: el preu, els papers i les visites, fins a la firma. En mallorquí, castellà, anglès i alemany."
+  boton1: "Quant val ca meva?"
+  puertas_titulo: "Què vols fer?"
+  puertas:
+    vender: {titulo: "Vendre", texto: "Un preu amb dades de la teva zona, els papers en regla i visites que tenen sentit."}
+    comprar: {titulo: "Comprar", texto: "Ens dius zona i pressupost. Cercam, visitam i revisam la casa amb tu."}
+    alquilar: {titulo: "Llogar", texto: "Llogater, contracte i fiança amb les normes del 2026 al dia."}
+    extranjeros: {titulo: "Comprar des de fora", texto: "NIE, imposts i notaria, explicats en el teu idioma."}
+  casas_titulo: "Cases *en venda*"
+  calc_titulo: "Quant pagaràs *d'imposts* en comprar?"
+  calc_texto: "A les Balears l'impost de compra puja per trams, del 8 % al 13 %. Canvia el preu i mira quant surt."
+  como_titulo: "Com venem *ca teva*"
+  cuerpo: |
+    1. **La visitam amb tu.** Apuntam el que suma i el que resta: llum, estat, papers, veïns, accés.
+    2. **Et donam un preu i t'explicam d'on surt.** El comparam amb cases semblants del teu poble i amb les dades oficials.
+    3. **Revisam els papers abans d'anunciar.** Nota simple, certificat energètic, cèdula d'habitabilitat. Si falta res, més val saber-ho ara que el dia de la notaria.
+    4. **L'ensenyam a qui la pot comprar.** Fotos, anunci en portals i xarxes, i visites amb gent que ja ha fet números.
+    5. **Hi som fins a la firma.** Arres, hipoteca del comprador, notaria i lliurament de claus.
+
+    [Mira tot el que inclou vendre amb nosaltres](pag:vender)
+  zonas_titulo: "Feim feina a *les quatre illes*"
+  zonas_texto: "L'oficina és a Inca, al centre de Mallorca. Mira la teva zona: preus per municipi, com s'hi viu i què convé saber abans de vendre-hi o comprar-hi."
+  precios_titulo: "A quant va el metre quadrat?"
+  noticias_titulo: "Què passa *amb l'habitatge*"
+  faq:
+    - p: "Només feis feina a Inca?"
+      r: "No. L'oficina és a Inca, però venem i cercam cases a tot Mallorca, i també a Menorca, Eivissa i Formentera. A [zones](pag:zonas) tens informació de cada una."
+    - p: "Quins papers necessit per vendre?"
+      r: "El bàsic: l'escriptura, una nota simple del Registre, el darrer rebut de l'IBI, el certificat energètic i la cèdula d'habitabilitat. Si hi ha comunitat, també un certificat que estàs al corrent de pagament. A [vendre](pag:vender) ho explicam tot."
+    - p: "Què s'ha d'afegir al preu en comprar?"
+      r: "En una casa de segona mà, l'impost de compra (entre el 8 % i el 13 % per trams), la notaria, el Registre i la gestoria. Hi ha tipus reduïts per al primer habitatge. La [calculadora](pag:calculadora) et dona l'impost a l'acte."
+    - p: "Qui paga l'agència en un lloguer de llarga durada?"
+      r: "El propietari. La Llei d'arrendaments urbans diu que les despeses d'agència i de fer el contracte les paga qui lloga la casa, no el llogater."
+    - p: "En quins idiomes em podeu atendre?"
+      r: "En mallorquí, castellà, anglès i alemany."

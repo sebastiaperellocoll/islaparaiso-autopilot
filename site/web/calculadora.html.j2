@@ -1,0 +1,8 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}
+<section style="padding-top:30px"><div class="ancho">{% include '_migas.html.j2' %}<h1 style="margin:16px 0 16px">{{ x.h1|rich }}</h1><p class="lead" style="margin-bottom:36px">{{ x.entradilla }}</p>
+  <div class="hoja" style="padding:clamp(20px,4vw,44px)">{{ z.calculadora(True) }}</div></div></section>
+<section class="banda"><div class="ancho columnas"><div><div class="prosa">{{ md(x.cuerpo) }}
+  <p class="chico">{{ t('fuente') }}: <a rel="noopener" href="{{ w.fiscal.url }}">{{ w.fiscal.norma }}</a></p></div>
+  {% if x.faq %}<div style="margin-top:50px"><h2>{{ t('faq') }}</h2><div style="margin-top:20px">{{ z.faq(x.faq) }}</div></div>{% endif %}</div><aside>{{ z.formulario('comprar') }}</aside></div></section>
+{% endblock %}

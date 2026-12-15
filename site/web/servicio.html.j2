@@ -1,0 +1,15 @@
+{% extends 'base.html.j2' %}
+{% block cuerpo %}
+<div class="tira"><div class="ancho"><div class="txt">
+  {% include '_migas.html.j2' %}
+  <h1>{{ x.h1|rich }}</h1><p class="lead">{{ x.entradilla }}</p>
+  <div class="fila"><a class="btn claro" href="{{ wa() }}" rel="noopener">{{ z.wasap() }}{{ t('whatsapp') }}</a>{% if x.boton2 %}<a class="btn hueco" href="{{ u(x.boton2.a) }}">{{ x.boton2.texto }}</a>{% endif %}</div>
+</div>{% if d.foto %}<div class="arco">{{ foto(d.foto, '320px', 'eager') }}</div>{% else %}{{ dibujo(p.dibujo) }}{% endif %}</div></div>
+<section><div class="ancho columnas">
+  <div><div class="prosa">{{ md(x.cuerpo) }}</div>
+  {% if x.faq %}<div style="margin-top:56px"><h2>{{ t('faq') }}</h2><div style="margin-top:20px">{{ z.faq(x.faq) }}</div></div>{% endif %}</div>
+  <aside>{{ z.formulario(d.opcion or 'otra') }}</aside>
+</div></section>
+{% set ns = w.tarjetas(i, 3, d.categoria) %}{% if ns %}
+<section class="banda"><div class="ancho"><div class="cabeza"><h2>{{ t('relacionadas') }}</h2></div><div class="notas">{% for n in ns %}{{ z.nota(n) }}{% endfor %}</div></div></section>{% endif %}
+{% endblock %}

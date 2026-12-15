@@ -1,0 +1,166 @@
+clave: valoracion
+tema: vender
+dibujo: lupa
+opcion: valorar
+categoria: mercado
+modificado: 2026-12-15
+es:
+  slug: valoracion-de-viviendas
+  menu: "Valorar mi casa"
+  titulo: "¿Cuánto vale mi casa? Valoración en Mallorca | Isla Paraíso"
+  descripcion: "Valoración de casas y pisos en Mallorca y Baleares: qué miramos, qué datos usamos y en qué se diferencia de una tasación. Pídela por WhatsApp."
+  h1: "¿Cuánto vale *tu casa?*"
+  entradilla: "Dinos dónde está y cómo es. Te decimos en qué precio se puede vender hoy y te enseñamos con qué casas la hemos comparado."
+  boton2: {a: precios, texto: "Ver precios por municipio"}
+  cuerpo: |
+    ## Qué miramos
+
+    - **El sitio.** El pueblo, la calle y la distancia a lo que la gente usa cada día: colegio, tren, compras, mar.
+    - **La casa.** Metros útiles, distribución, luz, humedades, cubierta, instalaciones y si hay ascensor o garaje.
+    - **Los papeles.** Si lo construido coincide con la escritura y el Catastro. Una ampliación sin declarar baja el precio o frena la hipoteca del comprador.
+    - **Lo que se vende cerca.** Anuncios parecidos, cuánto tiempo llevan publicados y qué han bajado.
+
+    ## De dónde salen los datos
+
+    Usamos tres fuentes y las comparamos, porque ninguna basta por sí sola:
+
+    - Los **registradores**, que publican a cuánto se han vendido de verdad las casas en Baleares.
+    - El **INE**, que mide cada trimestre cuánto suben o bajan los precios.
+    - Los **portales**, que dicen a cuánto se anuncia. Es útil para ver la competencia, pero el precio de anuncio no es el de venta.
+
+    ## Valoración y tasación no son lo mismo
+
+    La valoración es nuestra opinión, con datos, para decidir el precio de salida. La **tasación** la hace una empresa homologada y es la que pide el banco para dar una hipoteca. Para vender no la necesitas.
+
+    Tampoco es lo mismo el **valor de referencia del Catastro**. Ese número lo usa Hacienda como mínimo para calcular el impuesto del comprador, así que conviene mirarlo antes de poner precio: si es más alto que el tuyo, tu comprador pagará más impuesto del que espera.
+
+    ## Qué necesitamos para empezar
+
+    El municipio, los metros, las habitaciones y cómo está la casa. Si tienes fotos o la referencia catastral, mejor. Con eso te damos una primera idea, y con la visita, el precio.
+  faq:
+    - p: "¿Me sirve el precio medio de mi pueblo?"
+      r: "Solo como orientación. En un mismo municipio hay casas que valen el doble que otras. La media dice cómo va la zona; la visita dice cuánto vale la tuya."
+    - p: "¿Qué pasa si salgo con un precio demasiado alto?"
+      r: "Las primeras semanas son las que más visitas traen. Si el precio no encaja, la casa se queda publicada, y cuando baja, quien la vio piensa que le pasa algo."
+    - p: "¿Valoráis casas de herencia o de un divorcio?"
+      r: "Sí. En esos casos es importante que todos vean los mismos datos, así que os dejamos la comparación por escrito."
+en:
+  slug: property-valuation-mallorca
+  menu: "Value my home"
+  titulo: "What is my Mallorca home worth? Property valuation"
+  descripcion: "Property valuation in Mallorca and the Balearics: what we look at, which data we use and how it differs from a bank appraisal. Message us to ask for yours."
+  h1: "What is *your home* worth?"
+  entradilla: "Tell us where it is and what it is like. We will tell you the price it could sell for today and show you the homes we compared it with."
+  boton2: {a: precios, texto: "See prices by town"}
+  cuerpo: |
+    ## What we look at
+
+    - **The location.** The town, the street and how far it is to what people use every day: school, train, shops, sea.
+    - **The property.** Usable space, layout, light, damp, roof, installations, lift and parking.
+    - **The paperwork.** Whether what is built matches the deed and the cadastre. An undeclared extension lowers the price or blocks the buyer's mortgage.
+    - **What is for sale nearby.** Similar listings, how long they have been online and how much they have come down.
+
+    ## Where the data comes from
+
+    We use three sources and compare them, because none is enough on its own:
+
+    - **Land registrars,** who publish what homes in the Balearics have actually sold for.
+    - **INE,** the Spanish statistics office, which measures price changes every quarter.
+    - **Property portals,** which show asking prices. Useful for seeing the competition, but an asking price is not a sale price.
+
+    ## A valuation is not a bank appraisal
+
+    Our valuation is an informed opinion to help you set the asking price. An **appraisal (tasación)** is done by an approved company and is what a bank asks for before granting a mortgage. You do not need one to sell.
+
+    The **cadastral reference value** is different again. The tax office uses it as the minimum when calculating the buyer's purchase tax. If it is higher than your price, your buyer will pay more tax than expected, so it is worth checking first.
+
+    ## What we need to get started
+
+    Town, size, number of bedrooms and condition. Photos or the cadastral reference help. With that we can give you a first idea; with a visit, a price.
+  faq:
+    - p: "Is the average price in my town a good guide?"
+      r: "Only a rough one. In the same town some homes are worth twice as much as others. The average tells you how the area is doing; a visit tells you what yours is worth."
+    - p: "What happens if I start with a price that is too high?"
+      r: "The first few weeks bring the most viewings. If the price does not fit, the listing grows old, and when it finally drops, buyers wonder what is wrong with it."
+    - p: "Can you value a home I do not live in?"
+      r: "Yes. Someone just needs to be able to let us in. We send you the comparison in writing, in English."
+de:
+  slug: immobilienbewertung-mallorca
+  menu: "Immobilie bewerten"
+  titulo: "Immobilienbewertung auf Mallorca | Isla Paraíso Properties"
+  descripcion: "Was ist Ihr Haus auf Mallorca wert? Was wir prüfen, welche Daten wir nutzen und worin sich das vom Bankgutachten unterscheidet. Schreiben Sie uns."
+  h1: "Was ist *Ihre Immobilie* wert?"
+  entradilla: "Sagen Sie uns, wo sie liegt und wie sie ist. Wir nennen Ihnen den Preis, der heute erreichbar ist, und zeigen Ihnen, womit wir verglichen haben."
+  boton2: {a: precios, texto: "Preise nach Gemeinden"}
+  cuerpo: |
+    ## Worauf wir achten
+
+    - **Die Lage.** Ort, Straße und die Entfernung zu dem, was man täglich braucht: Schule, Zug, Geschäfte, Meer.
+    - **Das Haus.** Nutzfläche, Aufteilung, Licht, Feuchtigkeit, Dach, Installationen, Aufzug und Stellplatz.
+    - **Die Unterlagen.** Ob das Gebaute mit Kaufurkunde und Kataster übereinstimmt. Ein nicht eingetragener Anbau senkt den Preis oder blockiert die Finanzierung des Käufers.
+    - **Das Angebot in der Nähe.** Ähnliche Anzeigen, wie lange sie online sind und wie stark sie reduziert wurden.
+
+    ## Woher die Daten kommen
+
+    Wir vergleichen drei Quellen, weil keine allein genügt:
+
+    - Die **Grundbuchämter (Registradores)** veröffentlichen, zu welchen Preisen auf den Balearen tatsächlich verkauft wurde.
+    - Das Statistikamt **INE** misst jedes Quartal, wie sich die Preise verändern.
+    - Die **Portale** zeigen Angebotspreise. Gut, um die Konkurrenz zu sehen, aber ein Angebotspreis ist kein Verkaufspreis.
+
+    ## Bewertung und Bankgutachten sind zweierlei
+
+    Unsere Bewertung ist eine begründete Einschätzung für Ihren Angebotspreis. Das **Gutachten (Tasación)** erstellt ein zugelassenes Unternehmen; die Bank verlangt es für eine Hypothek. Zum Verkaufen brauchen Sie es nicht.
+
+    Wieder etwas anderes ist der **Referenzwert des Katasters**. Das Finanzamt verwendet ihn als Mindestwert für die Steuer des Käufers. Liegt er über Ihrem Preis, zahlt Ihr Käufer mehr Steuer als erwartet. Deshalb sollte man ihn vorher prüfen.
+
+    ## Was wir für den Anfang brauchen
+
+    Ort, Größe, Zahl der Schlafzimmer und Zustand. Fotos oder die Katasternummer helfen. Damit geben wir Ihnen eine erste Einschätzung und nach der Besichtigung einen Preis.
+  faq:
+    - p: "Reicht der Durchschnittspreis meiner Gemeinde?"
+      r: "Nur als grobe Orientierung. Im selben Ort kann ein Haus doppelt so viel wert sein wie ein anderes. Der Durchschnitt zeigt, wie sich die Gegend entwickelt; die Besichtigung zeigt, was Ihres wert ist."
+    - p: "Was passiert, wenn ich zu hoch einsteige?"
+      r: "In den ersten Wochen kommen die meisten Anfragen. Passt der Preis nicht, bleibt die Anzeige stehen, und wenn er später sinkt, fragen sich Interessenten, was nicht stimmt."
+    - p: "Können Sie bewerten, wenn ich nicht auf der Insel bin?"
+      r: "Ja. Es muss uns nur jemand die Tür öffnen. Den Vergleich schicken wir Ihnen schriftlich auf Deutsch."
+ca:
+  slug: valoracio-habitatges
+  menu: "Valorar ca meva"
+  titulo: "Quant val ca meva? Valoració a Mallorca | Isla Paraíso"
+  descripcion: "Valoració de cases i pisos a Mallorca i les Balears: què miram, quines dades empram i en què es diferencia d'una taxació. Demana-la per WhatsApp."
+  h1: "Quant val *ca teva?*"
+  entradilla: "Digues-nos on és i com és. Et deim a quin preu es pot vendre avui i t'ensenyam amb quines cases l'hem comparada."
+  boton2: {a: precios, texto: "Veure preus per municipi"}
+  cuerpo: |
+    ## Què miram
+
+    - **El lloc.** El poble, el carrer i la distància al que la gent empra cada dia: escola, tren, botigues, mar.
+    - **La casa.** Metres útils, distribució, llum, humitats, coberta, instal·lacions i si hi ha ascensor o cotxeria.
+    - **Els papers.** Si el que hi ha construït coincideix amb l'escriptura i el Cadastre. Una ampliació sense declarar baixa el preu o atura la hipoteca del comprador.
+    - **El que es ven a prop.** Anuncis semblants, quant de temps fa que estan publicats i què han baixat.
+
+    ## D'on surten les dades
+
+    Empram tres fonts i les comparam, perquè cap no basta tota sola:
+
+    - Els **registradors**, que publiquen a quant s'han venut de veres les cases a les Balears.
+    - L'**INE**, que mesura cada trimestre quant pugen o baixen els preus.
+    - Els **portals**, que diuen a quant s'anuncia. És útil per veure la competència, però el preu d'anunci no és el de venda.
+
+    ## Valoració i taxació no són el mateix
+
+    La valoració és la nostra opinió, amb dades, per decidir el preu de sortida. La **taxació** la fa una empresa homologada i és la que demana el banc per donar una hipoteca. Per vendre no la necessites.
+
+    Tampoc no és el mateix el **valor de referència del Cadastre**. Aquest número l'empra Hisenda com a mínim per calcular l'impost del comprador, i per això convé mirar-lo abans de posar preu: si és més alt que el teu, el comprador pagarà més impost del que espera.
+
+    ## Què necessitam per començar
+
+    El municipi, els metres, les habitacions i com està la casa. Si tens fotos o la referència cadastral, millor. Amb això et donam una primera idea i, amb la visita, el preu.
+  faq:
+    - p: "Em serveix el preu mitjà del meu poble?"
+      r: "Només com a orientació. Dins un mateix municipi hi ha cases que valen el doble que unes altres. La mitjana diu com va la zona; la visita diu quant val la teva."
+    - p: "Què passa si surt amb un preu massa alt?"
+      r: "Les primeres setmanes són les que duen més visites. Si el preu no encaixa, la casa queda publicada, i quan baixa, qui la va veure pensa que li passa qualque cosa."
+    - p: "Valorau cases d'herència o d'un divorci?"
+      r: "Sí. En aquests casos és important que tothom vegi les mateixes dades, i per això vos deixam la comparació per escrit."

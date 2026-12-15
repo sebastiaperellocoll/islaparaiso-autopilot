@@ -15,10 +15,11 @@ def test_no_se_pierden_los_parametros_que_ya_habia():
 
 
 def test_bio(settings):
-    assert bio_link(settings.public_base_url) == "https://media.example.org/"
+    assert bio_link(settings.public_base_url) == "https://media.example.org/enlaces/"
 
 
 def test_contacto_por_correo_o_por_whatsapp(settings):
+    settings.brand["empresa"]["whatsapp_e164"] = ""
     assert contacto(settings.brand, "Hola", "Asunto").startswith(f"mailto:{settings.brand['empresa']['email']}?subject=Asunto")
     settings.brand["empresa"]["whatsapp_e164"] = "+34670969427"
     assert contacto(settings.brand, "Hola, ¿qué tal?", "x") == "https://wa.me/34670969427?text=Hola%2C%20%C2%BFqu%C3%A9%20tal%3F"
@@ -26,12 +27,13 @@ def test_contacto_por_correo_o_por_whatsapp(settings):
 
 def test_pagina_de_enlaces(settings, tmp_path):
     out = tmp_path / "dist"
-    html = build_site(settings, out).read_text(encoding="utf-8")
+    build_site(settings, out)
+    html = (out / "enlaces" / "index.html").read_text(encoding="utf-8")
     for b in botones(settings.brand):
         assert b["es"] in html and b["en"] in html
-    assert "tel:+34670969427" in html and "noindex" in html and "WhatsApp" not in html
+    assert "tel:+34670969427" in html and "noindex" in html and "https://wa.me/34670969427" in html
     assert (out / "assets" / "logo.svg").exists() and (out / "404.html").exists()
     assert not (out / "CNAME").exists()   # en github.io no hace falta
-    settings.brand["publicacion"]["url_base"] = "https://enlaces.islaparaisoproperties.com"
+    settings.brand["publicacion"]["url_base"] = "https://www.islaparaisoproperties.com"
     build_site(settings, out)
-    assert (out / "CNAME").read_text() == "enlaces.islaparaisoproperties.com\n"
+    assert (out / "CNAME").read_text() == "www.islaparaisoproperties.com\n"

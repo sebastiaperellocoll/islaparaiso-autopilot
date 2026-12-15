@@ -1,0 +1,50 @@
+{% import '_piezas.html.j2' as z with context %}
+<!doctype html>
+<html lang="{{ i }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ p.titulo }}</title>
+<meta name="description" content="{{ p.descripcion }}">
+<meta name="robots" content="{{ 'index, follow, max-image-preview:large' if indexable and p.en_sitemap else 'noindex, follow' }}">
+{% if w.google %}<meta name="google-site-verification" content="{{ w.google }}">
+{% endif %}<link rel="canonical" href="{{ origen }}{{ p.ruta }}">
+{% if alternos|length > 1 %}{% for l, r in alternos.items() %}<link rel="alternate" hreflang="{{ l }}" href="{{ origen }}{{ r }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ origen }}{{ alternos.get('en', alternos.get('es')) if i != 'es' and 'es' not in alternos else alternos['es'] }}">
+{% endif %}
+<meta property="og:type" content="{{ p.tipo_og }}"><meta property="og:site_name" content="{{ marca.nombre }}"><meta property="og:locale" content="{{ local[i] }}">
+<meta property="og:title" content="{{ sin_marcas(p.h1) }}"><meta property="og:description" content="{{ p.descripcion }}"><meta property="og:url" content="{{ origen }}{{ p.ruta }}"><meta property="og:image" content="{{ og }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7F7F3"><meta name="format-detection" content="telephone=no">
+<link rel="icon" href="{{ base }}/assets/simbolo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{{ base }}/assets/avatar-instagram.png">
+<link rel="alternate" type="application/rss+xml" title="{{ marca.nombre }}" href="{{ u('noticias') }}rss.xml">
+<link rel="preload" href="{{ base }}/fuentes/titulares.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{{ base }}/fuentes/texto.woff2" as="font" type="font/woff2" crossorigin>
+<style>{{ css }}:root{--t:{{ temas[p.tema].color }};--ts:{{ temas[p.tema].suave }};--tc:{{ temas[p.tema].copa }};--to:{{ temas[p.tema].sobre }}}</style>
+<script type="application/ld+json">{{ ld }}</script>
+</head>
+<body>
+<a class="salta" href="#contenido">{{ t('saltar') }}</a>
+{% set seccion = p.clave.split(':')[0] %}{% set seccion = {'zona': 'zonas', 'art': 'noticias', 'casa': 'venta'}.get(seccion, p.clave) %}
+<header class="cab"><div class="ancho">
+  <a class="marca" href="{{ u('inicio') }}"><img src="{{ base }}/assets/logo.svg" width="344" height="121" alt="{{ marca.nombre }}"></a>
+  <nav class="nav" aria-label="{{ t('menu') }}">{% for k in nav %}<a href="{{ u(k) }}"{% if k == seccion %} aria-current="page"{% endif %}>{{ paginas[k][i].menu }}</a>{% endfor %}</nav>
+  <a class="btn mini valora" href="{{ u('valoracion') }}">{{ t('valora') }}</a>
+  <nav class="lenguas" aria-label="{{ t('idiomas') }}">{% for l in idiomas %}<a href="{{ base }}{{ alternos.get(l) or w.ruta('inicio', l) }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == i %} aria-current="true"{% endif %}>{{ l|upper }}</a>{% endfor %}</nav>
+  <details class="menu"><summary>{{ t('menu') }}</summary><div>{% for k in nav %}<a href="{{ u(k) }}">{{ paginas[k][i].menu }}</a>{% endfor %}<a href="{{ u('valoracion') }}">{{ t('valora') }}</a><a href="{{ u('calculadora') }}">{{ paginas['calculadora'][i].menu }}</a>
+    <p>{% for l in idiomas %}<a href="{{ base }}{{ alternos.get(l) or w.ruta('inicio', l) }}" hreflang="{{ l }}" lang="{{ l }}"{% if l == i %} aria-current="true"{% endif %}>{{ t('nombre_idioma') if l == i else w.t(l, 'nombre_idioma') }}</a>{% endfor %}</p></div></details>
+</div></header>
+<main id="contenido">
+{% block cuerpo %}{% endblock %}
+</main>
+<footer class="pie"><div class="ancho">
+  <div><img src="{{ base }}/assets/logo-claro.svg" width="344" height="121" alt="" loading="lazy"><p>{{ t('pie_frase') }}</p></div>
+  <div><h2>{{ t('servicios') }}</h2><ul>{% for k in ('vender','valoracion','comprar','extranjeros','alquilar','calculadora','precios') %}{% if i in paginas[k] %}<li><a href="{{ u(k) }}">{{ paginas[k][i].menu }}</a></li>{% endif %}{% endfor %}</ul></div>
+  <div><h2>{{ t('agencia') }}</h2><ul>{% for k in ('venta','alquiler','zonas','noticias','nosotros','contacto') %}<li><a href="{{ u(k) }}">{{ paginas[k][i].menu }}</a></li>{% endfor %}</ul></div>
+  <div><h2>{{ paginas['contacto'][i].menu }}</h2><p>{{ empresa.direccion.streetAddress }}<br>{{ empresa.direccion.postalCode }} {{ empresa.direccion.addressLocality }}, Mallorca</p>
+    <p><a class="toque" href="tel:{{ empresa.telefono_e164 }}">{{ empresa.telefono if i in ('es','ca') else '+34 ' ~ empresa.telefono }}</a><br><a class="toque" href="mailto:{{ empresa.email }}">{{ empresa.email }}</a><br><a class="toque" rel="noopener" href="https://www.instagram.com/{{ marca.instagram_usuario }}/">Instagram</a></p></div>
+  <p class="fin"><span>© {{ anio }} {{ marca.nombre }}</span><a href="{{ u('legal') }}">{{ t('aviso_legal') }}</a><a href="{{ u('privacidad') }}">{{ t('form_privacidad') }}</a><span>{{ t('pie_sin_cookies') }}</span></p>
+</div></footer>
+<nav class="fija" aria-label="{{ paginas['contacto'][i].menu }}"><a href="{{ wa(t('msg_casa') ~ sin_marcas(p.h1) ~ ' (' ~ origen ~ p.ruta ~ ')') if p.plantilla == 'casa' else wa() }}" rel="noopener">{{ z.wasap() }}WhatsApp</a><a href="tel:{{ empresa.telefono_e164 }}">{{ t('llamar') }}</a></nav>
+<script>{{ js }}</script>
+</body>
+</html>

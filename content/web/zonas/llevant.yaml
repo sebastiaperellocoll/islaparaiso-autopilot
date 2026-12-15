@@ -1,0 +1,110 @@
+clave: llevant
+orden: 7
+isla: mallorca
+foto: cala-agulla
+dibujo: cala
+modificado: 2026-12-15
+es:
+  slug: levante-de-mallorca
+  nombre: "Levante de Mallorca"
+  resumen: "Manacor, Artà, Capdepera, Son Servera y Sant Llorenç: calas, pueblos grandes y hospital propio."
+  titulo: "Casas en Manacor, Artà, Capdepera y Cala Millor"
+  descripcion: "Vender o comprar en el levante de Mallorca: precios en Manacor, Artà, Capdepera, Son Servera y Sant Llorenç, diferencias entre costa e interior y consejos."
+  h1: "Vender o comprar *en el levante de Mallorca*"
+  entradilla: "Manacor es la segunda ciudad de la isla. A su alrededor hay calas, pueblos con castillo y zonas de playa con mucha segunda residencia."
+  pregunta: "¿Tienes una casa en el levante de Mallorca?"
+  cuerpo: |
+    ## Lugares y precios
+
+    - **Manacor**, {precio:Manacor} el metro cuadrado. Hospital, institutos, comercio y el final de la línea de tren desde Palma.
+    - **Artà**, {precio:Artà}. Pueblo cuidado, muy buscado por compradores de fuera.
+    - **Capdepera**, {precio:Capdepera}. El castillo arriba y Cala Rajada y Cala Agulla abajo.
+    - **Son Servera** y **Sant Llorenç**, {precio:Son Servera} y {precio:Sant Llorenç des Cardassar}. Aquí la media engaña: en Cala Millor y Sa Coma los pisos cerca de la playa se anuncian bastante más caros.
+
+    ## Qué mirar
+
+    - **En la costa,** la edad del edificio y las derramas. Muchos bloques son de los años 70 y 80 y están cerca del mar, que desgasta balcones y fachadas.
+    - **En las calas,** el dominio público y las servidumbres de costas.
+    - **En el interior,** la legalidad de piscinas y anexos en fincas.
+
+    ## Distancias
+
+    De Manacor a Palma hay unos 50 minutos en coche. Desde Artà o Cala Rajada, más de una hora. Si trabajas en la capital, haz el camino un día laborable antes de decidirte.
+en:
+  slug: east-mallorca
+  nombre: "East Mallorca"
+  resumen: "Manacor, Artà, Capdepera, Son Servera and Sant Llorenç: coves, large towns and a hospital of its own."
+  titulo: "Property in Artà, Capdepera and Manacor, east Mallorca"
+  descripcion: "Buying or selling in the east of Mallorca: asking prices in Manacor, Artà, Capdepera, Son Servera and Sant Llorenç, and how coast and inland differ."
+  h1: "Buying or selling *in the east of Mallorca*"
+  entradilla: "Manacor is the island's second town. Around it there are coves, a hilltop castle and beach resorts with many second homes."
+  pregunta: "Do you own a home in the east of Mallorca?"
+  cuerpo: |
+    ## Places and prices
+
+    - **Manacor**, {precio:Manacor} per square metre. Hospital, schools, shops and the end of the railway line from Palma.
+    - **Artà**, {precio:Artà}. A well-kept town, popular with buyers from abroad.
+    - **Capdepera**, {precio:Capdepera}. The castle above, Cala Rajada and Cala Agulla below.
+    - **Son Servera** and **Sant Llorenç**, {precio:Son Servera} and {precio:Sant Llorenç des Cardassar}. The average is misleading here: in Cala Millor and Sa Coma, flats near the beach are advertised for a good deal more.
+
+    ## What to check
+
+    - **On the coast,** the age of the building and any special payments. Many blocks date from the 1970s and 1980s, and the sea wears down balconies and façades.
+    - **In the coves,** public coastal land and the restrictions next to it.
+    - **Inland,** whether pools and outbuildings on country plots are legal.
+
+    ## Distances
+
+    Manacor is about 50 minutes from Palma by car; Artà and Cala Rajada are more than an hour. If you will be travelling to the capital or the airport often, try the drive on a working day first.
+de:
+  slug: osten-mallorca
+  nombre: "Osten Mallorcas"
+  resumen: "Manacor, Artà, Capdepera, Son Servera und Sant Llorenç: Buchten, größere Orte und ein eigenes Krankenhaus."
+  titulo: "Immobilien in Artà, Capdepera, Manacor und Cala Millor"
+  descripcion: "Kaufen oder verkaufen im Osten Mallorcas: Angebotspreise in Manacor, Artà, Capdepera, Son Servera und Sant Llorenç, Küste und Hinterland im Vergleich."
+  h1: "Kaufen oder verkaufen *im Osten Mallorcas*"
+  entradilla: "Manacor ist die zweitgrößte Stadt der Insel. Ringsum liegen Buchten, ein Ort mit Burg und Strandorte mit vielen Zweitwohnungen."
+  pregunta: "Haben Sie eine Immobilie im Osten Mallorcas?"
+  cuerpo: |
+    ## Orte und Preise
+
+    - **Manacor**, {precio:Manacor} pro Quadratmeter. Krankenhaus, Schulen, Geschäfte und Endstation der Bahn aus Palma.
+    - **Artà**, {precio:Artà}. Ein gepflegter Ort, bei Käufern aus dem Ausland beliebt.
+    - **Capdepera**, {precio:Capdepera}. Oben die Burg, unten Cala Rajada (Cala Ratjada) und Cala Agulla.
+    - **Son Servera** und **Sant Llorenç**, {precio:Son Servera} und {precio:Sant Llorenç des Cardassar}. Der Durchschnitt täuscht: In Cala Millor und Sa Coma werden Wohnungen in Strandnähe deutlich teurer angeboten.
+
+    ## Was Sie prüfen sollten
+
+    - **An der Küste** das Alter des Gebäudes und Sonderumlagen. Viele Blöcke stammen aus den 1970er- und 1980er-Jahren, und die Meeresluft setzt Balkonen und Fassaden zu.
+    - **In den Buchten** das öffentliche Küstengebiet und die angrenzenden Beschränkungen.
+    - **Im Hinterland,** ob Pools und Nebengebäude auf Fincas genehmigt sind.
+
+    ## Entfernungen
+
+    Von Manacor nach Palma fährt man etwa 50 Minuten, von Artà oder Cala Rajada mehr als eine Stunde. Wenn Sie oft in die Hauptstadt oder zum Flughafen müssen, probieren Sie die Strecke an einem Werktag aus.
+ca:
+  slug: llevant-de-mallorca
+  nombre: "Llevant de Mallorca"
+  resumen: "Manacor, Artà, Capdepera, Son Servera i Sant Llorenç: cales, pobles grans i hospital propi."
+  titulo: "Cases a Manacor, Artà, Capdepera i Cala Millor"
+  descripcion: "Vendre o comprar al llevant de Mallorca: preus a Manacor, Artà, Capdepera, Son Servera i Sant Llorenç, diferències entre costa i interior i consells."
+  h1: "Vendre o comprar *al llevant de Mallorca*"
+  entradilla: "Manacor és la segona ciutat de l'illa. Al seu voltant hi ha cales, pobles amb castell i zones de platja amb molta segona residència."
+  pregunta: "Tens una casa al llevant de Mallorca?"
+  cuerpo: |
+    ## Llocs i preus
+
+    - **Manacor**, {precio:Manacor} el metre quadrat. Hospital, instituts, comerç i el final de la línia de tren des de Palma.
+    - **Artà**, {precio:Artà}. Poble cuidat, molt cercat per compradors de fora.
+    - **Capdepera**, {precio:Capdepera}. El castell a dalt i Cala Rajada i Cala Agulla a baix.
+    - **Son Servera** i **Sant Llorenç**, {precio:Son Servera} i {precio:Sant Llorenç des Cardassar}. Aquí la mitjana enganya: a Cala Millor i sa Coma els pisos a prop de la platja s'anuncien bastant més cars.
+
+    ## Què s'ha de mirar
+
+    - **A la costa,** l'edat de l'edifici i les derrames. Molts de blocs són dels anys 70 i 80 i la mar desgasta balcons i façanes.
+    - **A les cales,** el domini públic i les servituds de costes.
+    - **A l'interior,** la legalitat de piscines i annexos en finques.
+
+    ## Distàncies
+
+    De Manacor a Palma hi ha uns 50 minuts amb cotxe. Des d'Artà o Cala Rajada, més d'una hora. Si fas feina a Ciutat, fes el camí un dia feiner abans de decidir-te.

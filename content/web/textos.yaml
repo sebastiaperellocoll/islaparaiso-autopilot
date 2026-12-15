@@ -1,0 +1,180 @@
+# Textos fijos de la web (menús, botones, formularios) en los cuatro idiomas.
+saltar:        {es: "Ir al contenido", en: "Skip to content", de: "Zum Inhalt", ca: "Anar al contingut"}
+menu:          {es: "Menú", en: "Menu", de: "Menü", ca: "Menú"}
+idiomas:       {es: "Idioma", en: "Language", de: "Sprache", ca: "Idioma"}
+whatsapp:      {es: "Escríbenos por WhatsApp", en: "Message us on WhatsApp", de: "WhatsApp schreiben", ca: "Escriu-nos per WhatsApp"}
+llamar:        {es: "Llamar", en: "Call", de: "Anrufen", ca: "Telefonar"}
+correo:        {es: "Correo", en: "Email", de: "E-Mail", ca: "Correu"}
+valora:        {es: "Valora tu casa", en: "Value your home", de: "Haus bewerten", ca: "Valora ca teva"}
+inicio:        {es: "Inicio", en: "Home", de: "Start", ca: "Inici"}
+leer_mas:      {es: "Leer", en: "Read", de: "Lesen", ca: "Llegir"}
+saber_mas:     {es: "Saber más", en: "Find out more", de: "Mehr erfahren", ca: "Més informació"}
+faq:           {es: "Preguntas frecuentes", en: "Frequently asked questions", de: "Häufige Fragen", ca: "Preguntes freqüents"}
+fuente:        {es: "Fuente", en: "Source", de: "Quelle", ca: "Font"}
+fuentes:       {es: "Fuentes", en: "Sources", de: "Quellen", ca: "Fonts"}
+en_corto:      {es: "En corto", en: "In short", de: "Kurz gesagt", ca: "En curt"}
+actualizado:   {es: "Actualizado el", en: "Updated", de: "Aktualisiert am", ca: "Actualitzat el"}
+minutos:       {es: "min de lectura", en: "min read", de: "Min. Lesezeit", ca: "min de lectura"}
+relacionadas:  {es: "Sigue leyendo", en: "Keep reading", de: "Weiterlesen", ca: "Continua llegint"}
+todas_noticias: {es: "Todas las noticias", en: "All news", de: "Alle Beiträge", ca: "Totes les notícies"}
+noticia:       {es: "Noticia", en: "News", de: "Nachricht", ca: "Notícia"}
+guia:          {es: "Guía", en: "Guide", de: "Ratgeber", ca: "Guia"}
+aviso_articulo:
+  es: "Información general a la fecha de publicación. No es asesoramiento legal ni fiscal: antes de decidir, consulta tu caso."
+  en: "General information as of the date of publication. It is not legal or tax advice: check your own case before deciding."
+  de: "Allgemeine Informationen zum Zeitpunkt der Veröffentlichung. Keine Rechts- oder Steuerberatung: Lassen Sie Ihren Fall vor einer Entscheidung prüfen."
+  ca: "Informació general a la data de publicació. No és assessorament legal ni fiscal: abans de decidir, consulta el teu cas."
+categorias:
+  mercado:     {es: "Mercado", en: "Market", de: "Markt", ca: "Mercat"}
+  normativa:   {es: "Normativa", en: "Rules", de: "Recht", ca: "Normativa"}
+  fiscalidad:  {es: "Impuestos", en: "Taxes", de: "Steuern", ca: "Imposts"}
+  vender:      {es: "Vender", en: "Selling", de: "Verkaufen", ca: "Vendre"}
+  comprar:     {es: "Comprar", en: "Buying", de: "Kaufen", ca: "Comprar"}
+  alquilar:    {es: "Alquilar", en: "Renting", de: "Vermieten", ca: "Llogar"}
+  extranjeros: {es: "Comprar desde fuera", en: "Buying from abroad", de: "Kaufen aus dem Ausland", ca: "Comprar des de fora"}
+  mallorca:    {es: "Vivir en las islas", en: "Island life", de: "Leben auf den Inseln", ca: "Viure a les illes"}
+# ── Formulario ──────────────────────────────────────────────
+form_titulo:   {es: "Cuéntanos tu caso", en: "Tell us what you need", de: "Wie können wir helfen?", ca: "Conta'ns el teu cas"}
+form_texto:    {es: "Te contesta una persona, no un robot.", en: "A person will reply, not a bot.", de: "Es antwortet ein Mensch, kein Bot.", ca: "Et contesta una persona, no un robot."}
+form_necesito: {es: "Quiero", en: "I want to", de: "Ich möchte", ca: "Vull"}
+form_opciones:
+  vender:      {es: "vender", en: "sell", de: "verkaufen", ca: "vendre"}
+  valorar:     {es: "saber cuánto vale mi casa", en: "know what my home is worth", de: "wissen, was mein Haus wert ist", ca: "saber quant val ca meva"}
+  comprar:     {es: "comprar", en: "buy", de: "kaufen", ca: "comprar"}
+  alquilar:    {es: "poner mi casa en alquiler", en: "let my property", de: "meine Immobilie vermieten", ca: "posar ca meva de lloguer"}
+  buscar:      {es: "encontrar alquiler", en: "find a home to rent", de: "eine Mietwohnung finden", ca: "trobar lloguer"}
+  otra:        {es: "preguntar otra cosa", en: "ask something else", de: "etwas anderes fragen", ca: "demanar una altra cosa"}
+form_municipio: {es: "¿En qué municipio?", en: "Which town or area?", de: "In welchem Ort?", ca: "A quin municipi?"}
+form_nombre:   {es: "Tu nombre", en: "Your name", de: "Ihr Name", ca: "El teu nom"}
+form_mensaje:  {es: "Algo más (opcional)", en: "Anything else (optional)", de: "Noch etwas? (optional)", ca: "Alguna cosa més (opcional)"}
+form_ejemplo:
+  es: "Por ejemplo: casa de pueblo, 3 habitaciones, para reformar"
+  en: "For example: village house, 3 bedrooms, up to €450,000"
+  de: "Zum Beispiel: Dorfhaus, 3 Schlafzimmer, bis 450.000 €"
+  ca: "Per exemple: casa de poble, 3 habitacions, per reformar"
+form_enviar:   {es: "Enviar por WhatsApp", en: "Send by WhatsApp", de: "Per WhatsApp senden", ca: "Enviar per WhatsApp"}
+form_por_correo: {es: "Prefiero enviarlo por correo", en: "I'd rather send an email", de: "Lieber per E-Mail", ca: "M'estim més enviar-ho per correu"}
+form_nota:
+  es: "Se abre WhatsApp con tu mensaje ya escrito: solo tienes que enviarlo. Usamos tus datos únicamente para contestarte."
+  en: "WhatsApp opens with your message already written: you just press send. We only use your details to reply to you."
+  de: "WhatsApp öffnet sich mit Ihrer fertigen Nachricht, Sie müssen sie nur abschicken. Ihre Daten verwenden wir nur, um Ihnen zu antworten."
+  ca: "S'obre WhatsApp amb el teu missatge ja escrit: només l'has d'enviar. Empram les teves dades únicament per contestar-te."
+form_privacidad: {es: "Política de privacidad", en: "Privacy policy", de: "Datenschutz", ca: "Política de privacitat"}
+form_error:    {es: "Escribe tu nombre para que sepamos cómo llamarte.", en: "Please enter your name so we know who you are.", de: "Bitte geben Sie Ihren Namen an.", ca: "Escriu el teu nom perquè sapiguem com dir-te."}
+msg_hola:      {es: "Hola, soy", en: "Hello, my name is", de: "Hallo, mein Name ist", ca: "Hola, som"}
+msg_quiero:    {es: "Quiero", en: "I want to", de: "Ich möchte", ca: "Vull"}
+msg_en:        {es: "Zona", en: "Area", de: "Ort", ca: "Zona"}
+msg_web:       {es: "Os escribo desde vuestra web", en: "I am writing from your website", de: "Ich schreibe über Ihre Website", ca: "Vos escric des de la vostra web"}
+msg_general:
+  es: "Hola, os escribo desde vuestra web. "
+  en: "Hello, I am writing from your website. "
+  de: "Hallo, ich schreibe über Ihre Website. "
+  ca: "Hola, vos escric des de la vostra web. "
+msg_casa:
+  es: "Hola, quiero información sobre esta casa: "
+  en: "Hello, I would like information about this property: "
+  de: "Hallo, ich hätte gern Informationen zu dieser Immobilie: "
+  ca: "Hola, vull informació sobre aquesta casa: "
+asunto:        {es: "Consulta desde la web", en: "Enquiry from the website", de: "Anfrage über die Website", ca: "Consulta des de la web"}
+# ── Casas ───────────────────────────────────────────────────
+prop_venta:    {es: "En venta", en: "For sale", de: "Zu verkaufen", ca: "En venda"}
+prop_alquiler: {es: "En alquiler", en: "To rent", de: "Zu vermieten", ca: "De lloguer"}
+prop_mes:      {es: "al mes", en: "per month", de: "pro Monat", ca: "al mes"}
+prop_hab:      {es: "habitaciones", en: "bedrooms", de: "Schlafzimmer", ca: "habitacions"}
+prop_banos:    {es: "baños", en: "bathrooms", de: "Bäder", ca: "banys"}
+prop_m2:       {es: "m² construidos", en: "m² built", de: "m² Wohnfläche", ca: "m² construïts"}
+prop_parcela:  {es: "m² de parcela", en: "m² plot", de: "m² Grundstück", ca: "m² de parcel·la"}
+prop_energia:  {es: "Certificado energético", en: "Energy certificate", de: "Energieausweis", ca: "Certificat energètic"}
+prop_consulta: {es: "pídenoslo", en: "ask us", de: "auf Anfrage", ca: "demana'ns-el"}
+prop_ref:      {es: "Referencia", en: "Reference", de: "Referenz", ca: "Referència"}
+prop_info:     {es: "Pedir información", en: "Request information", de: "Informationen anfordern", ca: "Demanar informació"}
+prop_visita:   {es: "Quiero visitarla", en: "Arrange a viewing", de: "Besichtigung vereinbaren", ca: "La vull visitar"}
+prop_gastos:
+  es: "Al precio hay que sumar el impuesto de compra, la notaría y el Registro."
+  en: "Purchase tax, notary and land registry fees are on top of the price."
+  de: "Zum Preis kommen Grunderwerbsteuer, Notar und Grundbuch hinzu."
+  ca: "Al preu s'hi ha de sumar l'impost de compra, la notaria i el Registre."
+prop_impuesto: {es: "Impuesto de compra aproximado", en: "Estimated purchase tax", de: "Geschätzte Grunderwerbsteuer", ca: "Impost de compra aproximat"}
+prop_otras:    {es: "Otras casas", en: "Other properties", de: "Weitere Immobilien", ca: "Altres cases"}
+casas_en_zona: {es: "Casas en esta zona", en: "Properties in this area", de: "Immobilien in dieser Region", ca: "Cases en aquesta zona"}
+sin_casas_zona:
+  es: "Ahora mismo no tenemos ninguna casa publicada en esta zona. Dinos qué buscas y te avisamos cuando entre una que encaje."
+  en: "We have no published properties in this area right now. Tell us what you are looking for and we will let you know when something suitable comes in."
+  de: "Zurzeit haben wir in dieser Region keine veröffentlichte Immobilie. Sagen Sie uns, was Sie suchen, und wir melden uns, sobald etwas Passendes kommt."
+  ca: "Ara mateix no tenim cap casa publicada en aquesta zona. Digues-nos què cerques i t'avisam quan n'entri una que encaixi."
+sin_venta:
+  es: "¿No está la que buscas? Dinos zona y presupuesto y te avisamos cuando entre algo que encaje."
+  en: "Not what you had in mind? Tell us your area and budget and we will let you know when something suitable comes in."
+  de: "Nicht das Richtige dabei? Nennen Sie uns Region und Budget, und wir melden uns, sobald etwas Passendes kommt."
+  ca: "No hi ha la que cerques? Digues-nos zona i pressupost i t'avisam quan entri qualque cosa que encaixi."
+sin_alquiler:
+  es: "Ahora no tenemos ningún alquiler publicado. Dinos qué necesitas y te avisamos cuando entre uno."
+  en: "We have no rentals published at the moment. Tell us what you need and we will let you know when one comes in."
+  de: "Zurzeit haben wir keine Mietobjekte veröffentlicht. Sagen Sie uns, was Sie brauchen, und wir melden uns, sobald etwas frei wird."
+  ca: "Ara no tenim cap lloguer publicat. Digues-nos què necessites i t'avisam quan n'entri un."
+ver_casas:     {es: "Ver casas en venta", en: "See properties for sale", de: "Immobilien ansehen", ca: "Veure cases en venda"}
+tienes_casa:   {es: "¿Tienes una casa en", en: "Do you own a home in", de: "Haben Sie eine Immobilie in", ca: "Tens una casa a"}
+# ── Precios ─────────────────────────────────────────────────
+precio_medio:  {es: "Precio medio de oferta", en: "Average asking price", de: "Durchschnittlicher Angebotspreis", ca: "Preu mitjà d'oferta"}
+en_un_ano:     {es: "en un año", en: "in one year", de: "in einem Jahr", ca: "en un any"}
+municipio:     {es: "Municipio", en: "Town", de: "Gemeinde", ca: "Municipi"}
+precio_m2:     {es: "€/m²", en: "€/m²", de: "€/m²", ca: "€/m²"}
+nota_precios:
+  es: "Son precios de anuncio, no de venta firmada. Sirven para comparar pueblos, no para valorar una casa concreta."
+  en: "These are advertised prices, not agreed sale prices. They are useful to compare towns, not to value a particular home."
+  de: "Das sind Angebotspreise, keine tatsächlich erzielten Verkaufspreise. Sie helfen beim Vergleich der Orte, nicht bei der Bewertung eines einzelnen Hauses."
+  ca: "Són preus d'anunci, no de venda signada. Serveixen per comparar pobles, no per valorar una casa concreta."
+# ── Calculadora ─────────────────────────────────────────────
+calc_precio:   {es: "Precio de la casa", en: "Purchase price", de: "Kaufpreis", ca: "Preu de la casa"}
+calc_tipo:     {es: "¿Qué compras?", en: "What are you buying?", de: "Was kaufen Sie?", ca: "Què compres?"}
+calc_usada:    {es: "Segunda mano", en: "Resale", de: "Bestand", ca: "Segona mà"}
+calc_nueva:    {es: "Obra nueva", en: "New build", de: "Neubau", ca: "Obra nova"}
+calc_quien:    {es: "¿Para qué es?", en: "What is it for?", de: "Wofür ist sie?", ca: "Per a què és?"}
+calc_q_otra:   {es: "Segunda residencia o inversión", en: "Second home or investment", de: "Zweitwohnsitz oder Anlage", ca: "Segona residència o inversió"}
+calc_q_hab:    {es: "Será mi vivienda habitual", en: "It will be my main home", de: "Mein Hauptwohnsitz", ca: "Serà el meu habitatge habitual"}
+calc_q_36:     {es: "Mi primera casa, y tengo menos de 36 años", en: "My first home, and I am under 36", de: "Mein erstes Eigenheim, und ich bin unter 36", ca: "La meva primera casa, i tenc menys de 36 anys"}
+calc_isla:     {es: "Isla", en: "Island", de: "Insel", ca: "Illa"}
+calc_mm:       {es: "Mallorca o Menorca", en: "Mallorca or Menorca", de: "Mallorca oder Menorca", ca: "Mallorca o Menorca"}
+calc_if:       {es: "Ibiza o Formentera", en: "Ibiza or Formentera", de: "Ibiza oder Formentera", ca: "Eivissa o Formentera"}
+calc_pagas:    {es: "De impuesto pagarás unos", en: "You will pay roughly", de: "An Steuern zahlen Sie etwa", ca: "D'impost pagaràs uns"}
+calc_total:    {es: "Precio más impuesto", en: "Price plus tax", de: "Preis plus Steuer", ca: "Preu més impost"}
+calc_efectivo: {es: "del precio", en: "of the price", de: "des Kaufpreises", ca: "del preu"}
+calc_tramo:    {es: "Tramo", en: "Band", de: "Stufe", ca: "Tram"}
+calc_reducido: {es: "Tipo reducido", en: "Reduced rate", de: "Ermäßigter Satz", ca: "Tipus reduït"}
+calc_resto:    {es: "Resto", en: "Remainder", de: "Rest", ca: "Resta"}
+calc_iva:      {es: "IVA", en: "VAT", de: "Mehrwertsteuer (IVA)", ca: "IVA"}
+calc_ajd:      {es: "Actos jurídicos documentados", en: "Stamp duty (AJD)", de: "Beurkundungssteuer (AJD)", ca: "Actes jurídics documentats"}
+calc_sin_reduccion:
+  es: "Con este precio no hay tipo reducido: el valor pasa del máximo de la isla."
+  en: "No reduced rate applies at this price: the value is above the island's limit."
+  de: "Bei diesem Preis gibt es keinen ermäßigten Satz: Der Wert liegt über der Höchstgrenze der Insel."
+  ca: "Amb aquest preu no hi ha tipus reduït: el valor passa del màxim de l'illa."
+calc_aviso:
+  es: "Cálculo orientativo con la normativa de diciembre de 2026. Aparte van notaría, Registro, gestoría y, si hay hipoteca, la tasación."
+  en: "Estimate based on the rules in force in December 2026. Notary, land registry, admin fees and, with a mortgage, the valuation are extra."
+  de: "Richtwert nach den im Dezember 2026 geltenden Regeln. Hinzu kommen Notar, Grundbuch, Abwicklung und bei einer Hypothek das Wertgutachten."
+  ca: "Càlcul orientatiu amb la normativa de desembre de 2026. A part van notaria, Registre, gestoria i, si hi ha hipoteca, la taxació."
+calc_abrir:    {es: "Abrir la calculadora completa", en: "Open the full calculator", de: "Zum vollständigen Rechner", ca: "Obrir la calculadora completa"}
+# ── Zonas y pie ─────────────────────────────────────────────
+isla_mallorca: {es: "Mallorca", en: "Mallorca", de: "Mallorca", ca: "Mallorca"}
+isla_otras:    {es: "Menorca, Ibiza y Formentera", en: "Menorca, Ibiza and Formentera", de: "Menorca, Ibiza und Formentera", ca: "Menorca, Eivissa i Formentera"}
+otras_zonas:   {es: "Otras zonas", en: "Other areas", de: "Weitere Regionen", ca: "Altres zones"}
+servicios:     {es: "Servicios", en: "Services", de: "Leistungen", ca: "Serveis"}
+agencia:       {es: "La agencia", en: "The agency", de: "Die Agentur", ca: "L'agència"}
+pie_frase:
+  es: "Agencia inmobiliaria en Inca. Vendemos, buscamos y alquilamos casas en las Illes Balears."
+  en: "Estate agency in Inca. We sell, find and let homes across the Balearic Islands."
+  de: "Immobilienagentur in Inca. Wir verkaufen, suchen und vermieten Immobilien auf den Balearen."
+  ca: "Agència immobiliària a Inca. Venem, cercam i llogam cases a les Illes Balears."
+pie_sin_cookies:
+  es: "Esta web no usa cookies."
+  en: "This website does not use cookies."
+  de: "Diese Website verwendet keine Cookies."
+  ca: "Aquesta web no empra cookies."
+aviso_legal:   {es: "Aviso legal", en: "Legal notice", de: "Impressum", ca: "Avís legal"}
+meses:
+  es: [enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre]
+  en: [January, February, March, April, May, June, July, August, September, October, November, December]
+  de: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]
+  ca: [gener, febrer, març, abril, maig, juny, juliol, agost, setembre, octubre, novembre, desembre]
+nombre_idioma: {es: "Español", en: "English", de: "Deutsch", ca: "Català"}

@@ -1,0 +1,166 @@
+clave: alquilar
+tema: alquilar
+dibujo: ventana
+opcion: alquilar
+categoria: alquilar
+modificado: 2026-12-15
+es:
+  slug: alquilar-casa-mallorca
+  menu: "Alquilar"
+  titulo: "Alquilar tu casa en Mallorca con garantías | Isla Paraíso"
+  descripcion: "Pon tu casa en alquiler de larga duración en Mallorca y Baleares: precio, inquilino, contrato, fianza en el IBAVI y las normas de vivienda de 2026."
+  h1: "Alquila tu casa, *con las cuentas y el contrato claros*"
+  entradilla: "Alquiler de larga duración en Baleares: buscamos inquilino, comprobamos que puede pagar y preparamos el contrato con la ley de hoy, no con la de hace tres años."
+  boton2: {a: alquiler, texto: "Busco alquiler"}
+  cuerpo: |
+    ## Qué hacemos por el propietario
+
+    - **Precio.** En Baleares se anuncia de media a {alquiler:baleares} el metro al mes, pero en Inca la cifra baja a {alquiler:Inca}. Miramos lo que se alquila cerca de tu casa.
+    - **Inquilino.** Nóminas, contrato de trabajo y referencias. Te presentamos candidatos y eliges tú, con criterios económicos y sin discriminar a nadie.
+    - **Contrato.** Duración, actualización de la renta, garantías y quién paga qué, según las normas que están en vigor.
+    - **Entrega.** Inventario con fotos, lectura de contadores y depósito de la fianza en el IBAVI.
+
+    ## Lo que ha cambiado en 2026
+
+    Desde el 8 de octubre está en vigor el Real Decreto-ley 29/2026. Lo más importante para un propietario:
+
+    - **Prórroga.** Si tu contrato de vivienda habitual estaba vigente ese día y su prórroga obligatoria acaba antes del 31 de diciembre de 2028, el inquilino que está al corriente de pago puede pedir hasta dos años más, con las mismas condiciones. Hay excepciones, como que necesites la casa para ti o para un familiar cercano.
+    - **Subida anual.** Se aplica lo que diga el contrato. Si no dice nada, el máximo es el 2 % hasta finales de 2027.
+    - **Garantías.** Además del mes de fianza, se pueden pedir como máximo dos meses más. No se puede obligar al inquilino a pagar un seguro de impago; puedes contratarlo tú.
+    - **Salida del inquilino.** Puede irse a partir de los seis meses, avisando con 30 días.
+
+    El Govern balear ha anunciado que recurrirá parte de este decreto al Tribunal Constitucional. Mientras no haya sentencia, se aplica. Lo explicamos en [qué cambia al alquilar](art:decreto-vivienda-alquiler).
+
+    ## Cuánto dura un contrato
+
+    Cinco años como mínimo si el inquilino quiere quedarse, o siete si el propietario es una empresa. Después puede alargarse hasta tres más. El alquiler **de temporada** es otra cosa: necesita un motivo real (trabajo, estudios, una obra) y no sirve para alquilar la vivienda habitual de nadie.
+
+    No llevamos alquiler turístico. Para eso hace falta una licencia específica.
+  faq:
+    - p: "¿Quién paga la agencia?"
+      r: "El propietario. Lo dice la Ley de Arrendamientos Urbanos: los gastos de gestión y de hacer el contrato son suyos."
+    - p: "¿Dónde se deposita la fianza en Baleares?"
+      r: "En el IBAVI, el Instituto Balear de la Vivienda. Es un mes de renta y se devuelve al terminar el contrato, si todo está bien."
+    - p: "¿Y si el inquilino deja de pagar?"
+      r: "Lo mejor es prevenir: comprobar ingresos y contratar un seguro de impago a nombre del propietario. Si aun así ocurre, hay que reclamar pronto y por escrito."
+    - p: "¿Necesito certificado energético para alquilar?"
+      r: "Sí, desde que se anuncia la casa. También la cédula de habitabilidad."
+en:
+  slug: let-your-property-mallorca
+  menu: "Let"
+  titulo: "Let your property in Mallorca long term | Isla Paraíso"
+  descripcion: "Long-term letting in Mallorca and the Balearics: rent level, finding a tenant, contract, deposit with IBAVI and the 2026 housing rules, in plain English."
+  h1: "Let your home, *with clear numbers and a clear contract*"
+  entradilla: "Long-term lets in the Balearics: we find a tenant, check they can pay and prepare the contract under today's rules, not those of three years ago."
+  boton2: {a: alquiler, texto: "I am looking to rent"}
+  cuerpo: |
+    ## What we do for owners
+
+    - **Rent level.** The Balearic average asking rent is {alquiler:baleares} per square metre a month, but in Inca it is {alquiler:Inca}. We look at what is let near your property.
+    - **Tenant.** Payslips, employment contract and references. We introduce candidates and you choose, on financial criteria and without discriminating against anyone.
+    - **Contract.** Length, rent increases, guarantees and who pays what, according to the rules in force.
+    - **Handover.** Inventory with photos, meter readings and deposit lodged with IBAVI, the Balearic housing institute.
+
+    ## What changed in 2026
+
+    Royal Decree-law 29/2026 has been in force since 8 October. The main points for an owner:
+
+    - **Extension.** If your main-home contract was running on that day and its compulsory extension ends before 31 December 2028, a tenant who is up to date with the rent can ask for up to two more years on the same terms. There are exceptions, such as needing the home for yourself or a close relative.
+    - **Yearly increase.** Whatever the contract says. If it says nothing, the maximum is 2% until the end of 2027.
+    - **Guarantees.** On top of the one-month deposit you can ask for two more months at most. You cannot make the tenant pay for rent-default insurance; you can take it out yourself.
+    - **Tenant leaving.** Possible after six months, with 30 days' notice.
+
+    ## How long a contract lasts
+
+    At least five years if the tenant wants to stay, or seven if the owner is a company, plus up to three more. A **seasonal let** is different: it needs a real reason (work, studies, building works) and cannot be used for someone's main home.
+
+    If you live abroad, you must declare the rent in Spain. Your tax adviser can do it for you.
+
+    We do not handle holiday lets, which need a specific licence.
+  faq:
+    - p: "Who pays the agency?"
+      r: "The owner. Spanish tenancy law says that agency and contract costs are the landlord's."
+    - p: "Where is the deposit kept?"
+      r: "With IBAVI, the Balearic housing institute. It is one month's rent and is returned at the end if everything is in order."
+    - p: "Can I use the house myself for part of the year?"
+      r: "Not with a main-home contract: for as long as it runs, the home is the tenant's. If you need it regularly, long-term letting is probably not for you, and we will tell you so."
+de:
+  slug: immobilie-vermieten-mallorca
+  menu: "Vermieten"
+  titulo: "Langfristig vermieten auf Mallorca | Isla Paraíso Properties"
+  descripcion: "Langzeitvermietung auf Mallorca und den Balearen: Miethöhe, Mietersuche, Vertrag, Kaution beim IBAVI und die Regeln von 2026, auf Deutsch erklärt."
+  h1: "Vermieten *mit klaren Zahlen und klarem Vertrag*"
+  entradilla: "Langzeitmiete auf den Balearen: Wir finden Mieter, prüfen die Zahlungsfähigkeit und erstellen den Vertrag nach heutigem Recht, nicht nach dem von vor drei Jahren."
+  boton2: {a: alquiler, texto: "Ich suche eine Mietwohnung"}
+  cuerpo: |
+    ## Was wir für Eigentümer tun
+
+    - **Miethöhe.** Im Schnitt werden auf den Balearen {alquiler:baleares} pro Quadratmeter und Monat verlangt, in Inca dagegen {alquiler:Inca}. Wir sehen uns an, was in Ihrer Nähe vermietet wird.
+    - **Mieter.** Gehaltsnachweise, Arbeitsvertrag und Referenzen. Wir stellen Kandidaten vor, Sie entscheiden, nach wirtschaftlichen Kriterien und ohne Diskriminierung.
+    - **Vertrag.** Laufzeit, Mietanpassung, Sicherheiten und wer was zahlt, nach geltendem Recht.
+    - **Übergabe.** Inventar mit Fotos, Zählerstände und Hinterlegung der Kaution beim IBAVI, dem Wohnungsinstitut der Balearen.
+
+    ## Was sich 2026 geändert hat
+
+    Seit dem 8. Oktober gilt das Königliche Gesetzesdekret 29/2026. Das Wichtigste für Eigentümer:
+
+    - **Verlängerung.** Lief Ihr Vertrag über einen Hauptwohnsitz an diesem Tag und endet die Pflichtverlängerung vor dem 31. Dezember 2028, kann ein Mieter ohne Mietrückstand bis zu zwei weitere Jahre zu gleichen Bedingungen verlangen. Es gibt Ausnahmen, etwa Eigenbedarf für Sie oder nahe Angehörige.
+    - **Jährliche Erhöhung.** Es gilt, was im Vertrag steht. Steht nichts darin, sind es bis Ende 2027 höchstens 2 %.
+    - **Sicherheiten.** Zusätzlich zur Kaution von einer Monatsmiete dürfen Sie höchstens zwei weitere Monatsmieten verlangen. Eine Mietausfallversicherung darf nicht dem Mieter auferlegt werden, Sie können sie aber selbst abschließen.
+    - **Kündigung durch den Mieter.** Nach sechs Monaten möglich, mit 30 Tagen Frist.
+
+    ## Wie lange ein Vertrag läuft
+
+    Mindestens fünf Jahre, wenn der Mieter bleiben möchte, oder sieben, wenn der Eigentümer eine Firma ist. Danach sind bis zu drei weitere Jahre möglich. Die **Saisonmiete** ist etwas anderes: Sie braucht einen echten Grund (Arbeit, Studium, Bauarbeiten) und gilt nicht für einen Hauptwohnsitz.
+
+    Wenn Sie im Ausland leben, müssen Sie die Mieteinnahmen in Spanien versteuern. Das kann Ihr Steuerberater übernehmen.
+
+    Ferienvermietung bieten wir nicht an; dafür ist eine eigene Lizenz nötig.
+  faq:
+    - p: "Wer bezahlt die Agentur?"
+      r: "Der Eigentümer. Nach spanischem Mietrecht trägt der Vermieter die Kosten für Vermittlung und Vertrag."
+    - p: "Wo liegt die Kaution?"
+      r: "Beim IBAVI, dem Wohnungsinstitut der Balearen. Sie beträgt eine Monatsmiete und wird am Ende zurückgezahlt, wenn alles in Ordnung ist."
+    - p: "Kann ich das Haus zeitweise selbst nutzen?"
+      r: "Nicht bei einem Vertrag über einen Hauptwohnsitz: Solange er läuft, wohnt dort der Mieter. Wenn Sie das Haus regelmäßig brauchen, ist die Langzeitvermietung wahrscheinlich nichts für Sie, und das sagen wir Ihnen auch."
+ca:
+  slug: llogar-casa-mallorca
+  menu: "Llogar"
+  titulo: "Llogar ca teva a Mallorca amb garanties | Isla Paraíso"
+  descripcion: "Posa ca teva de lloguer de llarga durada a Mallorca i les Balears: preu, llogater, contracte, fiança a l'IBAVI i les normes d'habitatge del 2026."
+  h1: "Lloga ca teva, *amb els comptes i el contracte clars*"
+  entradilla: "Lloguer de llarga durada a les Balears: cercam llogater, comprovam que pot pagar i preparam el contracte amb la llei d'avui, no amb la de fa tres anys."
+  boton2: {a: alquiler, texto: "Cerc lloguer"}
+  cuerpo: |
+    ## Què feim pel propietari
+
+    - **Preu.** A les Balears s'anuncia de mitjana a {alquiler:baleares} el metre al mes, però a Inca la xifra baixa a {alquiler:Inca}. Miram el que es lloga a prop de ca teva.
+    - **Llogater.** Nòmines, contracte de feina i referències. Et presentam candidats i tries tu, amb criteris econòmics i sense discriminar ningú.
+    - **Contracte.** Durada, actualització de la renda, garanties i qui paga què, segons les normes que hi ha en vigor.
+    - **Lliurament.** Inventari amb fotos, lectura de comptadors i dipòsit de la fiança a l'IBAVI.
+
+    ## El que ha canviat el 2026
+
+    Des del 8 d'octubre és en vigor el Reial decret llei 29/2026. El més important per a un propietari:
+
+    - **Pròrroga.** Si el teu contracte d'habitatge habitual era vigent aquell dia i la pròrroga obligatòria acaba abans del 31 de desembre de 2028, el llogater que està al corrent de pagament pot demanar fins a dos anys més, amb les mateixes condicions. Hi ha excepcions, com que necessitis la casa per a tu o per a un familiar proper.
+    - **Pujada anual.** S'aplica el que digui el contracte. Si no diu res, el màxim és el 2 % fins a finals del 2027.
+    - **Garanties.** A més del mes de fiança, se'n poden demanar com a màxim dos més. No es pot obligar el llogater a pagar una assegurança d'impagament; la pots contractar tu.
+    - **Sortida del llogater.** Se'n pot anar a partir dels sis mesos, avisant amb 30 dies.
+
+    El Govern balear ha anunciat que recorrerà part d'aquest decret al Tribunal Constitucional. Mentre no hi hagi sentència, s'aplica.
+
+    ## Quant dura un contracte
+
+    Cinc anys com a mínim si el llogater vol quedar-s'hi, o set si el propietari és una empresa. Després es pot allargar fins a tres més. El lloguer **de temporada** és una altra cosa: necessita un motiu real (feina, estudis, una obra) i no serveix per llogar l'habitatge habitual de ningú.
+
+    No duim lloguer turístic. Per a això cal una llicència específica.
+  faq:
+    - p: "Qui paga l'agència?"
+      r: "El propietari. Ho diu la Llei d'arrendaments urbans: les despeses de gestió i de fer el contracte són seves."
+    - p: "On es diposita la fiança a les Balears?"
+      r: "A l'IBAVI, l'Institut Balear de l'Habitatge. És un mes de renda i es torna en acabar el contracte, si tot està bé."
+    - p: "I si el llogater deixa de pagar?"
+      r: "El millor és prevenir: comprovar ingressos i contractar una assegurança d'impagament a nom del propietari. Si així i tot passa, s'ha de reclamar aviat i per escrit."
+    - p: "Necessit certificat energètic per llogar?"
+      r: "Sí, des que s'anuncia la casa. També la cèdula d'habitabilitat."
