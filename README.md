@@ -20,11 +20,11 @@ config/schedule.yaml ─► [Publicar]  ¿hay franja abierta? ──► Instagra
 
 ## Para ponerlo en marcha
 
-### 1. Haz público el repositorio
-*Settings → General → Danger Zone → Change visibility → Public.* Es necesario para que GitHub Pages sea gratis e Instagram pueda descargar las imágenes. No contiene contraseñas ni datos de clientes.
+### 1. Haz público el repositorio y activa su web
+1. *Settings → General → Danger Zone → Change visibility → Public.* Es necesario para que GitHub Pages sea gratis e Instagram pueda descargar las imágenes. El repositorio no contiene contraseñas ni datos de clientes.
+2. *Settings → Pages → Build and deployment → Source:* **Deploy from a branch** → rama `gh-pages`, carpeta `/ (root)` → *Save*.
 
-Después, *Actions →* **Web y piezas (GitHub Pages)** *→ Run workflow*. En unos minutos la página de enlaces estará en
-`https://sebastiaperellocoll.github.io/islaparaiso-autopilot/`. Si no se abre, *Settings → Pages → Deploy from a branch →* `gh-pages` / `(root)`.
+En unos minutos se abrirá la página de enlaces en `https://sebastiaperellocoll.github.io/islaparaiso-autopilot/`. Las imágenes y los reels ya están generados; se regeneran solos cada vez que cambia algo.
 
 ### 2. Prepara la cuenta de Instagram
 1. En la app: *Configuración → Tipo de cuenta y herramientas → Cambiar a cuenta profesional → Empresa*. Tiene que ser pública.
