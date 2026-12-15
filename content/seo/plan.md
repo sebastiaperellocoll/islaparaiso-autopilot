@@ -63,6 +63,7 @@ Estas páginas llevan datos que hay que revisar cuando cambien:
 - `content/web/impuestos.yaml`: calculadora y fichas de casas. Los textos de `calculadora`, `comprar` y `extranjeros` explican los mismos tramos.
 - `calculadora` (es, ca) y la noticia `rebaja-itp-jovenes`: dicen que la rebaja para menores de 36 años **no está en vigor**. En cuanto salga en el BOIB, cambiar las dos y la calculadora.
 - `alquilar` y `alquiler`: reglas del Real Decreto-ley 29/2026. Si se deroga o lo anula el Constitucional, cambiarlas ese mismo día.
+- Frases con «el más caro» o «el más barato»: `precios` (preguntas), `zona:inca` (alquiler), `zona:pla`, `zona:tramuntana` y `zona:formentera`. Comprobarlas cada vez que cambie `precios.yaml`.
 - `precios` (4.502 €/m²) y `extranjeros` en alemán (39,1 %): datos de los registradores del 3.er trimestre de 2026.
 
 ## 5. Reglas para cada artículo

@@ -3,7 +3,7 @@
 @font-face{font-family:Titulares;src:url(fuentes/titulares.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:Titulares;font-style:italic;src:url(fuentes/titulares-italica.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:Texto;src:url(fuentes/texto.woff2) format("woff2");font-weight:500 700;font-display:swap}
-:root{--pizarra:#31373E;--gris:#545D66;--cal:#F7F7F3;--niebla:#E3E8E8;--raya:#CBD3D2;--mares:#E3BE82;--t:#31373E;--ts:#E3E8E8;--tc:#B4BDBC;--to:#E3BE82;--serif:Titulares,Georgia,"Times New Roman",serif;--sans:Texto,"Helvetica Neue",Arial,sans-serif}
+:root{color-scheme:light;--pizarra:#31373E;--gris:#545D66;--cal:#F7F7F3;--niebla:#E3E8E8;--raya:#CBD3D2;--mares:#E3BE82;--t:#31373E;--ts:#E3E8E8;--tc:#B4BDBC;--to:#E3BE82;--serif:Titulares,Georgia,"Times New Roman",serif;--sans:Texto,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;margin:0;min-width:0}
 html{scroll-padding:88px 0 84px;-webkit-text-size-adjust:100%}
 body{font:500 17px/1.62 var(--sans);color:var(--pizarra);background:var(--cal);overflow-x:clip}

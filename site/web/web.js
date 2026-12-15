@@ -1,7 +1,7 @@
 (()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const ir=(u,nueva)=>{const a=document.createElement('a');a.href=u;if(nueva){a.target='_blank';a.rel='noopener'}document.body.append(a);a.click();a.remove()};
 for(const f of $$('form[data-wa]')){const d=f.dataset,v=n=>(f.elements[n]?.value||'').trim();
-const msg=()=>{const o=f.elements.necesito;let m=`${d.hola} ${v('nombre')}. ${d.quiero} ${o.options[o.selectedIndex].text}.`;if(v('municipio'))m+=` ${d.zona}: ${v('municipio')}.`;if(v('mensaje'))m+=` ${v('mensaje')}`;return m+`\n\n(${d.web}: ${location.href.split(/[?#]/)[0]})`};
+const msg=()=>{const o=f.elements.necesito;let m=`${d.hola} ${v('nombre')}. ${d.quiero} ${o.options[o.selectedIndex].text}.`;if(v('municipio'))m+=` ${d.zona}: ${v('municipio')}.`;if(v('mensaje'))m+=` ${v('mensaje')}`;return m+`\n\n(${d.web}: ${$('link[rel=canonical]')?.href||location.href.split(/[?#]/)[0]})`};
 const bien=()=>{const n=f.elements.nombre,e=$('.error',f),ok=n.value.trim().length>1;e.hidden=ok;n.setAttribute('aria-invalid',String(!ok));if(!ok)n.focus();return ok};
 f.addEventListener('submit',e=>{e.preventDefault();if(bien())ir(`https://wa.me/${d.wa}?text=${encodeURIComponent(msg())}`,true)});
 $('[data-correo]',f)?.addEventListener('click',()=>{if(bien())ir(`mailto:${d.email}?subject=${encodeURIComponent(d.asunto)}&body=${encodeURIComponent(msg())}`)})}
