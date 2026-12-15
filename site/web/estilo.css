@@ -113,7 +113,7 @@ a:hover>.fl,a:hover .mas .fl{transform:translateX(4px)}
 .casa .precio{font-family:var(--serif);font-size:29px;line-height:1;margin-top:14px}
 .ficha{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:15.5px}
 .ficha b{font-size:19px}
-.aviso{background:var(--ts);border-radius:8px;padding:24px;display:grid;gap:16px;justify-items:start}
+.aviso{background:var(--ts);border-radius:8px;padding:24px 18px;display:grid;gap:16px;justify-items:start}
 /* Noticias */
 .notas{display:grid;gap:20px}
 .nota{--c:var(--pizarra);--s:var(--niebla);--k:var(--tc);display:flex;flex-direction:column;background:#fff;border:1px solid var(--raya);border-radius:8px;overflow:hidden;text-decoration:none}
