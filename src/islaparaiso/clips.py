@@ -167,6 +167,18 @@ def _is_video(path: Path) -> bool:
         return False
 
 
+def aligerar(origen: Path, destino: Path, clip: Clip, max_mb: float = 25, segundos: float = 16) -> None:
+    """Guarda el clip. Los muy pesados (4K largos) se reducen a lo que usa un reel: alto 1920 y unos segundos."""
+    if origen.stat().st_size > max_mb * 1e6 and shutil.which("ffmpeg"):
+        cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-t", f"{clip.inicio + segundos:.2f}", "-i", str(origen),
+               "-vf", "scale=1080:1920:force_original_aspect_ratio=increase:force_divisible_by=2", "-r", "30", "-an",
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-f", "mp4", str(destino)]
+        if subprocess.run(cmd, capture_output=True).returncode == 0 and _is_video(destino):
+            origen.unlink(missing_ok=True)
+            return
+    origen.replace(destino)
+
+
 def download_clip(settings: Settings, clip: Clip) -> tuple[bool, str]:
     """Descarga un clip si no está ya. Devuelve (ok, mensaje). Nunca lanza excepciones."""
     target = clip_path(settings, clip)
@@ -199,7 +211,7 @@ def download_clip(settings: Settings, clip: Clip) -> tuple[bool, str]:
             if not _is_video(tmp):
                 tmp.unlink(missing_ok=True)
                 raise ValueError("no es un vídeo válido")
-            tmp.replace(target)
+            aligerar(tmp, target, clip)
             return True, f"descargado ({how}, {len(data) / 1e6:.1f} MB) {url if how == 'patrón' else ''}".strip()
         except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, ValueError, OSError) as e:
             errors.append(f"{how}: {getattr(e, 'code', '') or ''} {e}".strip())

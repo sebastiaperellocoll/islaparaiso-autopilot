@@ -12,7 +12,7 @@ import requests
 from .captions import build_caption, caption_problems
 from .config import Settings, load_yaml
 from .content import Post, load_posts, validate_posts
-from .instagram import InstagramClient, InstagramError
+from .instagram import InstagramClient, InstagramError, otra_cuenta
 from .scheduler import Slot, next_post, open_slot, tz, upcoming_slot
 from .state import State
 
@@ -76,14 +76,43 @@ def make_client(settings: Settings, resolve_user: bool = True) -> InstagramClien
         version=ig.get("api_version", "v25.0"),
         mark_ai=bool(ig.get("marcar_contenido_ia", False)),
     )
-    if resolve_user and not client.ig_user_id:
-        if client.host == "graph.instagram.com":
-            # Instagram Login: el token ya dice de qué cuenta es.
-            client.ig_user_id = str(client.me()["user_id"])
-        else:
-            # Unified Login / Facebook Login: se busca la cuenta de la marca entre las del token.
-            client.ig_user_id = client.resolve_facebook_account(settings.brand.get("marca", {}).get("instagram_usuario"))
+    if resolve_user:
+        fijar_cuenta(client, str((settings.brand.get("marca") or {}).get("instagram_usuario") or ""))
     return client
+
+
+def fijar_cuenta(client: InstagramClient, esperada: str) -> None:
+    """Deja en el cliente la cuenta de la marca y comprueba que es esa. Si el token es de otra, no sigue."""
+    if client.ig_user_id:                       # secreto IG_USER_ID puesto a mano
+        usuario = client.whoami().get("username")
+    elif client.host == "graph.instagram.com":  # Instagram Login: el token ya dice de qué cuenta es
+        yo = client.me()
+        client.ig_user_id, usuario = str(yo["user_id"]), yo.get("username")
+    else:                                       # Unified Login / Facebook Login: se busca entre las del token
+        client.ig_user_id, usuario = client.resolve_facebook_account(esperada or None), esperada
+    if esperada and usuario and usuario.lower() != esperada.lower().lstrip("@"):
+        raise InstagramError(otra_cuenta(f"@{usuario}", esperada))
+
+
+def web_desplegada(base_url: str, session: Any = None, timeout: int = 20) -> bool:
+    """¿Responde la web que sirve las piezas? Si no, el problema no es de la pieza que toca."""
+    try:
+        return (session or requests.Session()).head(base_url.rstrip("/") + "/", timeout=timeout,
+                                                    allow_redirects=True).status_code < 400
+    except requests.RequestException:
+        return False
+
+
+def _preparar(settings: Settings, client: InstagramClient | None, http: Any) -> tuple[InstagramClient | None, str | None]:
+    """Cuenta y web listas para publicar: (cliente, None) o (None, problema). Estos problemas no se apuntan a la
+    pieza: si no, un token mal puesto iría apartando una tras otra todas las publicaciones de la cola."""
+    if not web_desplegada(settings.public_base_url, session=http):
+        return (None, f"Instagram no podrá descargar las piezas: {settings.public_base_url} no responde. ¿El repositorio "
+                      "es público y ha terminado «Web y piezas»?")
+    try:
+        return (client or make_client(settings), None)
+    except (InstagramError, ValueError) as exc:
+        return (None, f"No se puede usar la cuenta de Instagram: {exc}")
 
 
 def _load(settings: Settings) -> tuple[list[Post], dict]:
@@ -212,10 +241,14 @@ def publish_due(settings: Settings, now: datetime | None = None, *, dry_run: boo
     problems = preflight(settings, need_credentials=not dry_run, need_base_url=not dry_run)
     if problems:
         return Outcome("error", "No se puede publicar:\n  - " + "\n  - ".join(problems), post.id)
+    if not dry_run:
+        client, problema = _preparar(settings, client, http)
+        if problema:
+            return Outcome("error", problema, post.id)
     try:
         media_id, permalink, caption = publish_post(settings, post, hashtags, client=client, dry_run=dry_run, http=http)
     except (InstagramError, RuntimeError, ValueError) as exc:
-        if not dry_run:
+        if not dry_run and not getattr(exc, "de_la_cuenta", False):
             state.record_failure(post.id, slot.key, str(exc), now)
             state.save()
         return Outcome("error", f"Error publicando {post.id}: {exc}", post.id)
@@ -240,10 +273,14 @@ def publish_now(settings: Settings, post_id: str, *, dry_run: bool = False, forc
     if problems:
         return Outcome("error", "No se puede publicar:\n  - " + "\n  - ".join(problems), post_id)
     now = datetime.now(tz(settings.schedule))
+    if not dry_run:
+        client, problema = _preparar(settings, client, http)
+        if problema:
+            return Outcome("error", problema, post_id)
     try:
         media_id, permalink, caption = publish_post(settings, post, hashtags, client=client, dry_run=dry_run, http=http)
     except (InstagramError, RuntimeError, ValueError) as exc:
-        if not dry_run:
+        if not dry_run and not getattr(exc, "de_la_cuenta", False):
             state.record_failure(post_id, None, str(exc), now)
             state.save()
         return Outcome("error", f"Error publicando {post_id}: {exc}", post_id)

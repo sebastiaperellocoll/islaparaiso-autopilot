@@ -150,8 +150,9 @@ body {
   font-size: 270px; line-height: 1; letter-spacing: -.045em;
   font-feature-settings: "lnum", "kern";
   color: var(--acento);
-  display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 26px;
+  display: flex; align-items: baseline; flex-wrap: nowrap; gap: 0 26px;
   margin-top: -14px;
+  white-space: nowrap;   /* la unidad nunca salta de línea: si no cabe, se reduce la cifra */
 }
 .num .ud { font-size: 82px; font-weight: 700; letter-spacing: -.02em; color: var(--fg); }
 .tpl-dato .cuerpo { font-size: 42px; line-height: 1.4; margin-top: 26px; }

@@ -1,0 +1,68 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  DATOS COMPROBADOS
+#  Las cifras, plazos y normas que pueden usar las publicaciones, con su fuente y la fecha en que se miraron.
+#  Comprobados en diciembre de 2026. Antes de usar uno que tenga más de seis meses, vuelve a mirarlo.
+#  Regla: si un número no está aquí (o en una fuente oficial que acabas de abrir), no se publica.
+# ─────────────────────────────────────────────────────────────────────────────
+comprobado: "2026-12"
+
+comprar:
+  - dato: "Impuesto de segunda mano (ITP) en Baleares, por tramos: 8 % hasta 400.000 €; 9 % de 400.000 a 600.000 €; 10 % de 600.000 € a 1 M€; 12 % de 1 a 2 M€; 13 % desde 2 M€."
+    fuente: "Decreto Legislativo 1/2014 de las Illes Balears, art. 10"
+  - dato: "Hay tipos reducidos para vivienda habitual, menores de 36 años y otros casos, con requisitos y topes de precio."
+    fuente: "Decreto Legislativo 1/2014 de las Illes Balears, art. 10"
+    ojo: "Las fuentes consultadas no coinciden en los topes de precio: no dar la cifra; decir «con requisitos y topes»."
+  - dato: "El ITP se paga en el plazo de un mes."
+    fuente: "Agència Tributària de les Illes Balears (ATIB)"
+  - dato: "Obra nueva: 10 % de IVA más actos jurídicos documentados (1,5 % en general; 2 % desde 1 M€)."
+    fuente: "Ley del IVA y Decreto Legislativo 1/2014"
+  - dato: "Hipoteca: como mínimo 10 días entre recibir la documentación del banco y firmar. El acta previa del notario es gratis para quien pide el préstamo."
+    fuente: "Ley 5/2019, arts. 14 y 15"
+  - dato: "Arras penitenciales: si se echa atrás quien compra, las pierde; si se echa atrás quien vende, las devuelve dobladas."
+    fuente: "Código Civil, art. 1454"
+  - dato: "La vivienda responde de las deudas de comunidad del año en curso y de los tres anteriores."
+    fuente: "Ley de Propiedad Horizontal, art. 9.1.e"
+
+vender:
+  - dato: "Plusvalía municipal: 30 días hábiles para declararla desde la firma. Sin ganancia no se paga, pero hay que declararlo."
+    fuente: "Ley Reguladora de las Haciendas Locales, arts. 104 y 110"
+  - dato: "La ganancia de una venta tributa en el IRPF entre el 19 % y el 30 %."
+    fuente: "Agencia Tributaria"
+  - dato: "Reinvertir en otra vivienda habitual en 2 años evita pagar por la ganancia. Los mayores de 65 no pagan por la venta de su vivienda habitual."
+    fuente: "Ley del IRPF, arts. 33 y 38; Reglamento del IRPF, art. 41"
+  - dato: "Herencia: 6 meses desde el fallecimiento para el Impuesto de Sucesiones, con prórroga si se pide a tiempo."
+    fuente: "Reglamento del Impuesto sobre Sucesiones y Donaciones, arts. 67 y 68"
+  - dato: "Cédula de habitabilidad: dura 10 años."
+    fuente: "Decreto 145/1997 y Consell de Mallorca"
+  - dato: "Certificado energético: dura 10 años (5 si la letra es G). La etiqueta tiene que salir en los anuncios."
+    fuente: "Real Decreto 390/2021"
+
+alquilar:
+  - dato: "Vivienda habitual: el inquilino puede quedarse hasta 5 años (7 si la propietaria es una empresa)."
+    fuente: "Ley de Arrendamientos Urbanos, art. 9"
+  - dato: "Fianza: un mes de renta. Garantías adicionales, como máximo dos meses más."
+    fuente: "Ley de Arrendamientos Urbanos, art. 36"
+  - dato: "La fianza se deposita en el IBAVI en los 30 días siguientes a la firma y se devuelve en el mes siguiente a la entrega de llaves; después genera intereses."
+    fuente: "IBAVI y Ley de Arrendamientos Urbanos, art. 36.4"
+  - dato: "Los gastos de agencia y de contrato son del propietario y no se pueden cobrar al inquilino."
+    fuente: "Ley de Arrendamientos Urbanos, art. 20"
+  - dato: "Las reparaciones para que la casa sea habitable son del propietario, sin subir la renta. Los arreglos pequeños por el uso diario, del inquilino."
+    fuente: "Ley de Arrendamientos Urbanos, art. 21"
+    ojo: "La LAU cambió el 6 de octubre de 2026 (RDL 29/2026). Antes de hablar de subidas de renta, prórrogas o desistimiento, abre el texto vigente en el BOE."
+
+extranjeros:
+  - dato: "Compras de extranjeros en Baleares: 37,2 % (España, 16 %). Alemanes: 39 % de esas compras."
+    fuente: "Colegio de Registradores, 3.er trimestre de 2026"
+  - dato: "La golden visa por comprar vivienda terminó el 3 de abril de 2025."
+    fuente: "Ley Orgánica 1/2025"
+  - dato: "Vendedor no residente: quien compra retiene el 3 % del precio y lo ingresa en Hacienda en un mes (modelo 211)."
+    fuente: "Agencia Tributaria, modelo 211"
+
+mercado:
+  - dato: "Precio medio de la vivienda vendida en Baleares: 4.502 €/m², el segundo más alto de España después de Madrid."
+    fuente: "Colegio de Registradores, 3.er trimestre de 2026"
+
+agencia:
+  - dato: "El Registro oficial de agentes inmobiliarios de las Illes Balears es voluntario (Ley 4/2026). Quien está inscrito tiene que enseñar su número en toda la publicidad."
+    fuente: "Govern de les Illes Balears, BOIB 13-06-2026"
+    ojo: "Isla Paraíso no está inscrita: no decir nunca «agentes registrados», «API» ni nada parecido."

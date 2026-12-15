@@ -16,6 +16,8 @@ from typing import Any, Callable
 import requests
 
 TRANSIENT_CODES = {1, 2, 4, 17, 32, 341, 613}
+# Errores del token, de los permisos o de la app: no son culpa de la pieza que se iba a publicar.
+ACCOUNT_CODES = {3, 10, 102, 190, 200}
 
 HINTS = {
     190: "El token de acceso ha caducado o no es válido. Genera uno nuevo y actualiza el secreto IG_ACCESS_TOKEN.",
@@ -55,6 +57,10 @@ class InstagramError(RuntimeError):
     @property
     def transient(self) -> bool:
         return self.code in TRANSIENT_CODES
+
+    @property
+    def de_la_cuenta(self) -> bool:
+        return self.code in ACCOUNT_CODES
 
 
 @dataclass
@@ -262,19 +268,27 @@ class InstagramClient:
         return found
 
     def resolve_facebook_account(self, username: str | None = None) -> str:
-        """Elige la cuenta de Instagram del token (la del usuario indicado si hay varias)."""
+        """Elige la cuenta de Instagram del token. Si se indica `username`, solo vale esa, nunca otra:
+        con varias marcas en la misma app de Meta es fácil pegar el token de la que no es."""
         accounts = self.facebook_accounts()
-        if username:
-            for ig_id, user in accounts:
-                if user and user.lower() == username.lower().lstrip("@"):
-                    return ig_id
-        if len(accounts) == 1:
-            return accounts[0][0]
         if not accounts:
             raise InstagramError("El token no da acceso a ninguna cuenta de Instagram. Al generarlo, "
                                  "elige la cuenta @" + (username or "de la marca") + " y acepta los permisos.")
         lista = ", ".join(f"@{u or '?'} ({i})" for i, u in accounts)
+        if username:
+            for ig_id, user in accounts:
+                if user and user.lower() == username.lower().lstrip("@"):
+                    return ig_id
+            raise InstagramError(otra_cuenta(lista, username))
+        if len(accounts) == 1:
+            return accounts[0][0]
         raise InstagramError(f"El token da acceso a varias cuentas ({lista}). Pon el id correcto en el secreto IG_USER_ID.")
+
+
+def otra_cuenta(encontrada: str, esperada: str) -> str:
+    return (f"Este token es de {encontrada}, no de @{esperada.lstrip('@')}: no se publica nada para no mezclar cuentas. "
+            f"Genera el token eligiendo @{esperada.lstrip('@')} y guárdalo en el secreto IG_ACCESS_TOKEN (si la cuenta "
+            "ha cambiado de nombre, cámbialo en config/brand.yaml → marca.instagram_usuario).")
 
 
 def refresh_instagram_token(token: str, session: Any = None, timeout: int = 30) -> dict:

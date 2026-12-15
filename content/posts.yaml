@@ -1,15 +1,2392 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  COLA DE PUBLICACIONES DE ISLA PARAÍSO PROPERTIES
+#  Hay dos colas en una: las estáticas (imagen, carrusel) y los vídeos (reel). Cada franja publica la
+#  primera pieza pendiente de su tipo, en este orden. Las que llevan «desde/hasta» esperan a su ventana
+#  (por eso las de temporada van arriba). Las marcadas «primero: true» salen antes que ninguna.
+#
+#  Fechas: AAAA-MM-DD (una sola vez) o MM-DD (se repite cada año).
+#  En las diapositivas: *cursiva destacada*  **negrita**
+#  Plantillas: portada, dato, lista, mito, frase, compara, texto, cta
+#  Fondos:     cal, niebla, suave (claro del tema), color (el del tema), pizarra
+#  Dibujos:    los de templates/dibujos (casa, finca, molino, pueblo, llave, cala…); «dibujo: false» lo quita
+#  Texto:      gancho (máx. 125 caracteres), cuerpo y «en» (la versión en inglés)
+# ─────────────────────────────────────────────────────────────────────────────
 publicaciones:
+
+# ═══════════════════════ PRESENTACIÓN (salen las primeras) ═══════════════════════
+
 - id: hola-isla-paraiso
-  titulo: "Presentación"
+  titulo: "Presentación de la agencia"
   tema: marca
-  formato: imagen
+  formato: carrusel
   primero: true
   diapositivas:
     - plantilla: portada
+      fondo: pizarra
       etiqueta: "¡Hola!"
       titulo: "Somos *Isla Paraíso*."
-      fondo: pizarra
+      subtitulo: "Una inmobiliaria de Inca que vende, busca y alquila casas en Mallorca."
+      dibujo: finca
+    - plantilla: lista
+      titulo: "Estamos aquí si…"
+      numerada: false
+      puntos:
+        - "Quieres **vender** tu casa y no sabes por dónde empezar"
+        - "Buscas casa para **comprar** en la isla"
+        - "Quieres **alquilar** tu piso con los papeles en regla"
+        - "Vives fuera y miras Mallorca **desde lejos**"
+    - plantilla: texto
+      etiqueta: "Qué verás aquí"
+      titulo: "Lo que conviene saber, *sin rodeos*."
+      cuerpo: "Papeles, impuestos, precios y rincones de Mallorca. En castellano y en inglés."
+      dibujo: pueblo
+    - plantilla: cta
+      titulo: "¿Nos cuentas *tu caso*?"
+      texto: "C/ Bisbe Llompart, 40, en Inca."
+      dibujo: puerta
   texto:
-    gancho: "¡Hola! Somos Isla Paraíso Properties."
-    cuerpo: "Agencia inmobiliaria en Inca."
-    en: "Hello! We are Isla Paraíso Properties."
+    gancho: "¡Hola! Somos Isla Paraíso Properties, una inmobiliaria de Inca, en el centro de Mallorca 👋"
+    cuerpo: |
+      Ayudamos a vender, comprar y alquilar casas en la isla.
+
+      Por aquí iremos contando lo que conviene saber antes de firmar nada: qué papeles hacen falta, qué impuestos se pagan y en qué fijarse en una visita. Y también enseñaremos la Mallorca de los pueblos, que es la nuestra.
+
+      ¿Qué te gustaría que explicáramos primero? Te leemos 👇
+    en: |
+      Hello! We are Isla Paraíso Properties, an estate agency in Inca, right in the middle of Mallorca.
+
+      We help people sell, buy and let homes on the island. Here we will share what is worth knowing before you sign anything: paperwork, taxes, what to check on a viewing, and the Mallorca of the villages.
+
+      What would you like us to explain first?
+
+# ═══════════════════════ TEMPORADA (esperan a su ventana) ═══════════════════════
+
+- id: feliz-navidad
+  titulo: "Navidad"
+  tema: marca
+  formato: imagen
+  desde: "12-20"
+  hasta: "12-23"
+  diapositivas:
+    - plantilla: portada
+      fondo: pizarra
+      etiqueta: "Bones festes"
+      titulo: "Que no quepa *nadie más* en la mesa."
+      subtitulo: "Es la mejor señal de que una casa está bien aprovechada."
+      dibujo: navidad
+  texto:
+    gancho: "Que estos días no quepa nadie más en la mesa 🎄"
+    cuerpo: |
+      Es la mejor señal de que una casa está bien aprovechada.
+
+      Desde Inca, os deseamos unas fiestas tranquilas, con los vuestros cerca. Molts d'anys!
+    en: |
+      May there be no empty chairs at your table these days. It is the best sign of a house well lived in.
+
+      From Inca, we wish you a peaceful holiday season with your loved ones. Molts d'anys!
+
+- id: ano-nuevo-casa-nueva
+  titulo: "Año nuevo: ¿mudarse o quedarse?"
+  tema: comprar
+  formato: imagen
+  desde: "12-27"
+  hasta: "01-08"
+  diapositivas:
+    - plantilla: lista
+      fondo: cal
+      etiqueta: "Año nuevo"
+      titulo: "¿Casa nueva? Antes, *tres preguntas*"
+      puntos:
+        - "¿Qué le falta a tu casa de ahora?"
+        - "¿Cuánto puedes pagar al mes sin apretarte?"
+        - "¿Dónde quieres estar dentro de diez años?"
+      dibujo: cajas
+  texto:
+    gancho: "Año nuevo, ¿casa nueva? Tres preguntas antes de empezar a mirar anuncios 👇"
+    cuerpo: |
+      1. ¿Qué le falta a tu casa de ahora? A veces es una habitación; a veces, luz o silencio.
+      2. ¿Cuánto puedes pagar al mes sin apretarte? Esa cifra manda más que el precio.
+      3. ¿Dónde quieres estar dentro de diez años? El cole, el trabajo y la familia pesan más que la cocina.
+
+      Con las tres respuestas escritas, buscar es mucho más fácil. Si quieres, las repasamos juntos.
+    en: |
+      New year, new home? Three questions before you start scrolling through listings:
+
+      1. What is missing in your current home? Sometimes a bedroom, sometimes light or quiet.
+      2. How much can you comfortably pay each month? That figure matters more than the price.
+      3. Where do you want to be in ten years?
+
+      Write the answers down and the search gets much easier.
+
+- id: sant-antoni
+  titulo: "Sant Antoni: fogueró y dimonis"
+  tema: mallorca
+  formato: imagen
+  desde: "01-11"
+  hasta: "01-16"
+  diapositivas:
+    - plantilla: portada
+      fondo: pizarra
+      etiqueta: "16 de enero"
+      titulo: "La noche en que los pueblos *encienden la calle*."
+      subtitulo: "Hogueras, dimonis y sobrasada a la brasa: es la revetla de Sant Antoni."
+      dibujo: foguero
+  texto:
+    gancho: "Si quieres entender un pueblo de Mallorca, ven la noche del 16 de enero 🔥"
+    cuerpo: |
+      Es la revetla de Sant Antoni. Se encienden foguerons en la calle, salen los dimonis y cada vecino baja con algo para la brasa. Sa Pobla, Muro, Manacor o Artà la viven a lo grande, pero casi todos los pueblos tienen la suya.
+
+      Una casa también es la calle en la que está. Y esa noche se nota.
+
+      ¿En qué pueblo la celebras tú?
+    en: |
+      Want to understand a Mallorcan village? Come on the night of 16 January.
+
+      It is the eve of Sant Antoni: bonfires in the streets, people dressed as demons and neighbours grilling together outside. Sa Pobla, Muro, Manacor and Artà are famous for it, but almost every village has its own.
+
+      A home is also the street it stands on.
+
+- id: almendros-en-flor
+  titulo: "Almendros en flor"
+  tema: mallorca
+  formato: imagen
+  desde: "01-25"
+  hasta: "02-20"
+  diapositivas:
+    - plantilla: portada
+      fondo: suave
+      etiqueta: "Ahora mismo"
+      titulo: "Mallorca también *nieva*. De almendros."
+      subtitulo: "Entre finales de enero y febrero, el interior de la isla se pone blanco."
+      dibujo: almendro
+  texto:
+    gancho: "La nevada más bonita de Mallorca no es de nieve 🌸"
+    cuerpo: |
+      Entre finales de enero y febrero florecen los almendros, y el interior de la isla se llena de campos blancos y rosas. Dura unas semanas y cada año llega cuando quiere.
+
+      Es buen momento para venir a ver casas en los pueblos: poca gente, luz limpia y el campo en su mejor día.
+
+      ¿Cuál es tu carretera favorita para verlos?
+    en: |
+      Mallorca's prettiest snowfall has nothing to do with snow.
+
+      From late January into February the almond trees bloom and the countryside turns white and pink. It lasts a few weeks and arrives whenever it pleases.
+
+      It is also a lovely time to view village homes: few visitors, clear light and the fields at their best.
+
+- id: dia-illes-balears
+  titulo: "Día de las Illes Balears"
+  tema: mallorca
+  formato: imagen
+  desde: "02-26"
+  hasta: "03-01"
+  diapositivas:
+    - plantilla: frase
+      fondo: color
+      etiqueta: "1 de marzo · Dia de les Illes Balears"
+      frase: "Vivir en una isla es saber siempre *dónde está el mar*."
+      dibujo: mapa
+  texto:
+    gancho: "Vivir en una isla es saber siempre dónde está el mar 🌊"
+    cuerpo: |
+      El 1 de marzo es el Día de las Illes Balears. Feliz día a quienes nacieron aquí y a quienes un día vinieron y se quedaron.
+
+      ¿Tú de cuáles eres?
+    en: |
+      Living on an island means always knowing where the sea is.
+
+      1 March is the Day of the Balearic Islands. Happy day to those who were born here, and to those who came once and stayed. Which one are you?
+
+- id: reel-vender-en-2027
+  titulo: "Reel: si 2027 es el año de vender"
+  tema: vender
+  formato: reel
+  desde: "2026-12-26"
+  hasta: "2027-01-23"
+  compartir: "Envíaselo a quien lleve años diciendo «este año sí»."
+  diapositivas:
+    - plantilla: portada
+      clip: llaves-casa
+      titulo: "¿2027 es el año de *vender tu casa*?"
+    - plantilla: lista
+      fondo: cal
+      titulo: "Un plan *sin prisas*"
+      numerada: false
+      puntos:
+        - "**Enero:** papeles y precio"
+        - "**Febrero:** arreglos pequeños y limpieza a fondo"
+        - "**Marzo:** fotos con luz de primavera"
+        - "**Abril:** primeras visitas"
+      dibujo: calendario
+    - plantilla: cta
+      titulo: "Empieza *por el papel*."
+  texto:
+    gancho: "¿2027 es el año de vender tu casa? Un plan de cuatro meses, sin prisas 🗓️"
+    cuerpo: |
+      Enero: papeles y precio. Febrero: arreglos pequeños y limpieza a fondo. Marzo: fotos con luz de primavera. Abril: primeras visitas.
+
+      Lo que más retrasa una venta no es encontrar comprador, es un papel que falta. Empieza por ahí.
+    en: |
+      Is 2027 the year you sell your home? Here is a four-month plan, no rush:
+
+      January: paperwork and price. February: small repairs and a deep clean. March: photos in spring light. April: first viewings.
+
+      What delays most sales is not finding a buyer, it is a missing document. Start there.
+
+- id: reel-flechazo
+  titulo: "Reel: flechazo con una casa (San Valentín)"
+  tema: comprar
+  formato: reel
+  desde: "02-06"
+  hasta: "02-14"
+  diapositivas:
+    - plantilla: portada
+      clip: llaves-pareja
+      etiqueta: "San Valentín"
+      titulo: "¿Es amor… *o son las fotos*?"
+    - plantilla: lista
+      titulo: "Es amor si…"
+      numerada: false
+      puntos:
+        - "Ya sabes dónde iría el sofá"
+        - "Has vuelto a verla sin fotógrafo"
+        - "Conoces sus defectos y te dan igual"
+        - "Cabe en tu presupuesto"
+      dibujo: puerta
+    - plantilla: cta
+      titulo: "Te presentamos *alguna*."
+  texto:
+    gancho: "Flechazo con una casa: ¿es amor o son las fotos? 💘"
+    cuerpo: |
+      Es amor si ya sabes dónde iría el sofá, si has vuelto a verla en un día gris, si conoces sus defectos y, sobre todo, si cabe en tu presupuesto.
+
+      ¿Con qué casa tuviste tú el flechazo? Cuéntanoslo 👇
+    en: |
+      Love at first sight with a house: is it love, or just good photos?
+
+      It is love if you already know where the sofa would go, if you have been back on a grey day, if you know its flaws and, above all, if it fits your budget.
+
+      Which house did you fall for?
+
+# ═══════════════════════ ESTÁTICAS (lunes, miércoles y viernes) ═══════════════════════
+
+- id: documentos-vender-casa
+  titulo: "Los papeles para vender tu casa"
+  tema: vender
+  formato: carrusel
+  hashtags: papeles
+  compartir: "Envíaselo a quien esté pensando en vender."
+  fuentes: ["Real Decreto 390/2021 (certificado energético)", "Decreto 145/1997 de las Illes Balears (cédula de habitabilidad)"]
+  diapositivas:
+    - plantilla: portada
+      etiqueta: "Antes de vender"
+      titulo: "Los papeles para *vender tu casa* en Mallorca"
+      subtitulo: "Con ellos en la mano, la venta no se para a mitad de camino."
+      dibujo: cartel
+    - plantilla: lista
+      titulo: "Los que te van a pedir"
+      puntos:
+        - "Escritura de propiedad"
+        - "Nota simple actualizada"
+        - "Certificado de eficiencia energética"
+        - "Cédula de habitabilidad en vigor"
+        - "Último recibo del IBI"
+        - "Certificado de estar al día con la comunidad"
+    - plantilla: texto
+      etiqueta: "El que más se olvida"
+      titulo: "La cédula *caduca* a los diez años."
+      cuerpo: "Si la tuya ha vencido, hay que renovarla, y tarda semanas. Míralo hoy, no el día de la firma."
+      fuente: "Decreto 145/1997 de las Illes Balears"
+      dibujo: calendario
+    - plantilla: texto
+      etiqueta: "El que va primero"
+      titulo: "Sin etiqueta energética, *no hay anuncio*."
+      cuerpo: "La letra, de la A a la G, tiene que salir en la publicidad de la casa desde el primer día."
+      fuente: "Real Decreto 390/2021"
+      dibujo: energia
+    - plantilla: cta
+      titulo: "¿Te falta *alguno*?"
+      texto: "Te decimos dónde se pide cada uno."
+      boton: "Escríbenos"
+  texto:
+    gancho: "¿Vas a vender tu casa en Mallorca? Reúne estos 6 papeles antes de poner el anuncio 📂"
+    cuerpo: |
+      Escritura, nota simple, certificado energético, cédula de habitabilidad, último recibo del IBI y certificado de la comunidad.
+
+      Los dos que más retrasan una venta son la cédula, que caduca a los diez años, y el certificado energético, que debe estar hecho antes de anunciar la casa.
+
+      Guárdate la lista 📌
+    en: |
+      Selling a home in Mallorca? Gather these 6 documents before you advertise it:
+
+      • Title deed (escritura)
+      • Recent land registry extract (nota simple)
+      • Energy performance certificate
+      • Valid certificate of habitability (cédula), renewed every ten years
+      • Latest property tax bill (IBI)
+      • Certificate showing you are up to date with community fees
+
+      The energy rating must appear in the advert from day one.
+
+- id: impuesto-compra-baleares
+  titulo: "ITP: 8 % hasta 400.000 €"
+  tema: comprar
+  formato: imagen
+  compartir: "Envíaselo a quien esté haciendo números para comprar."
+  fuentes: ["Decreto Legislativo 1/2014 de las Illes Balears, art. 10"]
+  diapositivas:
+    - plantilla: dato
+      fondo: niebla
+      etiqueta: "Segunda mano en Baleares"
+      cifra: "8"
+      unidad: "%"
+      texto: "es lo que se paga de impuesto al comprar una casa usada, por los primeros 400.000 €."
+      fuente: "Decreto Legislativo 1/2014 de las Illes Balears, art. 10 (ITP)"
+      dibujo: monedas
+  texto:
+    gancho: "Una casa de 300.000 € no cuesta 300.000 €. En Baleares hay que sumar 24.000 € de impuesto."
+    cuerpo: |
+      Es el ITP, el impuesto que se paga al comprar una vivienda de segunda mano: un 8 % por los primeros 400.000 €. A partir de ahí sube por tramos: 9 % hasta 600.000 €, 10 % hasta un millón y más por encima.
+
+      Si va a ser tu vivienda habitual, hay tipos reducidos, y más aún para menores de 36 años. Tienen requisitos y topes de precio: compruébalo antes de firmar.
+
+      En obra nueva no hay ITP: se paga un 10 % de IVA, más actos jurídicos documentados.
+    en: |
+      A €300,000 home does not cost €300,000. In the Balearics, add €24,000 in tax.
+
+      It is called ITP, the transfer tax on resale homes: 8% on the first €400,000, then 9% up to €600,000, 10% up to one million, and more above that.
+
+      There are reduced rates if it will be your main residence, with conditions and price caps. New builds pay 10% VAT plus stamp duty instead.
+
+- id: quien-paga-agencia
+  titulo: "Mito: la agencia la paga el inquilino"
+  tema: alquilar
+  formato: imagen
+  fuentes: ["Ley de Arrendamientos Urbanos, art. 20"]
+  diapositivas:
+    - plantilla: mito
+      mito: "La agencia la paga el inquilino."
+      realidad: "En el alquiler de vivienda, la paga el propietario."
+      detalle: "También los gastos de hacer el contrato. No se le pueden pasar al inquilino."
+      fuente: "Art. 20 de la Ley de Arrendamientos Urbanos"
+      dibujo: puerta
+  texto:
+    gancho: "«La agencia la paga el inquilino». Ya no 👇"
+    cuerpo: |
+      Desde la Ley de Vivienda de 2023, los gastos de gestión inmobiliaria y los de formalizar el contrato son del propietario cuando se alquila una vivienda.
+
+      Si alquilas tu piso, cuéntalo en tus números desde el principio. Y si buscas piso y te lo piden a ti, ya sabes lo que dice la ley.
+    en: |
+      "The tenant pays the agency." Not any more.
+
+      Since Spain's 2023 Housing Act, agency fees and the cost of drawing up the contract are paid by the landlord when a home is let.
+
+      If you are letting your property, include it in your numbers from the start. If you are renting and someone asks you to pay, now you know what the law says.
+
+- id: pasos-comprar-desde-fuera
+  titulo: "Comprar en Mallorca viviendo fuera, paso a paso"
+  tema: extranjeros
+  formato: carrusel
+  compartir: "Send it to that friend who always talks about moving to Mallorca."
+  diapositivas:
+    - plantilla: portada
+      etiqueta: "Comprar desde fuera"
+      titulo: "Comprar en Mallorca *viviendo fuera*"
+      ingles: "Buying in Mallorca from abroad, step by step."
+      dibujo: maleta
+    - plantilla: lista
+      titulo: "Antes de *buscar*"
+      puntos:
+        - "Pide tu NIE, el número de identidad de extranjero"
+        - "Abre una cuenta en un banco español"
+        - "Busca un abogado que trabaje solo para ti"
+      nota: "EN · Get your NIE number, open a Spanish bank account and find an independent lawyer."
+      dibujo: papeles
+    - plantilla: lista
+      titulo: "Cuando *encuentras casa*"
+      desde_n: 4
+      puntos:
+        - "Tu abogado revisa la casa y sus papeles"
+        - "Firmas las arras: fijan precio y fecha"
+        - "Firmas la escritura ante notario y recibes las llaves"
+        - "Pagas el impuesto y la casa se inscribe a tu nombre"
+      nota: "EN · Legal checks, deposit contract, title deed at the notary, then tax and land registry."
+    - plantilla: cta
+      titulo: "¿Empezamos *por el primero*?"
+      ingles: "Shall we start with step one?"
+      dibujo: mapa
+  texto:
+    gancho: "Comprar casa en Mallorca viviendo fuera se puede. Estos son los 7 pasos, en orden ✈️"
+    cuerpo: |
+      Antes de buscar: el NIE, una cuenta en un banco español y un abogado que trabaje solo para ti.
+
+      Cuando encuentras casa: revisión de los papeles, arras, firma ante notario y, al final, impuesto y registro.
+
+      El que más tarda suele ser el primero. Pide el NIE antes de enamorarte de ninguna casa.
+    en: |
+      Yes, you can buy a home in Mallorca while living abroad. These are the 7 steps, in order:
+
+      1. Get your NIE (foreigner's ID number)
+      2. Open a Spanish bank account
+      3. Find a lawyer who works only for you
+      4. Legal checks on the property
+      5. Sign the deposit contract (arras), which fixes price and date
+      6. Sign the title deed before a notary and collect the keys
+      7. Pay the tax and register the home in your name
+
+      Step one is often the slowest. Apply for your NIE before you fall in love with a house.
+
+- id: mercados-semanales
+  titulo: "Mercados semanales por día"
+  tema: mallorca
+  formato: imagen
+  hashtags: pueblos
+  compartir: "Guárdalo para tu próxima mañana libre."
+  diapositivas:
+    - plantilla: lista
+      fondo: suave
+      etiqueta: "Mercados de Mallorca"
+      titulo: "Un pueblo *para cada día*"
+      numerada: false
+      puntos:
+        - "**Martes:** Alcúdia"
+        - "**Miércoles:** Sineu"
+        - "**Jueves:** Inca"
+        - "**Sábado:** Sóller"
+        - "**Domingo:** Santa Maria, Pollença y Alcúdia"
+      dibujo: mercado
+  texto:
+    gancho: "La mejor manera de conocer un pueblo de Mallorca: ir el día de mercado 🧺"
+    cuerpo: |
+      Martes, Alcúdia. Miércoles, Sineu. Jueves, Inca. Sábado, Sóller. Domingo, Santa Maria, Pollença y otra vez Alcúdia.
+
+      Si estás buscando casa, ve sin prisa: verás quién vive allí, dónde se aparca y cómo suena la plaza. Eso no sale en ningún anuncio.
+
+      ¿Cuál falta en la lista? 👇
+    en: |
+      The best way to get to know a Mallorcan village is to go on market day.
+
+      Tuesday: Alcúdia. Wednesday: Sineu. Thursday: Inca. Saturday: Sóller. Sunday: Santa Maria, Pollença and Alcúdia again.
+
+      If you are house hunting, take your time: you will see who lives there, where people park and what the square sounds like. No listing tells you that.
+
+- id: precio-de-salida
+  titulo: "Cómo se pone el precio de una casa"
+  tema: vender
+  formato: carrusel
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Poner precio"
+      titulo: "El precio no lo pone *el vecino*."
+      subtitulo: "Ni el portal, ni lo que te gustaría sacar."
+      dibujo: lupa
+    - plantilla: texto
+      etiqueta: "Primero"
+      titulo: "Mira lo que se *vende*, no lo que se pide."
+      cuerpo: "El precio de un anuncio es un deseo. El que cuenta es el de las casas parecidas que se han vendido de verdad."
+      dibujo: pueblo
+    - plantilla: lista
+      titulo: "Después, *tu casa*"
+      numerada: false
+      puntos:
+        - "Calle, orientación y luz"
+        - "Estado real: tejado, humedades, instalaciones"
+        - "Papeles al día: todo lo construido, legal"
+        - "Lo que no se puede cambiar: ruido, vistas, acceso"
+    - plantilla: texto
+      etiqueta: "Y al final"
+      titulo: "Salir caro *también cuesta*."
+      cuerpo: "Una casa que lleva meses anunciada hace pensar que le pasa algo. Las primeras semanas son las que más miradas reciben."
+      dibujo: calendario
+    - plantilla: cta
+      titulo: "¿Qué precio tiene *la tuya*?"
+      texto: "Vamos a verla y te explicamos el porqué de cada número."
+  texto:
+    gancho: "«Mi vecino la tiene puesta en 450.000». Puesta no es vendida 👇"
+    cuerpo: |
+      Para saber lo que vale una casa hay que mirar lo que se ha vendido cerca, no lo que se pide. Luego, lo que tiene la tuya: calle, luz, estado, papeles y lo que no se puede cambiar.
+
+      Salir muy por encima «por si acaso» suele acabar en rebajas y en una casa quemada en los portales.
+
+      Si quieres, la vemos contigo y te explicamos el número.
+    en: |
+      "My neighbour is asking €450,000." Asking is not selling.
+
+      To know what a home is worth, look at what has actually sold nearby, not at asking prices. Then look at yours: street, light, real condition, paperwork and the things that cannot be changed.
+
+      Starting far too high "just in case" usually ends in price cuts and a listing everyone has already seen.
+
+- id: nota-simple
+  titulo: "Cómo leer una nota simple"
+  tema: comprar
+  formato: carrusel
+  hashtags: papeles
+  compartir: "Envíaselo a quien vaya a dar una señal."
+  diapositivas:
+    - plantilla: portada
+      fondo: suave
+      etiqueta: "Antes de dar una señal"
+      titulo: "La *nota simple*, en tres vistazos"
+      subtitulo: "Se pide en el Registro de la Propiedad, también por internet."
+      dibujo: papeles
+    - plantilla: texto
+      etiqueta: "1 · Titular"
+      titulo: "¿Vende *quien es el dueño*?"
+      cuerpo: "Si aparecen varios propietarios, tienen que firmar todos. Si hay usufructo, también quien lo tiene."
+      dibujo: llave
+    - plantilla: texto
+      etiqueta: "2 · Finca"
+      titulo: "¿Pone lo que *has visto*?"
+      cuerpo: "Metros, plantas, garaje, trastero. Si el porche o la piscina no salen, pregunta por qué."
+      dibujo: plano
+    - plantilla: texto
+      etiqueta: "3 · Cargas"
+      titulo: "¿La casa *debe algo*?"
+      cuerpo: "Hipotecas, embargos o servidumbres de paso. Una hipoteca se puede cancelar el día de la firma; lo importante es saberlo antes."
+      dibujo: monedas
+    - plantilla: cta
+      titulo: "¿La leemos *juntos*?"
+      boton: "Escríbenos"
+  texto:
+    gancho: "Antes de dar un euro por una casa, pide este papel: la nota simple 🔎"
+    cuerpo: |
+      Cuesta poco, se pide en el Registro de la Propiedad y dice tres cosas que no deberías dar por hechas: quién es el dueño, qué se vende exactamente y si la casa tiene hipotecas, embargos o servidumbres.
+
+      Pídela actualizada. Una de hace un año ya no te sirve.
+    en: |
+      Before you pay a single euro for a property, ask for this document: the nota simple.
+
+      It is an inexpensive extract from the land registry and it tells you three things you should never take for granted: who the owner is, what exactly is being sold, and whether there are mortgages, seizures or rights of way on it.
+
+      Ask for a recent one. A year-old copy is no use.
+
+- id: alquiler-cinco-anos
+  titulo: "El alquiler de vivienda dura 5 años"
+  tema: alquilar
+  formato: imagen
+  fuentes: ["Ley de Arrendamientos Urbanos, arts. 9 y 10"]
+  diapositivas:
+    - plantilla: dato
+      fondo: suave
+      etiqueta: "Alquiler de vivienda habitual"
+      cifra: "5"
+      unidad: "años"
+      texto: "puede quedarse el inquilino, aunque el contrato ponga uno. Siete, si la propietaria es una empresa."
+      fuente: "Art. 9 de la Ley de Arrendamientos Urbanos"
+      dibujo: ventana
+  texto:
+    gancho: "Firmas un alquiler «de un año»… y pueden ser cinco. Mejor saberlo antes 📝"
+    cuerpo: |
+      En el alquiler de vivienda habitual, si el contrato dura menos de cinco años, se prorroga cada año hasta llegar a cinco si el inquilino quiere seguir. Son siete si la propietaria es una empresa.
+
+      No es malo: un buen inquilino durante cinco años es una tranquilidad. Pero si vas a necesitar la casa antes, dínoslo y lo miramos antes de firmar.
+    en: |
+      You sign a "one-year" lease… and it can become five. Better to know beforehand.
+
+      For a main residence in Spain, a shorter contract is extended year by year up to five years if the tenant wants to stay. Seven, if the landlord is a company.
+
+      A good tenant for five years is peace of mind. But if you may need the home back sooner, talk to us before signing.
+
+- id: compradores-extranjeros-37
+  titulo: "Dato: 37 % de compradores extranjeros"
+  tema: extranjeros
+  formato: imagen
+  fuentes: ["Colegio de Registradores, Estadística Registral Inmobiliaria, 3.er trimestre de 2026"]
+  diapositivas:
+    - plantilla: dato
+      fondo: color
+      etiqueta: "Baleares, verano de 2026"
+      cifra: "37"
+      unidad: "%"
+      texto: "de las viviendas vendidas las compró alguien de otro país."
+      ingles: "of homes sold in the Balearics last summer went to foreign buyers."
+      fuente: "Colegio de Registradores, 3.er trimestre de 2026"
+      dibujo: mapa
+  texto:
+    gancho: "Casi 4 de cada 10 casas vendidas en Baleares este verano las compró alguien de fuera 🌍"
+    cuerpo: |
+      Es el dato de los registradores para el tercer trimestre de 2026: un 37,2 %, el más alto de España, donde la media es del 16 %.
+
+      Si vendes, tu comprador puede estar leyendo el anuncio en otro idioma. Si compras desde fuera, no eres el primero: el camino está muy andado.
+    en: |
+      Almost 4 in 10 homes sold in the Balearics between July and September went to foreign buyers: 37.2%, the highest share in Spain, where the average is 16%.
+
+      If you are selling, your buyer may be reading the listing in another language. If you are buying from abroad, you are not the first: the path is well trodden.
+
+- id: palabras-casas-mallorca
+  titulo: "Cinco palabras de las casas de Mallorca"
+  tema: mallorca
+  formato: carrusel
+  hashtags: arquitectura
+  compartir: "Envíaselo a quien esté aprendiendo a querer la isla."
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Diccionario de casa"
+      titulo: "Cinco palabras que oirás *al ver casas* en Mallorca"
+      ingles: "Five words you'll hear when viewing homes here."
+      dibujo: casa
+    - plantilla: texto
+      etiqueta: "1"
+      titulo: "*Casa de poble*"
+      cuerpo: "Casa de pueblo entre medianeras: entrada fresca, techos altos y patio detrás."
+      ingles: "A traditional village townhouse."
+      dibujo: pueblo
+    - plantilla: texto
+      etiqueta: "2"
+      titulo: "*Marès*"
+      cuerpo: "La piedra arenisca de la isla. Dorada, blanda y porosa: respira, y por eso no le sienta bien cualquier pintura."
+      ingles: "The island's golden sandstone."
+      dibujo: puerta
+    - plantilla: texto
+      etiqueta: "3"
+      titulo: "*Persianes*"
+      cuerpo: "Las contraventanas de lamas. Dejan pasar el aire y paran el sol."
+      ingles: "Louvred wooden shutters."
+      dibujo: ventana
+    - plantilla: texto
+      etiqueta: "4"
+      titulo: "*Marge*"
+      cuerpo: "Muro de piedra en seco, sin cemento. Sujeta los bancales de la montaña."
+      ingles: "A dry-stone wall."
+      dibujo: olivo
+    - plantilla: texto
+      etiqueta: "5"
+      titulo: "*Possessió*"
+      cuerpo: "Gran finca histórica, con sus casas, su patio y sus tierras."
+      ingles: "A large historic country estate."
+      dibujo: finca
+  texto:
+    gancho: "Casa de poble, marès, persianes, marge, possessió. Si vas a ver casas en Mallorca, las oirás 📖"
+    cuerpo: |
+      Son cinco palabras mallorquinas que explican cómo se construía aquí: con la piedra de al lado, muros gruesos y sombra.
+
+      ¿Cuál añadirías tú?
+    en: |
+      Five Mallorcan words you will hear when viewing homes here:
+
+      • Casa de poble: village townhouse with a cool entrance hall, high ceilings and a patio at the back
+      • Marès: the island's golden sandstone. It breathes, so not every paint suits it
+      • Persianes: louvred shutters that let the air in and keep the sun out
+      • Marge: a dry-stone wall, built without mortar
+      • Possessió: a large historic country estate
+
+      Which one would you add?
+
+- id: plusvalia-sin-ganancia
+  titulo: "Mito: la plusvalía se paga siempre"
+  tema: vender
+  formato: imagen
+  hashtags: impuestos
+  fuentes: ["Ley Reguladora de las Haciendas Locales, arts. 104 y 110"]
+  diapositivas:
+    - plantilla: mito
+      mito: "La plusvalía municipal se paga siempre."
+      realidad: "Si vendes sin ganar, no se paga."
+      detalle: "Hay que declararlo en el ayuntamiento y demostrarlo con las escrituras de compra y de venta."
+      fuente: "Art. 104.5 de la Ley Reguladora de las Haciendas Locales"
+      dibujo: monedas
+  texto:
+    gancho: "«La plusvalía se paga siempre». No: si no has ganado con la venta, no se paga 👇"
+    cuerpo: |
+      La plusvalía municipal es el impuesto del ayuntamiento por lo que ha subido el suelo. Desde 2021, si el terreno no ha subido de valor entre la compra y la venta, no hay impuesto.
+
+      Pero no es automático: tienes que declararlo y enseñar las dos escrituras. El plazo es de 30 días hábiles desde la firma.
+
+      Si sí has ganado, hay dos formas de calcularlo y puedes elegir la que salga mejor.
+    en: |
+      "You always pay plusvalía when you sell." Not true: if you made no gain, you do not pay it.
+
+      Plusvalía municipal is the town hall's tax on the increase in land value. Since 2021, no increase means no tax. But it is not automatic: you must declare it and show both deeds, within 30 working days of signing.
+
+      If you did make a gain, there are two ways to work it out and you may choose the better one.
+
+- id: reserva-o-arras
+  titulo: "Reserva o arras: en qué se diferencian"
+  tema: comprar
+  formato: carrusel
+  hashtags: papeles
+  compartir: "Envíaselo a quien esté a punto de dejar una señal."
+  fuentes: ["Código Civil, art. 1454"]
+  diapositivas:
+    - plantilla: portada
+      etiqueta: "La señal"
+      titulo: "¿Reserva o *arras*? No es lo mismo."
+      subtitulo: "Las dos son dinero por adelantado. Solo una te ata de verdad."
+      dibujo: llave
+    - plantilla: compara
+      titulo: "En dos *columnas*"
+      izquierda:
+        titulo: "Reserva"
+        puntos:
+          - "Aparta la casa unos días"
+          - "Importe pequeño"
+          - "Se descuenta del precio"
+      derecha:
+        titulo: "Arras"
+        puntos:
+          - "Fijan precio y fecha"
+          - "Suelen rondar el 10 %"
+          - "Echarse atrás cuesta dinero"
+      dibujo: cajas
+    - plantilla: texto
+      etiqueta: "Arras penitenciales"
+      titulo: "Quien se echa atrás, *paga*."
+      cuerpo: "Si es quien compra, pierde lo entregado. Si es quien vende, devuelve el doble."
+      fuente: "Art. 1454 del Código Civil"
+      dibujo: monedas
+    - plantilla: texto
+      etiqueta: "Que esté escrito"
+      titulo: "¿Y si el banco *dice que no*?"
+      cuerpo: "Pide que las arras incluyan qué pasa con tu dinero si no te dan la hipoteca. Si no lo pone, lo normal es perderlo."
+      dibujo: papeles
+    - plantilla: cta
+      titulo: "Antes de firmar, *pregunta*."
+      boton: "Escríbenos"
+  texto:
+    gancho: "Vas a dejar una señal por una casa. ¿Es una reserva o son arras? Cambia mucho 👇"
+    cuerpo: |
+      La reserva aparta la casa unos días. Las arras fijan precio y fecha, y en las penitenciales, las más habituales, quien se echa atrás paga: el comprador pierde lo entregado y el vendedor devuelve el doble.
+
+      El consejo que más dinero ahorra: que el contrato diga qué pasa si el banco no te concede la hipoteca.
+    en: |
+      About to leave a deposit on a home? A reservation and an arras contract are not the same.
+
+      A reservation takes the home off the market for a few days. The arras contract fixes price and date and, in its most usual form, whoever pulls out pays: the buyer loses the deposit, the seller returns double.
+
+      The advice that saves the most money: make sure the contract says what happens if your mortgage is refused.
+
+- id: fianza-alquiler
+  titulo: "La fianza del alquiler, en claro"
+  tema: alquilar
+  formato: carrusel
+  compartir: "Envíaselo a quien vaya a alquilar su piso."
+  fuentes: ["Ley de Arrendamientos Urbanos, art. 36", "IBAVI"]
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Alquilar tu piso"
+      titulo: "La fianza, *en claro*"
+      subtitulo: "Cuánto se pide, dónde se deja y cuándo se devuelve."
+      dibujo: llave
+    - plantilla: lista
+      titulo: "Lo que dice la ley"
+      puntos:
+        - "**Un mes** de alquiler, en metálico"
+        - "Como garantía extra, **dos meses más** como máximo"
+        - "Se deposita en el **IBAVI**, el instituto de vivienda del Govern"
+        - "Se devuelve **en un mes** desde la entrega de llaves"
+      fuente: "Art. 36 de la Ley de Arrendamientos Urbanos"
+      dibujo: monedas
+    - plantilla: texto
+      etiqueta: "Para no discutir"
+      titulo: "El desgaste normal *no se descuenta*."
+      cuerpo: "Un sofá roto, sí. Una pared que ha perdido color en cinco años, no. Por eso conviene hacer fotos el primer día."
+      dibujo: camara
+    - plantilla: cta
+      titulo: "¿Lo dejamos *bien atado*?"
+      boton: "Cuéntanos tu caso"
+  texto:
+    gancho: "La fianza del alquiler: cuánto se pide, dónde se deja y cuándo se devuelve 🔑"
+    cuerpo: |
+      Un mes de renta, más dos meses de garantía adicional como mucho. En Baleares el propietario tiene que depositar la fianza en el IBAVI, y devolverla en el plazo de un mes desde que le entregan las llaves.
+
+      El desgaste por el uso normal no se descuenta. Los desperfectos, sí. Unas fotos del primer día evitan casi todas las discusiones.
+    en: |
+      The rental deposit, explained: one month's rent, plus a maximum of two further months as extra guarantee.
+
+      In the Balearics the landlord must lodge the deposit with IBAVI, the regional housing institute, and return it within a month of getting the keys back.
+
+      Normal wear and tear cannot be deducted; damage can. Photos taken on day one prevent most arguments.
+
+- id: golden-visa
+  titulo: "Mito: comprar casa da la residencia"
+  tema: extranjeros
+  formato: imagen
+  fuentes: ["Ley Orgánica 1/2025, de 2 de enero"]
+  diapositivas:
+    - plantilla: mito
+      etiqueta: "Se dice"
+      mito: "Si compro una casa en España, me dan la residencia."
+      realidad: "Ya no. La «golden visa» por comprar vivienda acabó en abril de 2025."
+      detalle: "EN · Spain's golden visa for property buyers ended in April 2025. You can still buy, but the visa is a separate matter."
+      fuente: "Ley Orgánica 1/2025"
+      dibujo: maleta
+  texto:
+    gancho: "«Si compro casa en España, me dan la residencia». Desde abril de 2025, ya no ✋"
+    cuerpo: |
+      La «golden visa» por comprar vivienda se eliminó el 3 de abril de 2025. Comprar sigue siendo posible para cualquiera, seas de donde seas. Lo que cambia es que la casa ya no trae permiso de residencia.
+
+      Si vienes de fuera de la Unión Europea y quieres pasar aquí más de 90 días seguidos, consulta antes qué visado te corresponde.
+    en: |
+      "If I buy a home in Spain, I get residency." Not since April 2025.
+
+      The golden visa for property buyers ended on 3 April 2025. Anyone can still buy a home here, wherever they are from. The difference is that the house no longer comes with a residence permit.
+
+      If you come from outside the EU and plan to stay more than 90 days, find out which visa applies to you before you buy.
+
+- id: como-trabajamos
+  titulo: "Cómo trabajamos"
+  tema: marca
+  formato: carrusel
+  diapositivas:
+    - plantilla: portada
+      fondo: cal
+      etiqueta: "Cómo trabajamos"
+      titulo: "Primero *escuchamos*. Luego, la casa."
+      dibujo: puerta
+    - plantilla: lista
+      titulo: "Si *vendes*"
+      puntos:
+        - "Vemos la casa contigo"
+        - "Te decimos un precio y por qué"
+        - "Repasamos los papeles antes de anunciarla"
+        - "Te acompañamos hasta la firma"
+      dibujo: cartel
+    - plantilla: lista
+      titulo: "Si *buscas*"
+      puntos:
+        - "Nos cuentas cómo quieres vivir, no solo cuántas habitaciones"
+        - "Descartamos contigo lo que no encaja"
+        - "Te decimos también lo malo de cada casa"
+        - "Te ayudamos con los pasos hasta las llaves"
+    - plantilla: cta
+      titulo: "¿Por dónde *empezamos*?"
+      dibujo: finca
+  texto:
+    gancho: "¿Cómo trabajamos? Primero escuchamos. Luego hablamos de la casa 👂"
+    cuerpo: |
+      Si vendes: vemos la casa contigo, te decimos un precio y por qué, repasamos los papeles antes de anunciarla y te acompañamos hasta la firma.
+
+      Si buscas: nos cuentas cómo quieres vivir y te decimos también lo malo de cada casa. Un «esta no» a tiempo vale más que diez visitas.
+    en: |
+      How do we work? We listen first. Then we talk about the house.
+
+      If you are selling, we visit the home with you, give you a price and the reasons behind it, go through the paperwork before advertising, and stay with you until the signing.
+
+      If you are looking, tell us how you want to live, and we will tell you the bad points of each home as well. One honest "not this one" is worth ten viewings.
+
+- id: vender-casa-heredada
+  titulo: "Vender una casa heredada"
+  tema: vender
+  formato: carrusel
+  hashtags: herencia
+  compartir: "Envíaselo a tus hermanos, si toca."
+  fuentes: ["Ley y Reglamento del Impuesto sobre Sucesiones", "Ley Reguladora de las Haciendas Locales, art. 110"]
+  diapositivas:
+    - plantilla: portada
+      fondo: niebla
+      etiqueta: "Casa heredada"
+      titulo: "Vender la casa *de los padres*"
+      subtitulo: "El orden correcto, para que no se atasque."
+      dibujo: finca
+    - plantilla: lista
+      titulo: "Primero, ponerla *a vuestro nombre*"
+      puntos:
+        - "Certificado de últimas voluntades y testamento"
+        - "Escritura de herencia ante notario"
+        - "Impuesto de sucesiones y plusvalía municipal"
+        - "Inscripción en el Registro de la Propiedad"
+      dibujo: papeles
+    - plantilla: dato
+      etiqueta: "El plazo"
+      cifra: "6"
+      unidad: "meses"
+      texto: "desde el fallecimiento para presentar los impuestos. Se puede pedir una prórroga."
+      fuente: "Reglamento del Impuesto sobre Sucesiones, arts. 67 y 68"
+      fondo: pizarra
+      dibujo: calendario
+    - plantilla: texto
+      etiqueta: "Y entre vosotros"
+      titulo: "Hablad del precio *antes* del anuncio."
+      cuerpo: "Si la casa es de varios, firman todos. Acordad por escrito un precio mínimo y quién lleva las visitas."
+      dibujo: puerta
+    - plantilla: cta
+      titulo: "Os ayudamos a *ordenarlo*."
+      boton: "Cuéntanos tu caso"
+  texto:
+    gancho: "Vender la casa de los padres tiene un orden. Saltárselo es lo que más la retrasa 🗝️"
+    cuerpo: |
+      Primero, la escritura de herencia. Después, los impuestos: hay seis meses desde el fallecimiento y se puede pedir prórroga. Luego, el Registro. Y entonces sí, el anuncio.
+
+      Si sois varios herederos, tenéis que firmar todos. Hablad del precio mínimo antes de enseñar la casa: es mucho más fácil que hacerlo con una oferta encima de la mesa.
+    en: |
+      Selling your parents' home has an order, and skipping it is what causes most delays.
+
+      First the inheritance deed at the notary. Then the taxes: you have six months from the date of death, and you can ask for an extension. Then the land registry. Only then, the advert.
+
+      If there are several heirs, everyone must sign. Agree on a minimum price before showing the house. It is much easier than doing it with an offer on the table.
+
+- id: casa-en-suelo-rustico
+  titulo: "Cinco cosas antes de comprar en rústico"
+  tema: comprar
+  formato: carrusel
+  hashtags: rustico
+  compartir: "Envíaselo a quien sueñe con una finca."
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Suelo rústico"
+      titulo: "Antes de comprar *una finca*, mira esto"
+      subtitulo: "Una casa en el campo no funciona como un piso."
+      dibujo: olivo
+    - plantilla: lista
+      titulo: "Cinco preguntas"
+      puntos:
+        - "¿Todo lo construido tiene licencia?"
+        - "¿Coinciden Registro, Catastro y realidad?"
+        - "¿De dónde sale el agua?"
+        - "¿Cómo llega la luz?"
+        - "¿El camino es tuyo o pasa por otra finca?"
+    - plantilla: texto
+      etiqueta: "La más importante"
+      titulo: "Lo ilegal *también se compra*."
+      cuerpo: "Si el porche, la piscina o un anexo no tienen licencia, el problema pasa contigo. Que lo revise un técnico antes de las arras."
+      dibujo: plano
+    - plantilla: texto
+      etiqueta: "La que se olvida"
+      titulo: "Piensa en *agosto y en enero*."
+      cuerpo: "En agosto, agua y sombra. En enero, calefacción y barro en el camino. Pregunta a los vecinos."
+      dibujo: estaciones
+    - plantilla: cta
+      titulo: "¿Miramos *una* contigo?"
+  texto:
+    gancho: "¿Sueñas con una finca en Mallorca? Cinco preguntas antes de enamorarte 🌿"
+    cuerpo: |
+      Licencias, medidas, agua, luz y camino. Son las cinco cosas que hacen que una casa de campo sea una alegría o un dolor de cabeza.
+
+      La primera es la que más pesa: si algo está construido sin licencia, el problema se compra con la casa. Que lo revise un técnico antes de firmar las arras.
+    en: |
+      Dreaming of a country house in Mallorca? Five questions before you fall in love:
+
+      1. Does everything that has been built have a licence?
+      2. Do the land registry, the cadastre and reality match?
+      3. Where does the water come from?
+      4. How does the electricity get there?
+      5. Is the track yours, or does it cross someone else's land?
+
+      The first one matters most: if something was built without a licence, you buy the problem with the house. Have a surveyor check before you sign the deposit contract.
+
+- id: quien-repara
+  titulo: "Quién paga cada reparación en un alquiler"
+  tema: alquilar
+  formato: carrusel
+  compartir: "Guárdalo para el día que gotee el grifo."
+  fuentes: ["Ley de Arrendamientos Urbanos, art. 21"]
+  diapositivas:
+    - plantilla: portada
+      fondo: suave
+      etiqueta: "Reparaciones"
+      titulo: "Se ha roto. ¿*Quién lo paga*?"
+      subtitulo: "Propietario o inquilino: la regla es más sencilla de lo que parece."
+      dibujo: herramientas
+    - plantilla: compara
+      titulo: "Por lo *general*"
+      izquierda:
+        titulo: "Propietario"
+        puntos:
+          - "Caldera y calefacción"
+          - "Tuberías y humedades"
+          - "Instalación eléctrica"
+          - "Ventanas que no cierran"
+      derecha:
+        titulo: "Inquilino"
+        puntos:
+          - "Bombillas"
+          - "Cinta de la persiana"
+          - "Grifo que gotea por el uso"
+          - "Lo que rompa él"
+      fuente: "Art. 21 de la Ley de Arrendamientos Urbanos"
+    - plantilla: texto
+      etiqueta: "La regla"
+      titulo: "Habitable o *uso diario*."
+      cuerpo: "Si hace falta para vivir en la casa, es del propietario. Si es un arreglo pequeño por el uso de cada día, del inquilino."
+      dibujo: ventana
+    - plantilla: cta
+      titulo: "¿Dudas con *un caso*?"
+  texto:
+    gancho: "Se ha roto la caldera. ¿Quién la paga, el propietario o el inquilino? 🔧"
+    cuerpo: |
+      La regla de la ley: lo necesario para que la casa siga siendo habitable lo paga el propietario. Los arreglos pequeños por el uso diario, el inquilino. Y quien rompe algo, lo arregla.
+
+      En caso de duda, avisad por escrito y con una foto. Se arregla antes y se discute menos.
+    en: |
+      The boiler has broken down. Who pays, landlord or tenant?
+
+      The rule in Spanish law: whatever is needed to keep the home habitable is paid by the landlord. Small repairs from everyday use are the tenant's. And whoever breaks something fixes it.
+
+      When in doubt, put it in writing with a photo. It gets fixed sooner and argued about less.
+
+- id: gastos-casa-no-residentes
+  titulo: "Lo que cuesta tener casa aquí viviendo fuera"
+  tema: extranjeros
+  formato: carrusel
+  fuentes: ["Ley del Impuesto sobre la Renta de no Residentes", "Agencia Tributaria, modelo 210"]
+  diapositivas:
+    - plantilla: portada
+      fondo: cal
+      etiqueta: "Casa de vacaciones"
+      titulo: "Lo que se paga *cada año*, vengas o no"
+      ingles: "Yearly costs of a second home in Mallorca."
+      dibujo: cala
+    - plantilla: lista
+      titulo: "La lista *completa*"
+      puntos:
+        - "IBI y basuras, al ayuntamiento"
+        - "Impuesto de no residentes (modelo 210)"
+        - "Comunidad, si la hay"
+        - "Seguro de hogar"
+        - "Luz, agua e internet"
+        - "Alguien que abra, ventile y avise"
+      nota: "EN · Council tax and refuse, non-resident tax, community fees, insurance, utilities and someone to look after it."
+    - plantilla: texto
+      etiqueta: "El que nadie cuenta"
+      titulo: "Aunque *no la alquiles*."
+      cuerpo: "Quien tiene casa en España y vive fuera declara cada año el impuesto de no residentes, aunque la casa esté vacía."
+      ingles: "Non-resident owners file a tax return every year, even if the home is never let."
+      fuente: "Agencia Tributaria, modelo 210"
+      dibujo: calendario
+    - plantilla: cta
+      titulo: "Que no te pille *por sorpresa*."
+      ingles: "No surprises. Ask us."
+      dibujo: mapa
+  texto:
+    gancho: "Casa en Mallorca y vida en otro país: esto es lo que se paga cada año, vengas o no 📬"
+    cuerpo: |
+      IBI y basuras, impuesto de no residentes, comunidad, seguro, suministros y alguien que abra y ventile.
+
+      El que casi nadie cuenta es el de Hacienda: si vives fuera y tienes casa en España, presentas el modelo 210 cada año aunque no la alquiles. Pide a un asesor que te lo deje programado.
+    en: |
+      A home in Mallorca and a life in another country: this is what you pay every year, whether you come or not.
+
+      • Council property tax (IBI) and refuse collection
+      • Non-resident income tax (form 210), even if you never let the home
+      • Community fees, if there are any
+      • Home insurance
+      • Electricity, water and internet
+      • Someone to open up, air the house and let you know if anything is wrong
+
+      The second one is the one nobody mentions. Ask an adviser to set it up for you.
+
+- id: persianas-mallorquinas
+  titulo: "Las persianas mallorquinas"
+  tema: mallorca
+  formato: imagen
+  hashtags: arquitectura
+  diapositivas:
+    - plantilla: portada
+      fondo: cal
+      etiqueta: "Cosas de aquí"
+      titulo: "El aire acondicionado *de toda la vida*."
+      subtitulo: "Persianas cerradas a mediodía, ventanas abiertas de noche."
+      ingles: "Shutters closed at noon, windows open at night."
+      dibujo: ventana
+  texto:
+    gancho: "El mejor aire acondicionado de un pueblo de Mallorca no se enchufa 🌬️"
+    cuerpo: |
+      La persiana mallorquina deja pasar el aire y para el sol. Se cierra por la mañana, se abre cuando refresca, y la casa aguanta el verano con muros gruesos y poco más.
+
+      Si compras una casa en el casco antiguo, no las cambies sin preguntar: muchos ayuntamientos regulan el material y el color.
+
+      ¿Las tuyas son verdes, marrones o de otro color?
+    en: |
+      The best air conditioning in a Mallorcan village does not need a plug.
+
+      Louvred shutters let the air through and keep the sun out. Close them in the morning, open them when it cools down, and thick walls do the rest.
+
+      If you buy in an old village centre, ask before replacing them: many town halls have rules on materials and colours.
+
+- id: mayores-65-irpf
+  titulo: "Mito: con 65 también pagas IRPF al vender"
+  tema: vender
+  formato: imagen
+  hashtags: impuestos
+  compartir: "Envíaselo a tus padres."
+  fuentes: ["Ley 35/2006 del IRPF, art. 33.4"]
+  diapositivas:
+    - plantilla: mito
+      mito: "Si vendo mi casa con 70 años, Hacienda se lleva un buen trozo."
+      realidad: "Con 65 cumplidos, vender tu vivienda habitual no paga IRPF."
+      detalle: "Aunque hayas ganado dinero y aunque no compres otra. La plusvalía municipal sí se paga, si la hay."
+      fuente: "Art. 33.4 de la Ley del IRPF"
+      dibujo: finca
+  texto:
+    gancho: "Si tienes 65 o más y vendes tu vivienda habitual, no pagas IRPF por la ganancia ✅"
+    cuerpo: |
+      Da igual cuánto hayas ganado y no hace falta que compres otra casa. Tiene que ser tu vivienda habitual y tener los 65 cumplidos el día de la venta.
+
+      Ojo: si la casa es de los dos y solo uno llega a los 65, la ventaja es solo para su mitad. A veces compensa esperar unos meses.
+
+      La plusvalía municipal va aparte.
+    en: |
+      If you are 65 or over, are tax resident in Spain and sell your main home, you pay no income tax on the gain.
+
+      It does not matter how much you made and you do not need to buy another home. It must be your main residence, and you must have turned 65 by the day of the sale.
+
+      If the home belongs to a couple and only one of you is 65, only that half is exempt. Sometimes it is worth waiting a few months.
+
+- id: visita-dia-y-noche
+  titulo: "Frase: una casa se visita dos veces"
+  tema: comprar
+  formato: imagen
+  diapositivas:
+    - plantilla: frase
+      fondo: color
+      frase: "Una casa se visita dos veces: *una de día y otra de noche*."
+      dibujo: casa
+  texto:
+    gancho: "Una casa se visita dos veces: una de día y otra de noche 🌙"
+    cuerpo: |
+      De día miras la luz, las paredes y el espacio. De noche miras lo demás: si se puede aparcar, si hay ruido, si la calle está iluminada y quién vive al lado.
+
+      La segunda visita dura diez minutos y ni siquiera hace falta entrar.
+    en: |
+      View a home twice: once by day, once by night.
+
+      By day you look at the light, the walls and the space. At night you look at everything else: parking, noise, street lighting and who lives next door.
+
+      The second visit takes ten minutes, and you do not even need to go inside.
+
+- id: alquilar-tu-piso-lista
+  titulo: "Lista para alquilar tu piso"
+  tema: alquilar
+  formato: carrusel
+  compartir: "Guárdalo para cuando te toque."
+  fuentes: ["Real Decreto 390/2021", "Decreto 145/1997 de las Illes Balears"]
+  diapositivas:
+    - plantilla: portada
+      fondo: cal
+      etiqueta: "Antes de alquilar"
+      titulo: "Tu piso, *listo para alquilar*"
+      subtitulo: "Lo que hay que tener antes de enseñarlo."
+      dibujo: cajas
+    - plantilla: lista
+      titulo: "En papel"
+      puntos:
+        - "Cédula de habitabilidad en vigor"
+        - "Certificado de eficiencia energética"
+        - "Contrato por escrito, con inventario"
+        - "Seguro de hogar como propietario"
+      dibujo: papeles
+    - plantilla: lista
+      titulo: "En el piso"
+      desde_n: 5
+      puntos:
+        - "Caldera revisada"
+        - "Enchufes, grifos y persianas que funcionen"
+        - "Paredes limpias, mejor en blanco"
+        - "Fotos de cada habitación, con fecha"
+      dibujo: herramientas
+    - plantilla: cta
+      titulo: "¿Lo ponemos *en marcha*?"
+  texto:
+    gancho: "¿Vas a alquilar tu piso? Ocho cosas que tener listas antes de la primera visita ✔️"
+    cuerpo: |
+      En papel: cédula, certificado energético, contrato con inventario y seguro.
+
+      En el piso: caldera revisada, todo lo pequeño funcionando, paredes limpias y fotos con fecha.
+
+      Es una tarde de trabajo que te ahorra llamadas durante cinco años.
+    en: |
+      Letting your property? Eight things to have ready before the first viewing.
+
+      On paper: certificate of habitability, energy certificate, a written contract with an inventory, and landlord insurance.
+
+      In the home: boiler serviced, sockets, taps and shutters working, clean walls (ideally white) and dated photos of every room.
+
+      It is an afternoon's work that saves you five years of phone calls.
+
+- id: retencion-tres-por-ciento
+  titulo: "No residentes: el 3 % que retiene el comprador"
+  tema: extranjeros
+  formato: imagen
+  hashtags: impuestos
+  fuentes: ["Ley del Impuesto sobre la Renta de no Residentes, art. 25.2", "Agencia Tributaria, modelo 211"]
+  diapositivas:
+    - plantilla: dato
+      fondo: suave
+      etiqueta: "Si vendes y vives fuera"
+      cifra: "3"
+      unidad: "%"
+      texto: "del precio se lo queda el comprador para ingresarlo en Hacienda por ti."
+      ingles: "Non-resident seller? The buyer withholds 3% for the Spanish tax office."
+      fuente: "Agencia Tributaria, modelo 211"
+      dibujo: monedas
+  texto:
+    gancho: "Si vendes una casa en España y vives fuera, el día de la firma no cobras el 100 % 💶"
+    cuerpo: |
+      El comprador está obligado a retener el 3 % del precio e ingresarlo en Hacienda en el plazo de un mes. Es un adelanto de tu impuesto: después presentas tu declaración y, si te corresponde pagar menos, te devuelven la diferencia.
+
+      Si eres tú quien compra a un no residente, no te olvides: si no lo haces, la casa responde.
+    en: |
+      Selling a home in Spain while living abroad? You will not receive 100% of the price on signing day.
+
+      The buyer must withhold 3% and pay it to the Spanish tax office within a month. It is an advance on your tax: you then file your return and, if you owe less, the difference is refunded.
+
+      If you are the one buying from a non-resident, do not forget it: the property itself answers for that tax.
+
+- id: gastos-al-vender
+  titulo: "Lo que se paga al vender"
+  tema: vender
+  formato: carrusel
+  hashtags: impuestos
+  compartir: "Envíaselo a quien esté echando cuentas."
+  fuentes: ["Ley 35/2006 del IRPF", "Ley Reguladora de las Haciendas Locales"]
+  diapositivas:
+    - plantilla: portada
+      fondo: suave
+      etiqueta: "Echar cuentas"
+      titulo: "Vender también *cuesta dinero*"
+      subtitulo: "Lo que hay que restar al precio antes de hacer planes."
+      dibujo: monedas
+    - plantilla: lista
+      titulo: "La resta"
+      puntos:
+        - "Plusvalía municipal, si has ganado"
+        - "IRPF: entre el 19 % y el 30 % de la ganancia"
+        - "Cancelar la hipoteca, si queda"
+        - "Certificado energético y cédula"
+        - "Honorarios de la agencia"
+      fuente: "Ley del IRPF y Ley Reguladora de las Haciendas Locales"
+    - plantilla: texto
+      etiqueta: "La buena noticia"
+      titulo: "La ganancia *no es el precio*."
+      cuerpo: "Se calcula restando lo que pagaste, los gastos e impuestos de la compra y las mejoras que puedas justificar. Guarda las facturas."
+      dibujo: papeles
+    - plantilla: cta
+      titulo: "¿Cuánto te quedaría *limpio*?"
+      texto: "Lo calculamos contigo antes de poner el anuncio."
+  texto:
+    gancho: "El precio de venta no es lo que te llevas. Haz la resta antes de hacer planes ➖"
+    cuerpo: |
+      Plusvalía municipal, IRPF por la ganancia, cancelación de la hipoteca, certificados y honorarios.
+
+      El IRPF va del 19 % al 30 %, pero solo sobre lo ganado: se descuenta lo que pagaste, los gastos de la compra y las mejoras con factura. Y hay casos en los que no se paga, como reinvertir en otra vivienda habitual o tener 65 años cumplidos.
+    en: |
+      The selling price is not what you take home. Do the subtraction before making plans:
+
+      • Plusvalía municipal, the town hall's tax, if you made a gain
+      • Income tax on the gain, from 19% to 30% for Spanish tax residents
+      • Paying off and cancelling the mortgage
+      • Energy and habitability certificates
+      • Agency fees
+
+      Tax is charged on the gain, not on the price: deduct what you paid, the purchase costs and any improvements you can prove. Keep your invoices.
+
+- id: deudas-de-comunidad
+  titulo: "Mito: las deudas del anterior dueño no me afectan"
+  tema: comprar
+  formato: imagen
+  hashtags: papeles
+  fuentes: ["Ley de Propiedad Horizontal, art. 9.1 e)"]
+  diapositivas:
+    - plantilla: mito
+      mito: "Si el dueño debe cuotas a la comunidad, es cosa suya."
+      realidad: "La casa responde por el año en curso y los tres anteriores."
+      detalle: "Pide antes de firmar el certificado de que está todo pagado. Lo emite la comunidad."
+      fuente: "Art. 9.1 e) de la Ley de Propiedad Horizontal"
+      dibujo: papeles
+  texto:
+    gancho: "Compras un piso y, sin saberlo, también lo que el anterior dueño debía a la comunidad 😬"
+    cuerpo: |
+      La vivienda responde de las cuotas impagadas del año en curso y de los tres años anteriores, aunque no fueran tuyas.
+
+      Tiene fácil solución: el vendedor debe aportar en la firma un certificado de la comunidad. Pídelo unos días antes y, de paso, pide las últimas actas: ahí salen las obras y derramas que vienen.
+    en: |
+      You buy a flat and, without knowing it, also what the previous owner owed the community.
+
+      The property answers for unpaid community fees from the current year and the three previous ones, even if they were not yours.
+
+      It is easy to avoid: the seller must provide a certificate from the community at signing. Ask for it a few days earlier, and ask for the latest meeting minutes too. That is where upcoming works and extra charges appear.
+
+- id: finca-o-possessio
+  titulo: "Finca o possessió"
+  tema: mallorca
+  formato: carrusel
+  hashtags: arquitectura
+  diapositivas:
+    - plantilla: portada
+      fondo: niebla
+      etiqueta: "Campo mallorquín"
+      titulo: "¿Finca o *possessió*?"
+      ingles: "Country house or historic estate?"
+      dibujo: molino
+    - plantilla: compara
+      titulo: "No es solo *el tamaño*"
+      izquierda:
+        titulo: "Finca"
+        puntos:
+          - "Un terreno, con casa o sin ella"
+          - "De unos metros a muchas hectáreas"
+          - "Puede ser de ayer"
+      derecha:
+        titulo: "Possessió"
+        puntos:
+          - "Gran explotación agrícola histórica"
+          - "Casas, patio, almazara y capilla"
+          - "Con nombre propio y siglos detrás"
+      dibujo: finca
+    - plantilla: texto
+      etiqueta: "Una pista"
+      titulo: "Fíjate en *el nombre*."
+      cuerpo: "Muchas empiezan por «Son», que viene a decir «lo de». Detrás suele ir la familia que la tuvo."
+      ingles: "Many names start with «Son», roughly «belonging to», followed by a family name."
+      dibujo: olivo
+  texto:
+    gancho: "En Mallorca, no todas las casas de campo son fincas… y no todas las fincas son possessions 🌾"
+    cuerpo: |
+      Una finca es un terreno, con casa o sin ella. Una possessió es otra cosa: una gran explotación agrícola con siglos de historia, casas, patio, almazara y a veces capilla.
+
+      Si el nombre empieza por «Son», ya tienes una pista.
+
+      ¿Cuál es tu possessió favorita?
+    en: |
+      In Mallorca, not every country house is a finca, and not every finca is a possessió.
+
+      A finca is a plot of land, with or without a house. A possessió is something else: a large farming estate with centuries of history, its own houses, courtyard, oil press and sometimes a chapel.
+
+      If the name starts with "Son", you have your first clue.
+
+- id: reinvertir-vivienda-habitual
+  titulo: "Vender y comprar otra: la exención por reinversión"
+  tema: vender
+  formato: carrusel
+  hashtags: impuestos
+  fuentes: ["Ley 35/2006 del IRPF, art. 38", "Reglamento del IRPF, art. 41"]
+  diapositivas:
+    - plantilla: portada
+      fondo: pizarra
+      etiqueta: "Cambiar de casa"
+      titulo: "Vendes tu casa y *compras otra*"
+      subtitulo: "Si las dos son tu vivienda habitual, la ganancia puede no pagar IRPF."
+      dibujo: cajas
+    - plantilla: dato
+      fondo: cal
+      etiqueta: "El plazo"
+      cifra: "2"
+      unidad: "años"
+      texto: "para reinvertir el dinero, antes o después de la venta."
+      fuente: "Reglamento del IRPF, art. 41"
+      dibujo: calendario
+    - plantilla: texto
+      etiqueta: "Cuidado con esto"
+      titulo: "Cuenta *todo* lo que cobras."
+      cuerpo: "No solo lo ganado. Si reinviertes una parte, la exención es solo por esa parte."
+      fondo: niebla
+      dibujo: monedas
+    - plantilla: cta
+      titulo: "Cuadramos *las dos fechas*."
+      texto: "Vender y comprar a la vez es posible, con orden."
+  texto:
+    gancho: "Vendes tu casa para comprar otra. Puede que no tengas que pagar IRPF por la ganancia 🔁"
+    cuerpo: |
+      Si la que vendes es tu vivienda habitual y con ese dinero compras otra para vivir, la ganancia queda exenta. Tienes dos años, antes o después de la venta.
+
+      El detalle que se escapa: hay que reinvertir todo lo que cobras (menos la hipoteca que canceles), no solo lo ganado. Si reinviertes una parte, la ventaja es proporcional.
+
+      Se marca en la declaración de la renta. Consúltalo antes de firmar, no después.
+    en: |
+      Selling your home to buy another? You may not have to pay income tax on the gain.
+
+      If you are tax resident in Spain, the home you sell is your main residence and you use the money to buy your next one, the gain is exempt. You have two years, before or after the sale.
+
+      The detail people miss: you must reinvest everything you receive (less any mortgage you pay off), not just the profit. If you reinvest part of it, the benefit is proportional.
+
+# ═══════════════════════ VÍDEOS (martes, jueves y sábado) ═══════════════════════
+
+- id: reel-hola-mallorca
+  titulo: "Reel de presentación"
+  tema: marca
+  formato: reel
+  primero: true
+  diapositivas:
+    - plantilla: portada
+      clip: cala-acantilado
+      titulo: "Mallorca, *casa a casa*."
+    - plantilla: texto
+      clip: llaves-dos
+      titulo: "Vender, comprar o *alquilar*."
+      cuerpo: "Te explicamos cada paso antes de que firmes."
+    - plantilla: cta
+      titulo: "Estamos en *Inca*."
+      texto: "Isla Paraíso Properties"
+      dibujo: pueblo
+  texto:
+    gancho: "Mallorca, casa a casa 🏡"
+    cuerpo: |
+      Somos Isla Paraíso Properties, una inmobiliaria de Inca. Ayudamos a vender, comprar y alquilar, y explicamos cada paso antes de firmar.
+
+      ¿Qué parte de la isla es la tuya?
+    en: |
+      Mallorca, one home at a time.
+
+      We are Isla Paraíso Properties, an estate agency in Inca. We help people sell, buy and let homes, and we explain every step before you sign.
+
+      Which part of the island is yours?
+
+- id: reel-cinco-cosas-visita
+  titulo: "Reel: 5 cosas que mirar en una visita"
+  tema: comprar
+  formato: reel
+  compartir: "Envíaselo a quien tenga visita este fin de semana."
+  diapositivas:
+    - plantilla: portada
+      clip: cocina-abierta
+      titulo: "5 cosas que mirar *en una visita*"
+    - plantilla: lista
+      titulo: "Fíjate en esto"
+      puntos:
+        - "Humedades detrás de los muebles"
+        - "Horas de sol, y por dónde entra"
+        - "Ruido con las ventanas abiertas"
+        - "Presión del agua en la ducha"
+        - "Cobertura del móvil en cada cuarto"
+    - plantilla: texto
+      clip: salon-comedor
+      etiqueta: "Y una pregunta"
+      titulo: "«¿Por qué *la venden*?»"
+      cuerpo: "La respuesta dice mucho. El silencio, también."
+    - plantilla: cta
+      titulo: "¿Te acompañamos *a verla*?"
+  texto:
+    gancho: "Vas a ver una casa y te enamoras de la cocina. Mira también estas 5 cosas 👀"
+    cuerpo: |
+      1. Humedades detrás de los muebles y en los techos.
+      2. Por dónde entra el sol y a qué hora.
+      3. El ruido, con las ventanas abiertas.
+      4. La presión del agua en la ducha.
+      5. La cobertura del móvil en cada habitación.
+
+      Y pregunta por qué la venden. Guárdalo para tu próxima visita 📌
+    en: |
+      You walk into a house and fall for the kitchen. Check these 5 things too:
+
+      1. Damp behind the furniture and on the ceilings
+      2. Where the sun comes in, and when
+      3. Noise, with the windows open
+      4. Water pressure in the shower
+      5. Mobile signal in every room
+
+      And ask why they are selling. The answer tells you a lot.
+
+- id: reel-tres-errores-vender
+  titulo: "Reel: 3 errores al vender"
+  tema: vender
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: entrega-llaves
+      titulo: "3 errores *al vender* una casa"
+    - plantilla: texto
+      clip: calculadora-portatil
+      etiqueta: "Error 1"
+      titulo: "Salir muy caro *«por si acaso»*."
+      cuerpo: "La casa se queda vista y luego toca bajar."
+    - plantilla: texto
+      clip: salon-abierto
+      etiqueta: "Error 2"
+      titulo: "Fotos a oscuras."
+      cuerpo: "La primera visita es en el móvil."
+    - plantilla: texto
+      clip: formulario-carpeta
+      etiqueta: "Error 3"
+      titulo: "Dejar los papeles *para el final*."
+      cuerpo: "Una cédula caducada puede parar la firma."
+    - plantilla: cta
+      titulo: "Se evitan *antes* de empezar."
+  texto:
+    gancho: "3 errores muy comunes al vender una casa (y los tres se evitan antes de empezar) 👇"
+    cuerpo: |
+      1. Salir muy caro «por si acaso». La casa se queda vista y luego toca bajar.
+      2. Poner fotos a oscuras. La primera visita es en el móvil.
+      3. Dejar los papeles para el final. Una cédula caducada puede parar la firma.
+
+      ¿Cuál has visto más?
+    en: |
+      3 common mistakes when selling a home, and all three can be avoided before you start:
+
+      1. Asking far too much "just in case". The listing goes stale and then the price has to drop.
+      2. Dark photos. The first viewing happens on a phone.
+      3. Leaving the paperwork until last. An expired certificate of habitability can stop the signing.
+
+- id: reel-ven-en-enero
+  titulo: "Reel: ven a verla en invierno"
+  tema: extranjeros
+  formato: reel
+  desde: "11-15"
+  hasta: "02-15"
+  compartir: "Send it to someone who has only seen Mallorca in August."
+  diapositivas:
+    - plantilla: portada
+      clip: faro-mar
+      titulo: "Ven a verla *en invierno*."
+      ingles: "View it in winter."
+    - plantilla: texto
+      clip: balcon-pueblo
+      titulo: "Es cuando la casa *dice la verdad*."
+      cuerpo: "Se notan la humedad, el sol que entra y si el pueblo vive todo el año."
+      ingles: "You notice damp, sunlight and whether the village is alive all year."
+    - plantilla: cta
+      titulo: "Si te gusta en enero, *es esa*."
+      ingles: "If you love it in January, that's the one."
+      dibujo: cala
+  texto:
+    gancho: "En agosto, todas las casas de Mallorca son bonitas. Ven a verla en enero ☁️"
+    cuerpo: |
+      En invierno se nota lo que el verano tapa: la humedad, las horas de sol, si la calefacción calienta y si el pueblo sigue abierto.
+
+      Además, hay vuelos más tranquilos y tiempo para pasear sin prisa. Si te gusta un martes de enero, te gustará siempre.
+    en: |
+      In August, every house in Mallorca looks lovely. Come and see it in January.
+
+      Winter shows what summer hides: damp, hours of sunlight, whether the heating really works and whether the village stays open.
+
+      You also get quieter flights and time to walk around. If you like it on a Tuesday in January, you will like it all year.
+
+- id: reel-alquilar-tranquilo
+  titulo: "Reel: alquilar tu piso, 4 pasos"
+  tema: alquilar
+  formato: reel
+  compartir: "Envíaselo a quien tenga un piso cerrado."
+  diapositivas:
+    - plantilla: portada
+      clip: llave-mano
+      titulo: "Alquilar tu piso *y dormir tranquilo*"
+    - plantilla: lista
+      titulo: "Cuatro pasos"
+      puntos:
+        - "Cédula y certificado energético"
+        - "Un precio que se pueda pagar todo el año"
+        - "Contrato con inventario y fotos"
+        - "Fianza depositada en el IBAVI"
+      dibujo: ventana
+    - plantilla: cta
+      titulo: "¿Tienes *un piso cerrado*?"
+  texto:
+    gancho: "¿Tienes un piso cerrado por miedo a alquilarlo? Cuatro pasos para dormir tranquilo 🛏️"
+    cuerpo: |
+      1. Cédula de habitabilidad y certificado energético en vigor.
+      2. Un precio que la otra persona pueda pagar todo el año, no solo el primer mes.
+      3. Contrato por escrito, con inventario y fotos.
+      4. La fianza, depositada en el IBAVI.
+
+      Lo demás es elegir bien y hablar claro desde el principio.
+    en: |
+      Keeping a flat empty because letting it worries you? Four steps to sleep well:
+
+      1. Valid certificate of habitability and energy certificate
+      2. A rent the tenant can pay all year round, not just the first month
+      3. A written contract with an inventory and photos
+      4. The deposit, lodged with IBAVI
+
+      The rest is choosing well and being clear from the start.
+
+- id: reel-palma-o-pueblo
+  titulo: "Reel: ¿Palma o pueblo?"
+  tema: comprar
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: catedral-palma
+      titulo: "¿Palma *o pueblo*?"
+    - plantilla: texto
+      clip: puerto-palma
+      etiqueta: "Palma"
+      titulo: "Todo *a mano*."
+      cuerpo: "Cines, médicos, aeropuerto. A cambio, menos metros y más ruido."
+    - plantilla: texto
+      clip: balcon-pueblo
+      etiqueta: "Pueblo"
+      titulo: "Patio *y silencio*."
+      cuerpo: "Más casa por el mismo dinero. A cambio, más coche."
+    - plantilla: cta
+      titulo: "¿Tú *de qué lado* estás?"
+      dibujo: pueblo
+  texto:
+    gancho: "¿Palma o pueblo? No hay respuesta buena, pero sí hay una para ti 🤔"
+    cuerpo: |
+      Palma: todo a mano, con menos metros y más ruido.
+      Pueblo: patio, silencio y vecinos que saludan, con más coche.
+
+      Antes de decidir, haz la prueba: vive una semana normal en cada sitio, con su compra, su atasco y su lunes.
+
+      ¿Tú de qué lado estás? 👇
+    en: |
+      Palma or a village? There is no right answer, but there is one for you.
+
+      Palma: everything close by, less space and more noise. Village: a patio, quiet and neighbours who say hello, plus more driving.
+
+      Before deciding, try a normal week in each place, with its shopping, its traffic and its Monday morning. Which side are you on?
+
+- id: reel-fotos-que-venden
+  titulo: "Reel: tu casa se ve primero en una pantalla"
+  tema: vender
+  formato: reel
+  compartir: "Guárdalo para el día de las fotos."
+  diapositivas:
+    - plantilla: portada
+      clip: salon-luz
+      titulo: "Tu casa se ve primero *en una pantalla*."
+    - plantilla: lista
+      titulo: "El día de las fotos"
+      puntos:
+        - "Persianas arriba y luces encendidas"
+        - "Encimeras vacías"
+        - "Baño sin botes ni toallas"
+        - "El coche, fuera de la entrada"
+        - "Móvil en horizontal y recto"
+      dibujo: camara
+    - plantilla: cta
+      titulo: "Que entren *por los ojos*."
+      dibujo: ventana
+  texto:
+    gancho: "Nadie visita una casa que no le ha gustado antes en el móvil 📱"
+    cuerpo: |
+      El día de las fotos: persianas arriba, luces encendidas, encimeras vacías, baño sin botes, el coche fuera de la entrada y el móvil en horizontal y bien recto.
+
+      No hace falta decorar. Hace falta quitar.
+    en: |
+      Nobody visits a home they did not already like on their phone.
+
+      On photo day: shutters up, lights on, clear worktops, a bathroom without bottles or towels, the car away from the entrance, and your phone held horizontally and straight.
+
+      You do not need to decorate. You need to take things away.
+
+- id: reel-primero-el-banco
+  titulo: "Reel: antes de enamorarte, habla con el banco"
+  tema: comprar
+  formato: reel
+  hashtags: hipoteca
+  fuentes: ["Ley 5/2019, de contratos de crédito inmobiliario, art. 14"]
+  diapositivas:
+    - plantilla: portada
+      clip: firma-casa
+      titulo: "Antes de enamorarte, *habla con el banco*."
+    - plantilla: texto
+      clip: calculadora-portatil
+      titulo: "Así sabes *hasta dónde* llegas."
+      cuerpo: "Y puedes decir que sí el mismo día que aparece la casa."
+    - plantilla: dato
+      etiqueta: "Antes de firmar"
+      cifra: "10"
+      unidad: "días"
+      texto: "es el tiempo mínimo para revisar la hipoteca antes de firmarla."
+      fuente: "Art. 14 de la Ley 5/2019"
+      dibujo: calendario
+    - plantilla: cta
+      titulo: "¿Hacemos *números*?"
+  texto:
+    gancho: "El orden importa: primero el banco, luego las visitas 🏦"
+    cuerpo: |
+      Saber cuánto te prestan antes de mirar casas te ahorra disgustos y te da ventaja: cuando aparece la buena, puedes decir que sí.
+
+      Y no te dejes meter prisa. Desde que el banco te entrega la documentación de la hipoteca, tienes al menos 10 días antes de firmar, y el notario te la explica gratis.
+    en: |
+      Order matters: the bank first, the viewings later.
+
+      Knowing how much you can borrow before you start looking saves you disappointment and gives you an edge: when the right one appears, you can say yes.
+
+      And do not let anyone rush you. In Spain you have at least 10 days between receiving the binding mortgage documents and signing, and the notary explains them to you free of charge.
+
+- id: reel-se-rompe-la-caldera
+  titulo: "Reel: se rompe la caldera"
+  tema: alquilar
+  formato: reel
+  desde: "11-01"
+  hasta: "03-10"
+  fuentes: ["Ley de Arrendamientos Urbanos, art. 21"]
+  diapositivas:
+    - plantilla: portada
+      clip: cocina-comedor
+      titulo: "Se rompe la caldera. *¿Quién paga?*"
+    - plantilla: texto
+      fondo: suave
+      titulo: "El *propietario*."
+      cuerpo: "Todo lo que hace falta para vivir en la casa es cosa suya, sin subir el alquiler por ello."
+      fuente: "Art. 21 de la Ley de Arrendamientos Urbanos"
+      dibujo: herramientas
+    - plantilla: texto
+      etiqueta: "Salvo que…"
+      titulo: "La haya roto *el inquilino*."
+      cuerpo: "O sea un arreglo pequeño por el uso de cada día."
+      dibujo: puerta
+    - plantilla: cta
+      titulo: "Avisa *por escrito*, siempre."
+  texto:
+    gancho: "Invierno, ducha fría y la caldera que no arranca. ¿A quién le toca? 🥶"
+    cuerpo: |
+      En un alquiler, al propietario: tiene que mantener la casa habitable y no puede subir la renta por ello. La excepción es que la avería la haya causado quien vive en ella, o que sea un arreglo pequeño por el uso diario.
+
+      Consejo para los dos: avisar por escrito el mismo día, con una foto.
+    en: |
+      Winter, a cold shower and a boiler that will not start. Whose job is it?
+
+      In a rental, the landlord's: they must keep the home habitable and cannot raise the rent because of it. The exception is when the tenant caused the damage, or when it is a small repair from everyday use.
+
+      Advice for both sides: put it in writing the same day, with a photo.
+
+- id: reel-nie
+  titulo: "Reel: sin NIE no hay escritura"
+  tema: extranjeros
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: agua-clara
+      titulo: "Sin NIE *no hay escritura*."
+      ingles: "No NIE, no deed."
+    - plantilla: texto
+      clip: formulario-carpeta
+      titulo: "Es tu número *de extranjero*."
+      cuerpo: "Lo necesitas para firmar, para el banco y para pagar los impuestos."
+      ingles: "You need it to sign, to bank and to pay tax."
+    - plantilla: lista
+      titulo: "Dónde *se pide*"
+      numerada: false
+      puntos:
+        - "En el consulado de España de tu país"
+        - "En España, en la Policía Nacional"
+        - "O con un poder, a través de tu abogado"
+      nota: "EN · At the Spanish consulate, the National Police in Spain, or through your lawyer."
+      dibujo: maleta
+    - plantilla: cta
+      titulo: "Pídelo *hoy*, no en la firma."
+      ingles: "Apply now, not on signing day."
+  texto:
+    gancho: "Encuentras la casa perfecta en Mallorca… y no puedes firmar. Te falta el NIE 🪪"
+    cuerpo: |
+      Es el número de identidad de extranjero. Lo necesitas para comprar, para abrir la cuenta y para pagar los impuestos.
+
+      Se pide en el consulado de España de tu país o en la Policía Nacional aquí, y también puede tramitarlo tu abogado con un poder. Las citas tardan: es lo primero, no lo último.
+    en: |
+      You find the perfect home in Mallorca… and you cannot sign. You are missing your NIE.
+
+      It is the ID number for foreigners in Spain. You need it to buy, to open a bank account and to pay your taxes.
+
+      You can apply at the Spanish consulate in your country or at the National Police in Spain, and your lawyer can do it for you with a power of attorney. Appointments take time, so make it step one.
+
+- id: reel-la-misma-casa
+  titulo: "Reel: la misma casa, dos horas distintas"
+  tema: comprar
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: casa-ventanales
+      titulo: "La misma casa, *dos horas distintas*."
+    - plantilla: lista
+      titulo: "Vuelve *otro día*"
+      numerada: false
+      puntos:
+        - "A las 8, para oír la calle"
+        - "A las 5, para ver dónde da el sol"
+        - "Un día de lluvia, si puedes"
+      dibujo: casa
+    - plantilla: cta
+      titulo: "Te acompañamos *las veces que haga falta*."
+  texto:
+    gancho: "Una casa a las 12 de un sábado soleado siempre gana. Vuelve otro día ☔"
+    cuerpo: |
+      A las 8 de la mañana oyes la calle de verdad. A las 5 ves dónde da el sol. Y un día de lluvia descubres las goteras, si las hay.
+
+      Nadie serio se enfada porque pidas una segunda visita. Es la compra más grande de tu vida: pídela.
+    en: |
+      Any house wins at noon on a sunny Saturday. Go back another day.
+
+      At 8 in the morning you hear what the street really sounds like. At 5 in the afternoon you see where the sun falls. And on a rainy day you find the leaks, if there are any.
+
+      No serious seller minds a second viewing. It is the biggest purchase of your life: ask for it.
+
+- id: reel-visita-en-veinte-minutos
+  titulo: "Reel: tienes visita en 20 minutos"
+  tema: vender
+  formato: reel
+  compartir: "Guárdalo: te va a hacer falta."
+  diapositivas:
+    - plantilla: portada
+      clip: reloj-agujas
+      titulo: "Tienes visita *en 20 minutos*."
+    - plantilla: lista
+      titulo: "Corre a esto"
+      puntos:
+        - "Ventanas abiertas cinco minutos"
+        - "Todas las luces, encendidas"
+        - "Platos, ropa y cables, fuera de la vista"
+        - "El perro, de paseo"
+        - "Nada de ambientador"
+      dibujo: puerta
+    - plantilla: cta
+      titulo: "Y tú, *a tomar un café*."
+      texto: "Quien visita mira mejor si está a sus anchas."
+      dibujo: balcon
+  texto:
+    gancho: "«Pasamos en 20 minutos». Lo que hay que hacer en casa, en orden ⏱️"
+    cuerpo: |
+      Abre las ventanas cinco minutos, enciende todas las luces, esconde platos, ropa y cables, y llévate al perro.
+
+      El ambientador, no: hace pensar que hay algo que tapar.
+
+      Y si puedes, sal tú también. Quien visita una casa habla con más libertad si el dueño no está delante.
+    en: |
+      "We'll be there in 20 minutes." What to do at home, in order:
+
+      Open the windows for five minutes, switch on every light, hide dishes, clothes and cables, and take the dog for a walk.
+
+      Skip the air freshener: it makes people wonder what you are hiding. And if you can, go out too. Visitors speak more freely when the owner is not there.
+
+- id: reel-soller
+  titulo: "Reel: Sóller"
+  tema: mallorca
+  formato: reel
+  hashtags: pueblos
+  diapositivas:
+    - plantilla: portada
+      clip: tranvia-soller
+      titulo: "Sóller, *a paso de tranvía*."
+    - plantilla: texto
+      clip: plaza-soller
+      titulo: "Café, plaza *y montaña*."
+      cuerpo: "El tranvía une el pueblo con el puerto desde 1913."
+      ingles: "The tram has linked the town and the port since 1913."
+    - plantilla: cta
+      titulo: "¿Te ves *viviendo aquí*?"
+      dibujo: pueblo
+  texto:
+    gancho: "Hay pueblos que se visitan y pueblos en los que te imaginas viviendo. Sóller 🍊"
+    cuerpo: |
+      Un valle de naranjos, una plaza con sombra y un tranvía que baja al puerto desde 1913. El sábado es día de mercado.
+
+      En invierno el sol se esconde pronto detrás de la sierra: si buscas casa aquí, pregunta siempre por las horas de luz.
+
+      ¿Plaza o puerto? 👇
+    en: |
+      There are villages you visit and villages where you picture yourself living. Sóller is one of those.
+
+      A valley of orange trees, a shady square and a tram that has run down to the port since 1913. Saturday is market day.
+
+      In winter the sun slips behind the mountains early, so if you are house hunting here, always ask about hours of light. Town or port?
+
+- id: reel-casa-heredada
+  titulo: "Reel: habéis heredado una casa"
+  tema: vender
+  formato: reel
+  hashtags: herencia
+  compartir: "Envíaselo a tus hermanos."
+  diapositivas:
+    - plantilla: portada
+      clip: callejon-piedra
+      titulo: "¿Habéis heredado *una casa*?"
+    - plantilla: lista
+      titulo: "Antes de venderla"
+      puntos:
+        - "Escritura de herencia"
+        - "Impuestos, en seis meses"
+        - "Registro de la Propiedad"
+        - "Un precio mínimo entre todos"
+      dibujo: finca
+    - plantilla: cta
+      titulo: "Os ayudamos a *ordenarlo*."
+      boton: "Cuéntanos tu caso"
+  texto:
+    gancho: "Habéis heredado una casa y no sabéis por dónde empezar. Por aquí 👇"
+    cuerpo: |
+      1. Escritura de herencia ante notario.
+      2. Impuestos: hay seis meses desde el fallecimiento, ampliables si se pide a tiempo.
+      3. Inscripción en el Registro de la Propiedad.
+      4. Un precio mínimo, hablado entre todos, antes de enseñarla.
+
+      No hay que decidirlo todo en una semana. Pero el plazo de los impuestos sí corre.
+    en: |
+      You have inherited a house and do not know where to start. Here:
+
+      1. Inheritance deed, signed before a notary
+      2. Taxes: six months from the date of death, with an extension if you ask in time
+      3. Registration at the land registry
+      4. A minimum price, agreed between all heirs, before showing it
+
+      You do not have to decide everything in a week. But the tax deadline is ticking.
+
+- id: reel-fotos-antes-de-llaves
+  titulo: "Reel: fotos antes de entregar las llaves"
+  tema: alquilar
+  formato: reel
+  compartir: "Envíaselo a quien esté a punto de alquilar, a cualquiera de los dos lados."
+  diapositivas:
+    - plantilla: portada
+      clip: mudanza-familia
+      titulo: "Antes de dar las llaves, *haz fotos*."
+    - plantilla: lista
+      titulo: "De *todo*"
+      numerada: false
+      puntos:
+        - "Cada pared y cada suelo"
+        - "Electrodomésticos, por dentro"
+        - "Contadores, con la lectura"
+        - "Lo que ya estaba roto"
+      dibujo: camara
+    - plantilla: texto
+      titulo: "Y *al contrato*."
+      cuerpo: "Con fecha y firmadas por los dos. Cinco años después, nadie se acuerda de aquella mancha."
+      dibujo: papeles
+    - plantilla: cta
+      titulo: "Te ayudamos con *el inventario*."
+  texto:
+    gancho: "Diez minutos de fotos el primer día ahorran una discusión de fianza cinco años después 📸"
+    cuerpo: |
+      Paredes, suelos, electrodomésticos por dentro, contadores con la lectura y lo que ya estaba roto. Todo con fecha, anexo al contrato y firmado por los dos.
+
+      Vale igual si eres propietario o inquilino: las fotos protegen a los dos.
+    en: |
+      Ten minutes of photos on day one save a deposit argument five years later.
+
+      Walls, floors, inside the appliances, meters with their readings, and anything already broken. Date them, attach them to the contract and have both sides sign.
+
+      It works whether you are the landlord or the tenant: photos protect both.
+
+- id: reel-lo-que-no-pone-el-precio
+  titulo: "Reel: gastos de comprar"
+  tema: comprar
+  formato: reel
+  compartir: "Envíaselo a quien esté ahorrando para la entrada."
+  fuentes: ["Decreto Legislativo 1/2014 de las Illes Balears, art. 10"]
+  diapositivas:
+    - plantilla: portada
+      clip: monedas-euro
+      titulo: "El precio *no es* lo que pagas."
+    - plantilla: lista
+      etiqueta: "Segunda mano en Baleares"
+      titulo: "Súmale *esto*"
+      puntos:
+        - "Impuesto: 8 % hasta 400.000 €"
+        - "Notaría y Registro"
+        - "Gestoría"
+        - "Tasación, si pides hipoteca"
+      fuente: "Decreto Legislativo 1/2014, art. 10 (impuesto)"
+      dibujo: monedas
+    - plantilla: dato
+      fondo: pizarra
+      etiqueta: "Casa de 300.000 €"
+      cifra: "24.000"
+      unidad: "€"
+      texto: "solo de impuesto, si no tienes derecho a un tipo reducido."
+      fuente: "Decreto Legislativo 1/2014, art. 10"
+      dibujo: casa
+    - plantilla: cta
+      titulo: "Haz *la cuenta entera*."
+  texto:
+    gancho: "Tienes para la entrada. ¿Y para lo que no sale en el anuncio? 🧮"
+    cuerpo: |
+      En una casa de segunda mano en Baleares hay que sumar el impuesto (8 % hasta 400.000 €), notaría, Registro, gestoría y, si pides hipoteca, la tasación.
+
+      En una de 300.000 €, solo el impuesto son 24.000 €. Si va a ser tu vivienda habitual, mira si te toca un tipo reducido: la diferencia es grande.
+    en: |
+      You have the down payment. What about the costs the listing does not mention?
+
+      On a resale home in the Balearics, add transfer tax (8% up to €400,000), notary, land registry, admin fees and, if you need a mortgage, a valuation.
+
+      On a €300,000 home, the tax alone is €24,000. If it will be your main residence, check whether you qualify for a reduced rate. It makes a big difference.
+
+- id: reel-firmar-a-distancia
+  titulo: "Reel: firmar sin estar aquí"
+  tema: extranjeros
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: acantilado-pinos
+      titulo: "¿No puedes venir *a firmar*?"
+      ingles: "Can't be here to sign?"
+    - plantilla: texto
+      clip: formulario-carpeta
+      titulo: "Firma alguien *por ti*."
+      cuerpo: "Con un poder notarial, tu abogado o alguien de confianza puede comprar en tu nombre."
+      ingles: "With a power of attorney, someone you trust signs for you."
+    - plantilla: texto
+      fondo: niebla
+      etiqueta: "Si lo haces fuera de España"
+      titulo: "Apostilla *y traducción*."
+      cuerpo: "Un poder hecho en otro país suele necesitarlas para valer aquí. Cuenta con unas semanas."
+      ingles: "Signed abroad? You'll usually need an apostille and a translation."
+      dibujo: papeles
+    - plantilla: cta
+      titulo: "Te decimos *cómo*."
+  texto:
+    gancho: "Puedes comprar una casa en Mallorca sin estar en Mallorca el día de la firma ✍️"
+    cuerpo: |
+      Se hace con un poder notarial: tu abogado o alguien de confianza firma por ti. Si el poder se hace fuera de España, suele necesitar apostilla y traducción, así que empieza con tiempo.
+
+      Un consejo: que el poder sirva solo para esa compra, no para todo.
+    en: |
+      You can buy a home in Mallorca without being in Mallorca on signing day.
+
+      It is done with a power of attorney: your lawyer or someone you trust signs for you. If it is drawn up outside Spain, it usually needs an apostille and a sworn translation, so start early.
+
+      One tip: limit the power to that purchase only, not to everything.
+
+- id: reel-metro-cuadrado
+  titulo: "Reel: a cuánto está el metro en Baleares"
+  tema: vender
+  formato: reel
+  fuentes: ["Colegio de Registradores, Estadística Registral Inmobiliaria, 3.er trimestre de 2026"]
+  diapositivas:
+    - plantilla: portada
+      clip: plano-llaves
+      titulo: "¿A cuánto está *el metro* en Baleares?"
+    - plantilla: dato
+      etiqueta: "Verano de 2026"
+      cifra: "4.502"
+      unidad: "€/m²"
+      texto: "es el precio medio de las viviendas vendidas en Baleares."
+      fuente: "Colegio de Registradores, 3.er trimestre de 2026"
+      dibujo: lupa
+    - plantilla: texto
+      titulo: "Es *una media*."
+      cuerpo: "Mezcla un ático en Palma y una casa de pueblo por reformar. La tuya puede estar muy por encima o muy por debajo."
+      dibujo: pueblo
+    - plantilla: cta
+      titulo: "¿Y *la tuya*?"
+  texto:
+    gancho: "4.502 € el metro cuadrado. Es el precio medio en Baleares, y seguramente no es el de tu casa 📐"
+    cuerpo: |
+      Es el dato de los registradores para el tercer trimestre de 2026, el segundo más alto de España después del de Madrid.
+
+      Pero una media mezcla un ático en Palma con una casa de pueblo por reformar. Para poner precio a la tuya hay que mirar tu calle, no la isla entera.
+    en: |
+      €4,502 per square metre. That is the average price of homes sold in the Balearics, and probably not the price of yours.
+
+      It is the land registrars' figure for July to September 2026, the second highest in Spain after Madrid.
+
+      But an average mixes a Palma penthouse with a village house in need of work. To price yours, look at your street, not the whole island.
+
+- id: reel-por-el-mar-o-por-el-pueblo
+  titulo: "Reel corto: por el mar o por el pueblo"
+  tema: mallorca
+  formato: reel
+  diapositivas:
+    - plantilla: frase
+      clip: mar-atardecer
+      frase: "Hay quien viene por el mar *y se queda por el pueblo*."
+    - plantilla: cta
+      titulo: "¿Y tú, *por qué* te quedaste?"
+      dibujo: pueblo
+  texto:
+    gancho: "Hay quien viene a Mallorca por el mar y se queda por el pueblo 🌅"
+    cuerpo: |
+      Por el horno de la esquina, por la plaza, por el vecino que te deja limones en la puerta.
+
+      Si vives aquí y no naciste aquí: ¿qué hizo que te quedaras? 👇
+    en: |
+      Some people come to Mallorca for the sea and stay for the village.
+
+      For the bakery on the corner, the square, the neighbour who leaves lemons on your doorstep.
+
+      If you live here but were not born here: what made you stay?
+
+- id: reel-notario-y-abogado
+  titulo: "Reel: el notario no es tu abogado"
+  tema: extranjeros
+  formato: reel
+  compartir: "Send it to a friend who is about to buy."
+  diapositivas:
+    - plantilla: portada
+      clip: puerto-palma
+      titulo: "El notario *no es tu abogado*."
+      ingles: "In Spain, the notary is not your lawyer."
+    - plantilla: compara
+      titulo: "Cada uno, *lo suyo*"
+      izquierda:
+        titulo: "Notario"
+        puntos:
+          - "Es neutral"
+          - "Da fe de la firma"
+          - "Explica la escritura"
+      derecha:
+        titulo: "Abogado"
+        puntos:
+          - "Trabaja para ti"
+          - "Revisa la casa y sus cargas"
+          - "Negocia tus condiciones"
+      nota: "EN · The notary is neutral. Your own lawyer checks the property and protects you."
+      dibujo: papeles
+    - plantilla: cta
+      titulo: "Busca uno *solo para ti*."
+      ingles: "Get one who works only for you."
+  texto:
+    gancho: "«Ya está el notario, ¿para qué quiero un abogado?» Porque hacen cosas distintas ⚖️"
+    cuerpo: |
+      El notario es neutral: comprueba que la firma es legal y explica la escritura a las dos partes. No te dirá si la piscina tiene licencia ni si el precio es bueno.
+
+      Tu abogado trabaja para ti: revisa la casa, sus cargas y el contrato antes de que pagues nada. Que no sea el mismo que el de quien vende.
+    en: |
+      "There's already a notary, so why would I need a lawyer?" Because they do different things.
+
+      In Spain the notary is neutral: they make sure the signing is legal and explain the deed to both sides. They will not tell you whether the pool has a licence or whether the price is right.
+
+      Your lawyer works for you: they check the property, its debts and the contract before you pay anything. Make sure it is not the seller's lawyer too.
+
+- id: reel-la-cala-esta-cerca
+  titulo: "Reel: la cala está más cerca de lo que crees"
+  tema: mallorca
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: playa-rocosa
+      titulo: "Vivir en el interior *también es esto*."
+    - plantilla: texto
+      clip: cala-acantilado
+      titulo: "En Mallorca, el mar *siempre está cerca*."
+      cuerpo: "Casa con patio en el pueblo y toalla en el coche."
+      ingles: "Inland, the sea is never far."
+    - plantilla: cta
+      titulo: "¿Pueblo *con toalla*?"
+      dibujo: cala
+  texto:
+    gancho: "«Es que el interior está lejos del mar». En Mallorca, lejos es media hora 🏖️"
+    cuerpo: |
+      Desde Inca, la bahía de Alcúdia queda a una media hora en coche. Muchas familias eligen pueblo por el patio, el precio y la calma, y llevan la toalla en el maletero de mayo a octubre.
+
+      ¿Cuál es tu cala? La respuesta en clave también vale 🤫
+    en: |
+      "But inland is far from the sea." In Mallorca, far means half an hour.
+
+      From Inca, the bay of Alcúdia is about thirty minutes by car. Many families choose a village for the patio, the price and the calm, and keep a towel in the boot from May to October.
+
+      What is your favourite cove? You can keep it a secret.
+
+- id: reel-la-luz-no-sale-en-el-plano
+  titulo: "Reel: la orientación"
+  tema: comprar
+  formato: reel
+  compartir: "Guárdalo para tu próxima visita."
+  diapositivas:
+    - plantilla: portada
+      clip: paseo-amanecer
+      titulo: "La luz *no sale en el plano*."
+    - plantilla: lista
+      titulo: "Pregunta *hacia dónde mira*"
+      numerada: false
+      puntos:
+        - "**Sur:** sol en invierno, el más buscado"
+        - "**Este:** desayunos con sol"
+        - "**Oeste:** tardes largas… y calor en agosto"
+        - "**Norte:** fresca en verano, fría en enero"
+      dibujo: balcon
+    - plantilla: cta
+      titulo: "Lleva *la brújula* del móvil."
+  texto:
+    gancho: "Dos pisos iguales, la misma finca, el mismo precio. Uno tiene sol en enero y el otro no ☀️"
+    cuerpo: |
+      La orientación no se puede reformar. Sur: sol en invierno. Este: mañanas. Oeste: tardes largas y calor en agosto. Norte: fresca en verano y fría en enero.
+
+      En la próxima visita, saca la brújula del móvil antes que la cámara.
+    en: |
+      Two identical flats, same building, same price. One gets sun in January and the other does not.
+
+      You cannot renovate orientation. South: winter sun. East: bright mornings. West: long evenings and August heat. North: cool in summer, cold in January.
+
+      On your next viewing, take out your phone's compass before its camera.
+
+- id: reel-reformar-antes-de-vender
+  titulo: "Reel: ¿reformar antes de vender?"
+  tema: vender
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: pintar-pared
+      titulo: "¿Reformar antes de vender? *No siempre*."
+    - plantilla: lista
+      titulo: "Suele bastar con"
+      numerada: false
+      puntos:
+        - "Pintar en claro"
+        - "Arreglar lo que no funciona"
+        - "Quitar la mitad de los muebles"
+        - "Limpiar a fondo, también los cristales"
+      dibujo: herramientas
+    - plantilla: texto
+      clip: carpintero
+      titulo: "La cocina nueva, *piénsala*."
+      cuerpo: "Quien compra quiere elegir la suya. Pregunta antes de gastar."
+    - plantilla: cta
+      titulo: "¿En qué gastar *y en qué no*?"
+      texto: "Vamos a verla y te lo decimos."
+  texto:
+    gancho: "Antes de gastarte 15.000 € en una cocina para vender mejor, lee esto 🎨"
+    cuerpo: |
+      Muchas veces basta con pintar en claro, arreglar lo que no funciona, quitar la mitad de los muebles y limpiar a fondo.
+
+      Una reforma grande es una apuesta: quien compra suele querer elegir su propia cocina. Pregunta primero si ese gasto se va a notar en el precio.
+    en: |
+      Before spending €15,000 on a new kitchen to sell better, read this.
+
+      Very often it is enough to paint in a light colour, fix what does not work, take away half the furniture and clean thoroughly.
+
+      A big renovation is a gamble: buyers usually want to choose their own kitchen. First ask whether the expense will show in the price.
+
+- id: reel-leer-antes-de-pagar
+  titulo: "Reel: el papel que hay que leer antes"
+  tema: comprar
+  formato: reel
+  hashtags: papeles
+  diapositivas:
+    - plantilla: portada
+      clip: revisando-papeles
+      titulo: "Lee esto antes de *dar un euro*."
+    - plantilla: lista
+      etiqueta: "La nota simple dice"
+      titulo: "Tres cosas"
+      puntos:
+        - "Quién es el dueño de verdad"
+        - "Qué se vende, en metros"
+        - "Si hay hipotecas o embargos"
+      dibujo: lupa
+    - plantilla: cta
+      titulo: "Se pide *por internet*."
+      texto: "En la web del Registro de la Propiedad. Y cuesta poco."
+      boton: "Escríbenos"
+  texto:
+    gancho: "Antes de dar una señal, lee una hoja: la nota simple 📄"
+    cuerpo: |
+      Te dice quién es el dueño, qué se vende exactamente y si hay hipotecas o embargos. Se pide en el Registro de la Propiedad, también por internet, y cuesta poco.
+
+      Si algo no cuadra con lo que has visto, pregunta antes de pagar.
+    en: |
+      Before you leave a deposit, read one page: the nota simple.
+
+      It tells you who the owner is, exactly what is being sold and whether there are mortgages or seizures on the property. You can request it from the land registry, online too, and it costs little.
+
+      If something does not match what you saw, ask before you pay.
+
+- id: reel-la-fianza
+  titulo: "Reel: la fianza no es tuya"
+  tema: alquilar
+  formato: reel
+  fuentes: ["Ley de Arrendamientos Urbanos, art. 36"]
+  diapositivas:
+    - plantilla: portada
+      clip: explicando-contrato
+      titulo: "La fianza *no es tuya*."
+    - plantilla: texto
+      fondo: suave
+      titulo: "Se deposita *en el IBAVI*."
+      cuerpo: "Un mes de alquiler, guardado hasta que acabe el contrato. Lo hace el propietario."
+      dibujo: llave
+    - plantilla: dato
+      etiqueta: "Para devolverla"
+      cifra: "1"
+      unidad: "mes"
+      texto: "desde que te entregan las llaves. Después, empieza a generar intereses."
+      fuente: "Art. 36.4 de la Ley de Arrendamientos Urbanos"
+      dibujo: calendario
+    - plantilla: cta
+      titulo: "¿Lo hacemos *bien* desde el principio?"
+  texto:
+    gancho: "Alquilas tu piso y te dan la fianza. Primer error: gastártela 🙃"
+    cuerpo: |
+      La fianza es un mes de renta y no es un ingreso: en Baleares hay que depositarla en el IBAVI. Cuando acaba el contrato, tienes un mes desde la entrega de llaves para devolverla. Después, genera intereses.
+
+      Solo puedes descontar desperfectos, no el desgaste normal.
+    en: |
+      You let your flat and the tenant hands you the deposit. First mistake: spending it.
+
+      The deposit is one month's rent and it is not income: in the Balearics it must be lodged with IBAVI. When the contract ends, you have one month from getting the keys back to return it. After that, it accrues interest.
+
+      You can deduct damage, not normal wear and tear.
+
+- id: reel-cuatro-palabras
+  titulo: "Reel: 4 palabras para comprar en España"
+  tema: extranjeros
+  formato: reel
+  compartir: "Save it for your next viewing."
+  diapositivas:
+    - plantilla: portada
+      clip: cala-agulla
+      titulo: "4 palabras que vas a oír *al comprar*"
+      ingles: "4 words you'll hear when buying in Spain."
+    - plantilla: lista
+      titulo: "Y lo que *significan*"
+      puntos:
+        - "**Nota simple** · land registry extract"
+        - "**Arras** · deposit contract"
+        - "**Escritura** · title deed"
+        - "**Cédula** · certificate of habitability"
+      dibujo: papeles
+    - plantilla: cta
+      titulo: "¿Cuál añadirías *tú*?"
+      ingles: "Which one would you add?"
+  texto:
+    gancho: "Nota simple, arras, escritura, cédula. Si vas a comprar en España, apréndete estas cuatro 🗣️"
+    cuerpo: |
+      La nota simple dice quién es el dueño. Las arras fijan precio y fecha. La escritura se firma ante notario. La cédula certifica que la casa es habitable.
+
+      Si alguien te pide dinero antes de enseñarte la primera, espera.
+    en: |
+      Four words to learn before buying a home in Spain:
+
+      • Nota simple: the land registry extract. It tells you who owns the property and what is owed on it
+      • Arras: the deposit contract that fixes price and date
+      • Escritura: the title deed, signed before a notary
+      • Cédula: the certificate that the home is fit to live in
+
+      If someone asks you for money before showing you the first one, wait.
+
+- id: reel-treinta-dias-plusvalia
+  titulo: "Reel: has vendido, te quedan 30 días"
+  tema: vender
+  formato: reel
+  hashtags: impuestos
+  fuentes: ["Ley Reguladora de las Haciendas Locales, art. 110"]
+  diapositivas:
+    - plantilla: portada
+      clip: reunion-documentos
+      titulo: "Has vendido. *Te quedan 30 días*."
+    - plantilla: texto
+      titulo: "Para declarar *la plusvalía*."
+      cuerpo: "En el ayuntamiento donde está la casa. Son 30 días hábiles desde la firma."
+      fuente: "Art. 110 de la Ley Reguladora de las Haciendas Locales"
+      dibujo: calendario
+    - plantilla: texto
+      etiqueta: "¿Y si no has ganado?"
+      titulo: "También *se declara*."
+      cuerpo: "No pagarás, pero tienes que demostrarlo con las dos escrituras."
+      dibujo: papeles
+    - plantilla: cta
+      titulo: "Apúntalo *el día de la firma*."
+      boton: "Escríbenos"
+  texto:
+    gancho: "Has vendido, has brindado… y te quedan 30 días hábiles para un papel 🥂"
+    cuerpo: |
+      Es la plusvalía municipal. Se declara en el ayuntamiento donde está la casa, en 30 días hábiles desde la firma. Si te pasas, hay recargo.
+
+      Si has vendido sin ganar, no pagas, pero también tienes que declararlo y demostrarlo con las dos escrituras.
+    en: |
+      You have sold, you have celebrated… and you have 30 working days left for one more form.
+
+      It is the plusvalía municipal, the town hall's tax on the increase in land value. You declare it at the town hall where the property is, within 30 working days of signing. Late filing means a surcharge.
+
+      If you sold without a gain you do not pay, but you still have to declare it and show both deeds.
+
+- id: reel-cuanto-vale-tu-casa
+  titulo: "Reel: cuánto vale tu casa"
+  tema: vender
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: salon-comedor
+      titulo: "¿Cuánto vale tu casa? No lo sabe *un algoritmo*."
+    - plantilla: texto
+      clip: casa-ventanales
+      titulo: "No ha visto *tu patio*."
+      cuerpo: "Ni la luz de la tarde, ni la reforma del baño, ni la calle de noche."
+    - plantilla: cta
+      titulo: "Nosotros sí *vamos a verla*."
+  texto:
+    gancho: "Las calculadoras online te dan un precio en 30 segundos. Lo que no te dan es el porqué 🤖"
+    cuerpo: |
+      Sirven para hacerte una idea, pero no han visto tu patio, la luz de la tarde, la reforma del baño ni la calle por la noche. Y en un pueblo, dos casas de la misma calle pueden no parecerse en nada.
+
+      Si quieres saber cuánto vale la tuya, vamos a verla y te explicamos el número.
+    en: |
+      Online calculators give you a price in 30 seconds. What they do not give you is the reason.
+
+      They are fine for a rough idea, but they have not seen your patio, the afternoon light, the new bathroom or the street at night. In a village, two houses on the same street can be completely different.
+
+      If you want to know what yours is worth, we will come and see it, and explain the figure.
