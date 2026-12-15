@@ -1,0 +1,13 @@
+{% extends "base.html.j2" %}
+{% block texto %}
+    <div class="rotulo">{{ s.etiqueta or "Se dice" }}</div>
+    <p class="mito-txt" data-fit>«{{ s.mito|rich }}»</p>
+{% endblock %}
+{% block extra %}
+  <section class="realidad"><div class="dentro">
+    <div class="rotulo"><span class="arbolito"></span>La realidad</div>
+    <p class="real-txt" data-fit>{{ s.realidad|rich }}</p>
+    {% if s.detalle %}<p class="real-mas" data-fit>{{ s.detalle|rich }}</p>{% endif %}
+    {% if s.fuente %}<p class="fuente">Fuente: {{ s.fuente }}</p>{% endif %}
+  </div></section>
+{% endblock %}

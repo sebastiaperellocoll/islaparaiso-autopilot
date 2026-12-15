@@ -1,0 +1,44 @@
+# Ejecútalo a mano (Actions → Comprobar cuenta de Instagram → Run workflow) tras guardar el token:
+# te dice si el token funciona, tu IG_USER_ID, cuántas publicaciones llevas en 24 h y si Meta
+# puede descargar las piezas desde la web (prepara un contenedor de prueba, sin publicar nada).
+name: Comprobar cuenta de Instagram
+
+on:
+  workflow_dispatch:
+    inputs:
+      buscar_musica:
+        description: "Opcional: palabra para buscar música de reels (p. ej. calm, inspiring)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-publish.txt
+      - name: Comprobar
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
+        run: |
+          PYTHONPATH=src python -m islaparaiso cuenta
+          PYTHONPATH=src python -m islaparaiso probar-meta
+      - name: Música para los reels (solo lectura)
+        continue-on-error: true
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          BUSCAR: ${{ inputs.buscar_musica }}
+        run: |
+          if [ -n "$BUSCAR" ]; then PYTHONPATH=src python -m islaparaiso musica --buscar "$BUSCAR" --n 12
+          else PYTHONPATH=src python -m islaparaiso musica; fi
+      - name: Contenido y configuración
+        run: PYTHONPATH=src python -m islaparaiso check

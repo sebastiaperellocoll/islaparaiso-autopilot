@@ -1,0 +1,91 @@
+# Genera la página de enlaces (link en bio) y todas las imágenes y reels, y los publica en GitHub Pages
+# a través de la rama gh-pages. Instagram descarga las piezas desde aquí, así que debe estar desplegado
+# antes de publicar.
+name: Web y piezas (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/**", "templates/**", "config/**", "brand/**", "site/**", "src/**", "requirements.txt", ".github/workflows/web-y-piezas.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Validar contenidos
+        run: python -m islaparaiso check
+
+      - name: Caché del navegador
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Instalar Chromium y ffmpeg
+        run: |
+          python -m playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Caché de piezas ya generadas
+        uses: actions/cache@v4
+        with:
+          path: .render-cache
+          key: piezas-${{ hashFiles('content/**', 'templates/**', 'config/brand.yaml', 'brand/**', 'src/**') }}
+          restore-keys: piezas-
+
+      # Vídeos reales de fondo para los reels (content/clips.yaml). Si alguno no se descarga,
+      # esas diapositivas salen con el fondo de marca y la web se publica igual.
+      - name: Caché de vídeos de fondo
+        uses: actions/cache@v4
+        with:
+          path: build/clips
+          key: clips-${{ hashFiles('content/clips.yaml') }}
+          restore-keys: clips-
+
+      - name: Descargar vídeos de fondo
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python -m islaparaiso clips --todos --muestrario build/muestrario-clips.jpg
+
+      - name: Generar web y piezas
+        run: python -m islaparaiso build --out dist --cache .render-cache --strict
+
+      - name: Muestrario de clips en la web (para revisarlo sin descargar nada)
+        run: |
+          if [ -f build/muestrario-clips.jpg ]; then
+            mkdir -p dist/media/_clips && cp build/muestrario-clips.jpg dist/media/_clips/muestrario.jpg
+          fi
+
+      - name: Publicar en la rama gh-pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b gh-pages
+          git config user.name "islaparaiso-autopilot"
+          git config user.email "islaparaiso-autopilot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Web y piezas (${GITHUB_SHA::7})"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages

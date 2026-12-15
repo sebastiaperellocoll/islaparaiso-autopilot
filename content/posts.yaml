@@ -1,0 +1,15 @@
+publicaciones:
+- id: hola-isla-paraiso
+  titulo: "Presentación"
+  tema: marca
+  formato: imagen
+  primero: true
+  diapositivas:
+    - plantilla: portada
+      etiqueta: "¡Hola!"
+      titulo: "Somos *Isla Paraíso*."
+      fondo: pizarra
+  texto:
+    gancho: "¡Hola! Somos Isla Paraíso Properties."
+    cuerpo: "Agencia inmobiliaria en Inca."
+    en: "Hello! We are Isla Paraíso Properties."

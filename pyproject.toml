@@ -1,0 +1,21 @@
+[project]
+name = "islaparaiso-autopilot"
+version = "1.0.0"
+description = "Creación y publicación automática de contenidos de Instagram para Isla Paraíso Properties"
+requires-python = ">=3.11"
+dependencies = ["Jinja2>=3.1", "PyYAML>=6.0", "requests>=2.31", "Pillow>=10.0", "playwright>=1.45", "cryptography>=42"]
+
+[project.scripts]
+islaparaiso = "islaparaiso.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["slow: genera piezas con el navegador (más lento)"]

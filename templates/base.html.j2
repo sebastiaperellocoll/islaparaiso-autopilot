@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>{{ post.id }} · {{ index }}</title>
+<style>
+@font-face { font-family: 'Merriweather'; font-style: normal; font-weight: 300 900; src: url('{{ fonts }}/merriweather-latin-standard-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Merriweather'; font-style: italic; font-weight: 300 900; src: url('{{ fonts }}/merriweather-latin-standard-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 100 900; src: url('{{ fonts }}/montserrat-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0; }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 100 900; src: url('{{ fonts }}/montserrat-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215; }
+{% include "post.css" %}
+:root { --t: {{ tema.color }}; --t-suave: {{ tema.suave }}; --t-copa: {{ tema.copa }}; --t-claro: {{ tema.claro }}; --t-sobre: {{ tema.sobre }}; }
+</style>
+</head>
+<body class="fmt-{{ fmt }} bg-{{ bg }} tpl-{{ slide.template }}{% if not dibujo %} sin-dibujo{% endif %}">
+<div class="lienzo">
+  <header class="cab">
+    <div class="logo">{{ logo|safe }}</div>
+    {% if rotulo_tema %}<div class="tema"><span class="arbolito"></span>{{ rotulo_tema }}</div>{% endif %}
+  </header>
+  <main class="main"><div class="texto">
+{% block texto %}{% endblock %}
+  </div></main>
+{% block extra %}{% endblock %}
+  {% if dibujo %}<div class="caja-dibujo" data-max="{{ dibujo_max }}" data-min="{{ dibujo_min }}">{{ dibujo|safe }}</div>{% endif %}
+  {% if fmt == "vertical" %}<div class="bancales"><svg viewBox="0 0 1080 394" preserveAspectRatio="none"><path d="M0 92 A1500 1500 0 0 1 1080 372 M0 214 A1120 1120 0 0 1 760 420 M0 330 A800 800 0 0 1 420 440"/></svg></div>{% endif %}
+  <footer class="pie">
+    <span class="legal">{{ legal }}</span>
+    {% if total > 1 %}{% if index == 1 %}<span class="desliza">Desliza &rarr;</span>{% else %}<span class="cuenta">{{ index }}/{{ total }}</span>{% endif %}{% endif %}
+  </footer>
+</div>
+<script>
+{% include "ajuste.js" %}
+</script>
+</body>
+</html>

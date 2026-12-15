@@ -1,0 +1,8 @@
+{% extends "base.html.j2" %}
+{% block texto %}
+    {% if s.etiqueta %}<div class="etiqueta">{{ s.etiqueta }}</div>{% endif %}
+    {% if s.titulo %}<h2 class="titulo" data-fit>{{ s.titulo|rich }}</h2>{% endif %}
+    {% if s.cuerpo %}<p class="cuerpo" data-fit>{{ s.cuerpo|rich }}</p>{% endif %}
+    {% if s.ingles %}<p class="ingles" data-fit><b>EN</b><span>{{ s.ingles|rich }}</span></p>{% endif %}
+    {% if s.fuente %}<p class="fuente">Fuente: {{ s.fuente }}</p>{% endif %}
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "base.html.j2" %}
+{% block texto %}
+    {% if s.etiqueta %}<div class="etiqueta">{{ s.etiqueta }}</div>{% endif %}
+    {% if s.titulo %}<h2 class="titulo" data-fit>{{ s.titulo|rich }}</h2>{% endif %}
+    <ul class="filas">
+    {% for p in s.puntos %}
+      <li class="fila" data-fit>{% if s.numerada is not false %}<span class="n">{{ loop.index + (s.desde_n or 1) - 1 }}</span>{% else %}<span class="arbolito"></span>{% endif %}<span>{{ p|rich }}</span></li>
+    {% endfor %}
+    </ul>
+    {% if s.nota %}<p class="nota" data-fit>{{ s.nota|rich }}</p>{% endif %}
+    {% if s.fuente %}<p class="fuente">Fuente: {{ s.fuente }}</p>{% endif %}
+{% endblock %}

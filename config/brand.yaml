@@ -1,0 +1,153 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  ISLA PARAÍSO PROPERTIES · marca, contacto, colores y publicación
+#  Todo el sistema (imágenes, reels, textos, página de enlaces y publicación) lee este archivo.
+#  Las líneas con  ⚠  son las que conviene revisar.
+# ─────────────────────────────────────────────────────────────────────────────
+
+marca:
+  nombre: "Isla Paraíso Properties"
+  descriptor: "Agencia inmobiliaria en Mallorca"
+  instagram_usuario: "islaparaiso.properties"
+  # Texto recomendado para la biografía de Instagram (máx. 150 caracteres).
+  bio_instagram: "Vender, comprar y alquilar en Mallorca 🏡 Inmobiliaria en Inca · Property in Mallorca 🇬🇧 Te ayudamos, paso a paso 👇"
+  web: "https://www.islaparaisoproperties.com"
+
+# Dirección pública donde GitHub Pages deja las imágenes, los reels y la página de enlaces.
+# Instagram descarga las piezas desde aquí. Si algún día usáis un subdominio propio
+# (p. ej. https://enlaces.islaparaisoproperties.com), se cambia solo esta línea.
+publicacion:
+  url_base: "https://sebastiaperellocoll.github.io/islaparaiso-autopilot"
+
+empresa:
+  # ⚠ Nombre legal (S.L. o autónomo) y NIF: la ley (art. 10 LSSI) pide que estén en la página de enlaces.
+  razon_social: ""
+  nif: ""
+  # Solo si os inscribís en el Registro oficial de agentes inmobiliarios de las Illes Balears: poned aquí
+  # el número y saldrá solo en todas las imágenes y textos (los inscritos deben mostrarlo en su publicidad).
+  registro_agentes: ""
+  domicilio: "C/ Bisbe Llompart, 40 · 07300 Inca (Illes Balears)"
+  ubicacion: "Inca, Mallorca"
+  telefono: "670 96 94 27"
+  telefono_e164: "+34670969427"
+  # ⚠ Si ese móvil tiene WhatsApp, poned "+34670969427" y aparece el botón en la página de enlaces.
+  whatsapp_e164: ""
+  email: "hola@islaparaisoproperties.com"
+
+# Destinos de la página de enlaces (link en bio).
+enlaces:
+  venta: "https://www.islaparaisoproperties.com/propiedades-venta/"
+  alquiler: "https://www.islaparaisoproperties.com/propiedades-alquiler/"
+  contacto: "https://www.islaparaisoproperties.com/contacto/"
+
+utm:
+  source: "instagram"
+  medium: "social"
+  campaign_prefix: "islaparaiso"
+
+# Temas de las publicaciones. Cada uno tiene el color de algo de una casa mallorquina.
+#   color  fondo de color y acentos sobre claro · suave  fondo claro del tema
+#   copa   relleno del dibujo sobre claro · claro  relleno sobre pizarra · sobre  acento sobre «color»
+temas:
+  vender:        # teja
+    nombre: "Vender"
+    color: "#A34A2B"
+    suave: "#F2E1D8"
+    copa: "#D98E6C"
+    claro: "#C9714E"
+    sobre: "#FFD9A8"
+    cta: "Pide una valoración"
+    boton: "Pide una valoración"
+    cta_en: "Ask us for a valuation"
+    emoji: "🏡"
+  comprar:       # mar
+    nombre: "Comprar"
+    color: "#1F5B79"
+    suave: "#DCE8EE"
+    copa: "#8DB7CC"
+    claro: "#4E8CAB"
+    sobre: "#FFE0A6"
+    cta: "Cuéntanos qué buscas"
+    boton: "Cuéntanos qué buscas"
+    cta_en: "Tell us what you're looking for"
+    emoji: "🔑"
+  alquilar:      # persiana
+    nombre: "Alquilar"
+    color: "#3A654C"
+    suave: "#DEE9E1"
+    copa: "#93B7A0"
+    claro: "#5F9176"
+    sobre: "#FFE0A6"
+    cta: "Cuéntanos tu caso"
+    boton: "Cuéntanos tu caso"
+    cta_en: "Tell us about your case"
+    emoji: "🏠"
+  extranjeros:   # buganvilla
+    nombre: "International"
+    color: "#8C3058"
+    suave: "#F2DEE7"
+    copa: "#CF8FAB"
+    claro: "#B45A82"
+    sobre: "#FFDCA6"
+    cta: "Escríbenos, te ayudamos en español o en inglés"
+    boton: "Escríbenos · Write to us"
+    cta_en: "Write to us in English or Spanish"
+    emoji: "🌍"
+  mallorca:      # marès, la piedra arenisca de la isla
+    nombre: "Mallorca"
+    color: "#8F6420"
+    suave: "#F4E9D4"
+    copa: "#E3BE82"
+    claro: "#C39A57"
+    sobre: "#FFE3B0"
+    cta: "Cuéntanos qué buscas en la isla"
+    boton: "Cuéntanos qué buscas"
+    cta_en: "Tell us what you're looking for on the island"
+    emoji: "🌿"
+  marca:         # pizarra, el color del logotipo
+    nombre: "Isla Paraíso"
+    color: "#31373E"
+    suave: "#E3E8E8"
+    copa: "#B4BDBC"
+    claro: "#8E9A99"
+    sobre: "#E3BE82"
+    cta: "Escríbenos"
+    boton: "Escríbenos"
+    cta_en: "Write to us"
+    emoji: "👋"
+
+legal:
+  # Pie de todas las imágenes. Si hay empresa.registro_agentes, el número se añade solo.
+  pie_imagen: "Isla Paraíso Properties · Agencia inmobiliaria · Inca, Mallorca"
+  # Última línea de todos los textos de Instagram.
+  pie_texto: >-
+    Isla Paraíso Properties, agencia inmobiliaria en Inca (Mallorca). Información general, no es
+    asesoramiento legal ni fiscal: consulta tu caso. / General information, not legal or tax advice.
+
+instagram:
+  # El host se elige solo según el token: «IG…» → graph.instagram.com (60 días, se renueva solo);
+  # «EAA…» → graph.facebook.com (usuario del sistema, no caduca).
+  api_host: "graph.instagram.com"
+  api_version: "v25.0"
+  # Música de los reels con la API de audio de Instagram (solo con token «EAA…»). Son canciones
+  # instrumentales del catálogo autorizado de Instagram. Una pieza puede pedir otra búsqueda con
+  # «musica: "piano"» o quitarla con «musica: false». Si algo falla, el reel sale sin música.
+  musica_reels:
+    activa: true
+    fijas:
+      vender:      ["1579921342191993", "1704551184273568", "9513789255356881"]   # Motive · Waves · Power On
+      comprar:     ["177945734116924", "1598698241796540", "4067782200155864"]    # Beautiful · Acoustic Daybreak · Morning Magic
+      alquilar:    ["1540755600953104", "617195401283615", "976299230340697"]     # Stardust · Catch The Spirit · Someday
+      extranjeros: ["1704551184273568", "1598698241796540", "617195401283615"]    # Waves · Acoustic Daybreak · Catch The Spirit
+      mallorca:    ["1598698241796540", "4067782200155864", "1540755600953104"]   # Acoustic Daybreak · Morning Magic · Stardust
+      marca:       ["1579921342191993", "976299230340697", "177945734116924"]     # Motive · Someday · Beautiful
+    busquedas:
+      vender: "uplifting"
+      comprar: "acoustic"
+      alquilar: "acoustic"
+      extranjeros: "acoustic"
+      mallorca: "acoustic guitar"
+      marca: "uplifting"
+  # Los vídeos son reales y las imágenes, diseños gráficos. Si un día publicáis imágenes o vídeos
+  # generados con IA, ponedlo a true.
+  marcar_contenido_ia: false
+  max_hashtags: 5   # Instagram admite como máximo 5 por publicación

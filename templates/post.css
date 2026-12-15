@@ -1,0 +1,251 @@
+/* ─────────────────────────────────────────────────────────────
+   Isla Paraíso Properties · piezas de Instagram
+   Feed 1080×1350 (4:5) y vertical 1080×1920 (9:16)
+
+   La idea: el trazo del logotipo sale del logotipo. En cada pieza hay una línea de suelo de lado a
+   lado (la misma en todas las diapositivas) y sobre ella se apoya un dibujo de línea con un solo
+   relleno, como la copa del árbol del logotipo. Cada tema tiene el color de algo de una casa
+   mallorquina: teja (vender), mar (comprar), persiana (alquilar), buganvilla (desde fuera), marès.
+   ───────────────────────────────────────────────────────────── */
+:root {
+  --pizarra: #31373E;
+  --pizarra-2: #59626B;
+  --cal: #F7F7F3;
+  --niebla: #E3E8E8;
+  --salvia: #B4BDBC;
+  --mares: #E3BE82;
+  --serif: 'Merriweather', Georgia, serif;
+  --sans: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --pad-x: 88px;
+  --pad-top: 70px;
+  --pie: 108px;          /* alto de lo que queda bajo la línea de suelo */
+  --trazo: 6px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; }
+body {
+  font-family: var(--sans);
+  font-weight: 500;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+  font-feature-settings: "kern", "liga", "lnum";
+}
+
+.lienzo {
+  position: relative;
+  width: 100vw; height: 100vh;
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  padding-top: var(--pad-top);
+  background: var(--bg);
+  color: var(--fg);
+}
+/* Vertical: márgenes de seguridad para la interfaz de Instagram */
+.fmt-vertical { --pad-x: 92px; --pad-top: 250px; --pie: 400px; }
+
+/* ── Fondos ───────────────────────────────────────────────── */
+.bg-cal     { --bg: var(--cal);    --fg: var(--pizarra); --fg-2: var(--pizarra-2); --acento: var(--t); --linea: var(--pizarra); --copa: var(--t-copa); --hilo: rgba(49,55,62,.20); }
+.bg-niebla  { --bg: var(--niebla); --fg: var(--pizarra); --fg-2: #505961; --acento: var(--t); --linea: var(--pizarra); --copa: var(--t-copa); --hilo: rgba(49,55,62,.22); }
+.bg-suave   { --bg: var(--t-suave); --fg: var(--pizarra); --fg-2: #4C555D; --acento: var(--t); --linea: var(--pizarra); --copa: var(--t-copa); --hilo: rgba(49,55,62,.22); }
+.bg-pizarra { --bg: var(--pizarra); --fg: var(--cal); --fg-2: rgba(247,247,243,.80); --acento: var(--mares); --linea: var(--cal); --copa: var(--t-claro); --hilo: rgba(247,247,243,.26); }
+.bg-color   { --bg: var(--t); --fg: #fff; --fg-2: rgba(255,255,255,.88); --acento: var(--t-sobre); --linea: #fff; --copa: rgba(255,255,255,.34); --hilo: rgba(255,255,255,.34); }
+
+/* ── Cabecera ─────────────────────────────────────────────── */
+.cab {
+  position: relative; z-index: 3;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 var(--pad-x);
+  height: 88px; flex: 0 0 auto;
+}
+.logo svg { height: 88px; width: auto; display: block; }
+.tema {
+  display: inline-flex; align-items: center; gap: 14px;
+  font-size: 23px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase;
+  color: var(--fg);
+}
+.arbolito { display: inline-block; flex: 0 0 auto; width: 17px; height: 22px; border-radius: 50%; background: var(--punto); }
+.bg-cal, .bg-niebla, .bg-suave { --punto: var(--t); }
+.bg-pizarra, .bg-color, .bg-video { --punto: var(--mares); }
+
+/* ── Cuerpo ───────────────────────────────────────────────── */
+.main {
+  position: relative; z-index: 2;
+  flex: 1 1 auto; min-height: 0;
+  padding: 0 var(--pad-x);
+  display: flex; flex-direction: column;
+  overflow: hidden;
+}
+.texto { flex: 0 0 auto; padding-top: 52px; }
+.fmt-vertical .texto { padding-top: 84px; }
+.sin-dibujo .main { justify-content: center; }
+.sin-dibujo .texto { padding-top: 24px; padding-bottom: 24px; }
+
+.caja-dibujo {
+  position: absolute; z-index: 1; left: var(--pad-x); right: var(--pad-x); bottom: var(--pie);
+  display: flex; align-items: flex-end; justify-content: flex-end;
+  pointer-events: none;
+}
+.dibujo { display: block; height: var(--alto, 0px); width: auto; overflow: visible; }
+.dibujo .l { fill: none; stroke: var(--linea); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.dibujo .t { fill: var(--bg); }
+.dibujo .c { fill: var(--copa); stroke: none; }
+.dibujo .c.l { stroke: var(--linea); }
+.dibujo .r { fill: var(--linea); font-family: var(--sans); font-weight: 700; }
+
+/* ── Línea de suelo y pie ─────────────────────────────────── */
+.pie {
+  position: relative; z-index: 3;
+  flex: 0 0 auto; height: var(--pie);
+  border-top: var(--trazo) solid var(--linea);
+  padding: 34px var(--pad-x) 0;
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 24px;
+  font-size: 22px; line-height: 1.3; font-weight: 500; color: var(--fg-2);
+}
+.fmt-vertical .pie { padding-top: 30px; font-size: 23px; }
+.pie .cuenta { font-weight: 700; color: var(--fg); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.pie .desliza { font-weight: 700; color: var(--fg); letter-spacing: .02em; white-space: nowrap; }
+/* Bancales bajo la línea de suelo, solo en vertical */
+.bancales { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--pie) - var(--trazo)); overflow: hidden; z-index: 2; opacity: .30; }
+.bancales svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.bancales path { fill: none; stroke: var(--linea); stroke-width: 5; }
+
+/* ── Tipografía ───────────────────────────────────────────── */
+.etiqueta {
+  display: flex; align-items: center; gap: 16px;
+  font-size: 26px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--acento);
+  margin-bottom: 30px;
+}
+.titulo {
+  font-family: var(--serif);
+  font-weight: 760;
+  font-variation-settings: "opsz" 144, "wdth" 90;
+  font-size: 80px; line-height: 1.1; letter-spacing: -.012em; word-spacing: .05em;
+  color: var(--fg);
+  text-wrap: balance;
+}
+.titulo em, .cita em, .num em {
+  font-style: italic; font-weight: 700;
+  font-variation-settings: "opsz" 144, "wdth" 90;
+  color: var(--acento);
+}
+.bg-color .titulo em { color: var(--t-sobre); }
+.sub { font-size: 37px; line-height: 1.4; color: var(--fg-2); margin-top: 32px; text-wrap: pretty; }
+.cuerpo { font-size: 38px; line-height: 1.44; color: var(--fg); margin-top: 34px; text-wrap: pretty; }
+.cuerpo strong, .sub strong, .fila strong { font-weight: 700; }
+.ingles { display: flex; align-items: baseline; gap: 16px; font-size: 31px; line-height: 1.36; font-weight: 500; color: var(--fg-2); margin-top: 30px; text-wrap: pretty; }
+.ingles b { font-size: 21px; font-weight: 700; letter-spacing: .12em; color: var(--fg); border: 2.5px solid currentColor; border-radius: 5px; padding: 3px 8px 2px 9px; transform: translateY(-3px); }
+.nota { font-size: 27px; line-height: 1.4; color: var(--fg-2); margin-top: 26px; text-wrap: pretty; }
+.fuente { font-size: 23px; line-height: 1.36; color: var(--fg-2); margin-top: 30px; }
+
+/* ── Portada ──────────────────────────────────────────────── */
+.tpl-portada .titulo { font-size: 106px; line-height: 1.07; }
+.fmt-vertical.tpl-portada .titulo { font-size: 122px; }
+
+/* ── Dato ─────────────────────────────────────────────────── */
+.num {
+  font-family: var(--serif); font-weight: 800;
+  font-variation-settings: "opsz" 144, "wdth" 88;
+  font-size: 270px; line-height: 1; letter-spacing: -.045em;
+  font-feature-settings: "lnum", "kern";
+  color: var(--acento);
+  display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 26px;
+  margin-top: -14px;
+}
+.num .ud { font-size: 82px; font-weight: 700; letter-spacing: -.02em; color: var(--fg); }
+.tpl-dato .cuerpo { font-size: 42px; line-height: 1.4; margin-top: 26px; }
+
+/* ── Lista ────────────────────────────────────────────────── */
+.filas { list-style: none; margin-top: 40px; }
+.fila {
+  display: flex; align-items: baseline; gap: 30px;
+  font-size: 37px; line-height: 1.34; color: var(--fg);
+  padding: 22px 0;
+  border-top: 2px solid var(--hilo);
+}
+.fila:last-child { border-bottom: 2px solid var(--hilo); }
+.fila .n { flex: 0 0 46px; font-family: var(--serif); font-weight: 800; font-variation-settings: "opsz" 60, "wdth" 90; font-size: 1.12em; color: var(--acento); font-feature-settings: "lnum"; }
+.fila .arbolito { align-self: flex-start; margin-top: .42em; }
+.fila span:last-child { text-wrap: pretty; }
+
+/* ── Mito / realidad: la pieza se parte en dos ────────────── */
+.tpl-mito .main { flex: 1 1 0; }
+.tpl-mito .texto { padding-top: 46px; }
+.rotulo { display: flex; align-items: center; gap: 16px; font-size: 26px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 24px; color: var(--fg-2); }
+.mito-txt { font-family: var(--serif); font-style: italic; font-weight: 600; font-variation-settings: "opsz" 144, "wdth" 92; font-size: 68px; line-height: 1.18; letter-spacing: -.006em; word-spacing: .06em; color: var(--fg); text-wrap: balance; }
+.realidad {
+  position: relative; z-index: 2; flex: 1.06 1 0; min-height: 0; overflow: hidden;
+  background: var(--t); color: #fff;
+  border-top: var(--trazo) solid var(--pizarra);
+  padding: 46px var(--pad-x) 0;
+}
+.realidad .rotulo { color: rgba(255,255,255,.86); }
+.realidad .arbolito { background: var(--mares); }
+.real-txt { font-family: var(--serif); font-weight: 720; font-variation-settings: "opsz" 144, "wdth" 92; font-size: 58px; line-height: 1.22; letter-spacing: -.006em; word-spacing: .04em; text-wrap: balance; }
+.real-mas { font-size: 33px; line-height: 1.42; margin-top: 22px; color: rgba(255,255,255,.92); text-wrap: pretty; }
+.realidad .fuente { color: rgba(255,255,255,.80); margin-top: 22px; }
+.tpl-mito .pie { background: var(--t); border-top: 0; color: rgba(255,255,255,.82); padding-top: 26px; }
+.tpl-mito .pie .cuenta, .tpl-mito .pie .desliza { color: #fff; }
+.tpl-mito .bancales { display: none; }
+.tpl-mito .caja-dibujo { bottom: auto; }
+
+/* ── Frase ────────────────────────────────────────────────── */
+.cita { font-family: var(--serif); font-style: italic; font-weight: 640; font-variation-settings: "opsz" 144, "wdth" 92; font-size: 98px; line-height: 1.12; letter-spacing: -.01em; word-spacing: .07em; color: var(--fg); text-wrap: balance; }
+.cita em { font-style: normal; font-weight: 780; }
+.firma { margin-top: 34px; font-size: 29px; font-weight: 600; color: var(--fg-2); }
+
+/* ── Compara ──────────────────────────────────────────────── */
+.cols { display: flex; margin-top: 42px; }
+.col { flex: 1 1 0; padding-right: 34px; }
+.col + .col { padding: 0 0 0 36px; border-left: 2px solid var(--hilo); }
+.col h3 { font-family: var(--serif); font-weight: 760; font-variation-settings: "opsz" 100, "wdth" 90; font-size: 45px; line-height: 1.14; letter-spacing: -.006em; color: var(--acento); padding-bottom: 8px; }
+.col ul { list-style: none; }
+.col li { font-size: 33px; line-height: 1.34; padding: 19px 0; border-top: 2px solid var(--hilo); text-wrap: pretty; }
+
+/* ── Cierre ───────────────────────────────────────────────── */
+.tpl-cta .titulo { font-size: 98px; line-height: 1.08; }
+.boton {
+  display: inline-flex; align-items: center; gap: 20px;
+  margin-top: 44px; padding: 28px 36px 28px 38px; border-radius: 6px;
+  font-size: 37px; font-weight: 700; letter-spacing: -.01em;
+  background: var(--bt); color: var(--bt-fg);
+}
+.bg-pizarra, .bg-color, .bg-video { --bt: #fff; --bt-fg: var(--pizarra); }
+.bg-cal, .bg-niebla, .bg-suave { --bt: var(--pizarra); --bt-fg: var(--cal); }
+.pista { margin-top: 26px; font-size: 29px; line-height: 1.5; font-weight: 600; color: var(--fg); }
+.pista span { color: var(--fg-2); font-weight: 500; }
+
+/* ── Vertical ─────────────────────────────────────────────── */
+.fmt-vertical .titulo { font-size: 92px; }
+.fmt-vertical.tpl-cta .titulo { font-size: 110px; }
+.fmt-vertical .num { font-size: 300px; }
+.fmt-vertical .cuerpo { font-size: 42px; }
+.fmt-vertical .fila { font-size: 41px; padding: 26px 0; }
+.fmt-vertical .mito-txt { font-size: 76px; }
+.fmt-vertical .real-txt { font-size: 66px; }
+.fmt-vertical .real-mas { font-size: 37px; }
+.fmt-vertical.tpl-mito { --pie: 330px; }
+.fmt-vertical .col li { font-size: 36px; }
+
+/* ── Vídeo real de fondo (reels) ──────────────────────────────
+   La diapositiva se captura transparente y va encima del vídeo. Se oscurece solo la franja del
+   logotipo y la del texto: en medio, la casa o el paisaje se ven tal cual. */
+.bg-video { --bg: transparent; --fg: #fff; --fg-2: rgba(255,255,255,.92); --acento: var(--mares); --linea: rgba(255,255,255,.9); --copa: rgba(255,255,255,.4); --hilo: rgba(255,255,255,.4); }
+.bg-video .lienzo::before {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: linear-gradient(180deg,
+    rgba(30,36,42,.66) 0%, rgba(30,36,42,.52) 12%, rgba(30,36,42,.34) 19%, rgba(30,36,42,0) 29%,
+    rgba(30,36,42,0) calc(var(--texto, 54%) - 15%),
+    rgba(30,36,42,.50) var(--texto, 54%),
+    rgba(30,36,42,.80) calc(var(--texto, 54%) + 14%),
+    rgba(30,36,42,.90) 100%);
+}
+.bg-video .main { justify-content: flex-end !important; }
+.bg-video .texto { padding-bottom: 46px; }
+.bg-video .caja-dibujo, .bg-video .bancales { display: none; }
+.bg-video .titulo, .bg-video .cuerpo, .bg-video .sub, .bg-video .etiqueta, .bg-video .num, .bg-video .tema, .bg-video .ingles { text-shadow: 0 1px 26px rgba(24,30,36,.5); }
+.bg-video .pie { --trazo: 4px; }
+.fmt-vertical.bg-video .titulo { font-size: 90px; }
+.fmt-vertical.bg-video.tpl-portada .titulo { font-size: 112px; }
+.fmt-vertical.bg-video .num { font-size: 250px; }

@@ -1,0 +1,19 @@
+# Conjuntos de hashtags. Cada publicación usa el de su asunto («hashtags:») o, si no tiene, el de su tema,
+# más los de «siempre». Instagram admite como máximo 5 por publicación y los usa sobre todo para entender
+# de qué va la pieza: mejor pocos y concretos. Los de cada lista mezclan castellano e inglés.
+siempre: ["#islaparaisoproperties"]
+
+vender: ["#vendercasa", "#inmobiliariamallorca", "#mallorca", "#sellingahome"]
+comprar: ["#comprarcasa", "#casasmallorca", "#mallorcaproperty", "#mallorca"]
+alquilar: ["#alquiler", "#alquilermallorca", "#propietarios", "#mallorca"]
+extranjeros: ["#mallorcaproperty", "#movingtospain", "#livinginmallorca", "#buyingahome"]
+mallorca: ["#mallorca", "#pueblosdemallorca", "#livinginmallorca", "#mallorcalife"]
+marca: ["#inmobiliariamallorca", "#inca", "#mallorca", "#mallorcaproperty"]
+
+impuestos: ["#vendercasa", "#impuestos", "#plusvalia", "#inmobiliariamallorca"]
+papeles: ["#escritura", "#comprarcasa", "#vendercasa", "#inmobiliariamallorca"]
+herencia: ["#herencia", "#vendercasa", "#familia", "#inmobiliariamallorca"]
+hipoteca: ["#hipoteca", "#comprarcasa", "#primeravivienda", "#mallorca"]
+rustico: ["#fincarustica", "#fincasmallorca", "#mallorcafinca", "#comprarcasa"]
+arquitectura: ["#arquitecturamallorquina", "#casasconencanto", "#mallorca", "#mediterraneanhome"]
+pueblos: ["#pueblosdemallorca", "#inca", "#visitmallorca", "#livinginmallorca"]

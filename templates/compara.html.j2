@@ -1,0 +1,17 @@
+{% extends "base.html.j2" %}
+{% block texto %}
+    {% if s.etiqueta %}<div class="etiqueta">{{ s.etiqueta }}</div>{% endif %}
+    <h2 class="titulo" data-fit>{{ s.titulo|rich }}</h2>
+    <div class="cols">
+      <div class="col">
+        <h3 data-fit>{{ s.izquierda.titulo }}</h3>
+        <ul>{% for p in s.izquierda.puntos %}<li data-fit>{{ p|rich }}</li>{% endfor %}</ul>
+      </div>
+      <div class="col">
+        <h3 data-fit>{{ s.derecha.titulo }}</h3>
+        <ul>{% for p in s.derecha.puntos %}<li data-fit>{{ p|rich }}</li>{% endfor %}</ul>
+      </div>
+    </div>
+    {% if s.nota %}<p class="nota" data-fit>{{ s.nota|rich }}</p>{% endif %}
+    {% if s.fuente %}<p class="fuente">Fuente: {{ s.fuente }}</p>{% endif %}
+{% endblock %}

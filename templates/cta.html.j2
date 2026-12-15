@@ -1,0 +1,9 @@
+{% extends "base.html.j2" %}
+{% block texto %}
+    {% if s.etiqueta %}<div class="etiqueta">{{ s.etiqueta }}</div>{% endif %}
+    <h2 class="titulo" data-fit>{{ (s.titulo or "¿Hablamos?")|rich }}</h2>
+    {% if s.texto %}<p class="sub" data-fit>{{ s.texto|rich }}</p>{% endif %}
+    {% if s.ingles %}<p class="ingles" data-fit><b>EN</b><span>{{ s.ingles|rich }}</span></p>{% endif %}
+    <div class="boton"><span>{{ s.boton or tema.boton }}</span><span>&rarr;</span></div>
+    <p class="pista"><span>{{ s.pista or "Enlace en la bio" }} &nbsp;·&nbsp;</span> {{ brand.empresa.telefono }}</p>
+{% endblock %}

@@ -1,0 +1,37 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Franjas de publicación (hora de Mallorca). Mismo ritmo que Te Cubrimos: 6 por semana,
+#  alternando estáticas (imagen o carrusel) y vídeos (reels con vídeo real), un día cada cosa:
+#  lun estática · mar vídeo · mié estática · jue vídeo · vie estática · sáb vídeo.
+#  Va media hora desplazado para que las dos cuentas no publiquen a la vez.
+#
+#  El publicador está programado cada 30 minutos, aunque GitHub a veces tarda hasta 2 horas en
+#  lanzarlo: si llega antes de una franja, espera a su hora exacta; si llega después, publica la
+#  siguiente pieza de la cola mientras la franja siga abierta.
+# ─────────────────────────────────────────────────────────────────────────────
+zona_horaria: "Europe/Madrid"
+
+# Minutos que la franja sigue abierta tras su hora, por si GitHub lanza tarde el publicador.
+ventana_minutos: 180
+
+# Días: lun, mar, mie, jue, vie, sab, dom · formatos: imagen, carrusel, reel, historia
+franjas:
+  - dias: [lun, mie, vie]
+    hora: "14:00"
+    formatos: [imagen, carrusel]
+  - dias: [mar, jue]
+    hora: "20:00"
+    formatos: [reel]
+  - dias: [sab]
+    hora: "11:30"
+    formatos: [reel]
+
+# No publicar en estos días (festivos, luto, vacaciones…). Formato AAAA-MM-DD.
+pausas:
+  - "2026-12-24"
+  - "2026-12-25"
+  - "2026-12-31"
+  - "2027-01-01"
+  - "2027-01-06"
+
+# Si es true, el sistema no publica nada (interruptor de emergencia).
+pausa_total: false

@@ -1,0 +1,393 @@
+clips:
+  faro-capdepera:
+    pexels: 18468317
+    autor: null
+    pagina: https://www.pexels.com/video/lighthouse-aerial-view-18468317/
+    descripcion: Faro sobre un acantilado, a vista de dron.
+    temas:
+    - mallorca
+    - extranjeros
+  acantilado-pinos:
+    pexels: 37964111
+    autor: null
+    pagina: https://www.pexels.com/video/stunning-coastal-cliffs-and-crystal-blue-sea-37964111/
+    descripcion: Acantilado rojizo con pinos y agua turquesa.
+    temas:
+    - mallorca
+    - extranjeros
+  faro-mar:
+    pexels: 31059888
+    autor: null
+    pagina: https://www.pexels.com/video/stunning-coastal-view-with-lighthouse-and-ocean-31059888/
+    descripcion: Costa con faro y mar.
+    temas:
+    - mallorca
+  puerto-palma:
+    pexels: 32952349
+    autor: null
+    pagina: https://www.pexels.com/video/aerial-view-of-vibrant-marina-in-palma-de-mallorca-32952349/
+    descripcion: Puerto de Palma desde el aire.
+    temas:
+    - extranjeros
+    - mallorca
+  catedral-palma:
+    pexels: 30114864
+    autor: null
+    pagina: https://www.pexels.com/video/aerial-view-of-palma-cathedral-mallorca-30114864/
+    descripcion: La Seu de Palma desde el aire.
+    temas:
+    - mallorca
+    - extranjeros
+  costa-montana:
+    pexels: 28962387
+    autor: null
+    pagina: https://www.pexels.com/video/scenic-coastal-landscape-with-rocky-mountains-28962387/
+    descripcion: Costa con montañas.
+    temas:
+    - mallorca
+  mallorca-mar:
+    pexels: 18279555
+    autor: null
+    pagina: https://www.pexels.com/video/mallorca-spain-18279555/
+    descripcion: Costa de Mallorca.
+    temas:
+    - mallorca
+  cala-agulla:
+    pexels: 19039377
+    autor: null
+    pagina: https://www.pexels.com/video/aerial-view-cala-agulla-punta-des-gullo-19039377/
+    descripcion: Cala Agulla desde el aire.
+    temas:
+    - mallorca
+    - extranjeros
+  playa-rocosa:
+    pexels: 36229343
+    autor: null
+    pagina: https://www.pexels.com/video/scenic-coastal-view-of-rocky-beach-36229343/
+    descripcion: Playa entre rocas.
+    temas:
+    - mallorca
+  cala-acantilado:
+    pexels: 36229340
+    autor: null
+    pagina: https://www.pexels.com/video/stunning-coastal-cliff-beach-scenery-36229340/
+    descripcion: Cala bajo un acantilado.
+    temas:
+    - mallorca
+  agua-clara:
+    pexels: 18326522
+    autor: null
+    pagina: https://www.pexels.com/video/mallorca-spain-cristal-clear-water-18326522/
+    descripcion: Agua transparente.
+    temas:
+    - mallorca
+    - extranjeros
+  sobre-el-mar:
+    pexels: 18368843
+    autor: null
+    pagina: https://www.pexels.com/video/above-the-blue-sea-18368843/
+    descripcion: Mar azul desde arriba.
+    temas:
+    - mallorca
+  tranvia-soller:
+    pexels: 37805158
+    autor: null
+    pagina: https://www.pexels.com/video/historic-tram-in-picturesque-spanish-town-37805158/
+    descripcion: Tranvía de Sóller.
+    temas:
+    - mallorca
+    - extranjeros
+  plaza-soller:
+    pexels: 37805159
+    autor: null
+    pagina: https://www.pexels.com/video/sunny-cafe-scene-at-mallorca-s-soller-plaza-37805159/
+    descripcion: Plaza de Sóller con terrazas.
+    temas:
+    - mallorca
+    - extranjeros
+  formentor:
+    pexels: 19130499
+    autor: null
+    pagina: https://www.pexels.com/video/aerial-footage-formentor-mallorca-19130499/
+    descripcion: Formentor desde el aire.
+    temas:
+    - mallorca
+  calle-perro:
+    pexels: 16668135
+    autor: null
+    pagina: https://www.pexels.com/video/a-street-with-people-walking-down-it-and-a-dog-16668135/
+    descripcion: Calle de un casco antiguo.
+    temas:
+    - mallorca
+  callejon-pareja:
+    pexels: 16668197
+    autor: null
+    pagina: https://www.pexels.com/video/a-man-and-a-woman-walking-down-an-alleyway-16668197/
+    descripcion: Pareja paseando por un callejón.
+    temas:
+    - mallorca
+  callejon-piedra:
+    pexels: 39659161
+    autor: null
+    pagina: https://www.pexels.com/video/charming-walk-through-rustic-european-alleyway-39659161/
+    descripcion: Paseo por un callejón de piedra.
+    temas:
+    - mallorca
+  balcon-pueblo:
+    pexels: 39206937
+    autor: null
+    pagina: https://www.pexels.com/video/serene-balcony-view-over-historic-european-village-39206937/
+    descripcion: Vista de un pueblo desde un balcón.
+    temas:
+    - mallorca
+  salon-luz:
+    pexels: 5744424
+    autor: Abdullah
+    pagina: https://www.pexels.com/video/modern-house-interior-5744424/
+    descripcion: Salón con mucha luz y plantas.
+    temas:
+    - vender
+    - comprar
+  cocina-abierta:
+    pexels: 7578547
+    autor: Kindel Media
+    pagina: https://www.pexels.com/video/video-of-a-house-interior-7578547/
+    descripcion: Cocina y salón abiertos.
+    temas:
+    - vender
+    - comprar
+  salon-abierto:
+    pexels: 7578545
+    autor: Kindel Media
+    pagina: https://www.pexels.com/video/video-of-the-inside-of-a-house-7578545/
+    descripcion: Salón diáfano.
+    temas:
+    - vender
+    - comprar
+  cocina-comedor:
+    pexels: 3773486
+    autor: Curtis Adams
+    pagina: https://www.pexels.com/video/interior-design-of-a-modern-house-3773486/
+    descripcion: Cocina y comedor.
+    temas:
+    - vender
+    - alquilar
+  salon-comedor:
+    pexels: 11630727
+    autor: Abdullah
+    pagina: https://www.pexels.com/video/showcase-of-modern-home-interior-11630727/
+    descripcion: Salón comedor amplio.
+    temas:
+    - vender
+  casa-ventanales:
+    pexels: 40807457
+    autor: Alef Morais
+    pagina: https://www.pexels.com/video/luxury-modern-home-with-large-windows-40807457/
+    descripcion: Interior con piedra y ventanales.
+    temas:
+    - comprar
+    - vender
+  llaves-pareja:
+    pexels: 7646757
+    autor: Alena Darmel
+    pagina: https://www.pexels.com/video/happy-couple-with-keys-of-their-new-home-7646757/
+    descripcion: Pareja con las llaves de su casa.
+    temas:
+    - comprar
+  llave-mano:
+    pexels: 8293116
+    autor: RDNE Stock project
+    pagina: https://www.pexels.com/video/a-couple-with-a-key-on-their-hands-8293116/
+    descripcion: Pareja con una llave en la mano.
+    temas:
+    - comprar
+    - alquilar
+  mudanza-familia:
+    pexels: 7347874
+    autor: MART PRODUCTION
+    pagina: https://www.pexels.com/video/family-moving-in-to-their-new-house-7347874/
+    descripcion: Familia entrando con cajas.
+    temas:
+    - comprar
+    - alquilar
+  entrega-llaves:
+    pexels: 7646764
+    autor: Alena Darmel
+    pagina: https://www.pexels.com/video/a-realtor-giving-keys-to-a-couple-7646764/
+    descripcion: Entrega de llaves y firma.
+    temas:
+    - comprar
+    - vender
+  plano-llaves:
+    pexels: 7816247
+    autor: null
+    pagina: https://www.pexels.com/video/video-of-house-floor-plan-7816247/
+    descripcion: Plano de una casa con llaves.
+    temas:
+    - comprar
+  llaves-dos:
+    pexels: 8293504
+    autor: RDNE Stock project
+    pagina: https://www.pexels.com/video/couple-holding-house-keys-8293504/
+    descripcion: Pareja sujetando unas llaves.
+    temas:
+    - comprar
+    - alquilar
+  pintar-pared:
+    pexels: 5500751
+    autor: Anastasia Shuraeva
+    pagina: https://www.pexels.com/video/a-couple-painting-a-wall-together-5500751/
+    descripcion: Pareja pintando una pared.
+    temas:
+    - vender
+    - alquilar
+  llaves-casa:
+    pexels: 7817162
+    autor: Pavel Danilyuk
+    pagina: https://www.pexels.com/video/a-realtor-handing-over-the-house-key-7817162/
+    archivo: https://videos.pexels.com/video-files/7817162/7817162-hd_1080_1920_25fps.mp4
+    inicio: 2
+    descripcion: Entrega de llaves de una casa a una pareja.
+    temas:
+    - comprar
+    - alquilar
+    - vender
+  pareja-planos:
+    pexels: 7817201
+    autor: Pavel Danilyuk
+    pagina: https://www.pexels.com/video/couple-planning-their-new-home-7817201/
+    archivo: https://videos.pexels.com/video-files/7817201/7817201-hd_1080_1920_25fps.mp4
+    inicio: 2
+    descripcion: Pareja joven planeando su casa nueva.
+    temas:
+    - comprar
+  calculadora-portatil:
+    pexels: 7688135
+    autor: Kindel Media
+    pagina: https://www.pexels.com/video/a-person-using-a-calculator-7688135/
+    archivo: https://videos.pexels.com/video-files/7688135/7688135-uhd_1440_2560_30fps.mp4
+    inicio: 1
+    descripcion: Manos con calculadora y portátil (sin caras).
+    temas:
+    - vender
+    - comprar
+    - alquilar
+  formulario-carpeta:
+    pexels: 8060739
+    autor: Pavel Danilyuk
+    pagina: https://www.pexels.com/video/close-up-footage-of-a-person-filling-up-the-form-8060739/
+    archivo: https://videos.pexels.com/video-files/8060739/8060739-uhd_2560_1440_25fps.mp4
+    inicio: 1
+    encuadre: 0.5
+    descripcion: Primer plano de una mano escribiendo en un formulario con carpeta (horizontal).
+    temas:
+    - alquilar
+    - vender
+  revisando-papeles:
+    pexels: 7735912
+    autor: Mikhail Nilov
+    pagina: https://www.pexels.com/video/people-discussing-documents-7735912/
+    archivo: https://videos.pexels.com/video-files/7735912/7735912-hd_1080_1920_25fps.mp4
+    inicio: 1
+    descripcion: Dos personas repasan los papeles de una póliza.
+    temas:
+    - vender
+    - comprar
+  reunion-documentos:
+    pexels: 7687773
+    autor: Kindel Media
+    pagina: https://www.pexels.com/video/coworkers-discussing-about-work-7687773/
+    archivo: https://videos.pexels.com/video-files/7687773/7687773-uhd_1440_2560_30fps.mp4
+    inicio: 2
+    descripcion: Dos personas revisando documentos en una oficina luminosa.
+    temas:
+    - marca
+    - vender
+  monedas-euro:
+    pexels: 34263260
+    autor: Just For Music And Film
+    pagina: https://www.pexels.com/video/falling-euro-coins-into-glass-jar-for-savings-34263260/
+    archivo: https://videos.pexels.com/video-files/34263260/14517218_1920_1080_24fps.mp4
+    inicio: 1
+    encuadre: 0.5
+    descripcion: Monedas de euro cayendo en un bote, ahorro (horizontal).
+    temas:
+    - vender
+    - comprar
+  reloj-agujas:
+    pexels: 7034335
+    autor: Tima Miroshnichenko
+    pagina: https://www.pexels.com/video/close-up-of-clock-hands-7034335/
+    archivo: https://videos.pexels.com/video-files/7034335/7034335-hd_1080_1920_25fps.mp4
+    inicio: 1
+    descripcion: Agujas de un reloj en primer plano.
+    temas:
+    - vender
+  mar-atardecer:
+    pexels: 6202759
+    autor: Trippy Clicker
+    pagina: https://www.pexels.com/video/panning-shot-of-the-sea-at-sunset-6202759/
+    archivo: https://videos.pexels.com/video-files/6202759/6202759-hd_1080_1920_30fps.mp4
+    inicio: 2
+    descripcion: Mar en calma al atardecer.
+    temas:
+    - mallorca
+    - extranjeros
+  paseo-amanecer:
+    pexels: 18089046
+    autor: Matthias Groeneveld
+    pagina: https://www.pexels.com/video/a-man-walking-down-a-path-with-the-sun-shining-behind-him-18089046/
+    archivo: https://videos.pexels.com/video-files/18089046/18089046-hd_1080_1920_30fps.mp4
+    inicio: 2
+    descripcion: Persona caminando por un sendero con niebla al amanecer.
+    temas:
+    - mallorca
+  familia-casa-nueva:
+    pexels: 7646536
+    autor: Alena Darmel
+    pagina: https://www.pexels.com/video/a-family-looking-at-a-house-7646536/
+    archivo: https://videos.pexels.com/video-files/7646536/7646536-uhd_1440_2560_25fps.mp4
+    inicio: 0
+    descripcion: Familia abrazada delante de su casa nueva (vídeo corto, 4 s).
+    temas:
+    - comprar
+  explicando-contrato:
+    pexels: 7735909
+    autor: Mikhail Nilov
+    pagina: https://www.pexels.com/video/woman-explaining-the-contract-7735909/
+    archivo: https://videos.pexels.com/video-files/7735909/7735909-hd_1080_1920_25fps.mp4
+    inicio: 2
+    descripcion: Alguien explica un contrato sobre la mesa.
+    temas:
+    - alquilar
+    - comprar
+  firma-casa:
+    pexels: 7646360
+    autor: Alena Darmel
+    pagina: https://www.pexels.com/video/man-signing-a-contract-to-buy-a-house-7646360/
+    archivo: https://videos.pexels.com/video-files/7646360/7646360-uhd_2560_1440_25fps.mp4
+    inicio: 1
+    encuadre: 0.5
+    descripcion: Pareja firmando el contrato de su casa (horizontal).
+    temas:
+    - vender
+    - comprar
+  carpintero:
+    pexels: 6789896
+    autor: Tima Miroshnichenko
+    pagina: https://www.pexels.com/video/carpenter-working-in-the-workshop-6789896/
+    archivo: https://videos.pexels.com/video-files/6789896/6789896-uhd_1440_2560_25fps.mp4
+    inicio: 2
+    descripcion: Carpintero trabajando en su taller.
+    temas:
+    - vender
+    - alquilar
+  paseo-bosque:
+    pexels: 34611148
+    autor: Matthias Groeneveld
+    pagina: https://www.pexels.com/video/serene-morning-walk-in-a-sunlit-forest-34611148/
+    archivo: https://videos.pexels.com/video-files/34611148/14668401_1080_1920_30fps.mp4
+    inicio: 3
+    descripcion: Paseo por un bosque con sol de mañana.
+    temas:
+    - mallorca
