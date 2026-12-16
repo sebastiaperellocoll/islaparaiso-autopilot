@@ -69,6 +69,33 @@ def test_enlaces_internos_y_recursos(sitio):
             assert json.loads(bloque)["@graph"][0]["@type"] == "RealEstateAgent"
 
 
+def test_los_bloques_no_van_dentro_de_un_span(sitio):
+    """HTML válido: un titular, un párrafo o una lista dentro de <span> o de <p> es un error para el validador del W3C."""
+    from html.parser import HTMLParser
+
+    bloques = {"h1", "h2", "h3", "h4", "p", "div", "ul", "ol", "section", "article", "table", "details", "form"}
+
+    class Mirar(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.abiertas, self.mal = [], []
+
+        def handle_starttag(self, tag, attrs):
+            if tag in bloques and {"span", "p"} & set(self.abiertas):
+                self.mal.append((tag, self.getpos()))
+            if tag in bloques | {"span", "a", "svg"}:
+                self.abiertas.append(tag)
+
+        def handle_endtag(self, tag):
+            if tag in self.abiertas:
+                del self.abiertas[len(self.abiertas) - 1 - self.abiertas[::-1].index(tag):]
+
+    for ruta, html in paginas(sitio).items():
+        m = Mirar()
+        m.feed(html)
+        assert not m.mal, (ruta, m.mal[:3])
+
+
 def test_la_pagina_solo_ejecuta_su_propio_codigo(sitio):
     from html import unescape
 

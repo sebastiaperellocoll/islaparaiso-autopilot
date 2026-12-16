@@ -24,6 +24,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .suave{color:var(--gris)}
 .chico{font-size:14.5px;line-height:1.5}
 section{padding:64px 0}
+.bloque{padding:44px 0 64px}
 .fila{display:flex;flex-wrap:wrap;gap:12px}
 /* Botones */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;min-height:52px;padding:12px 22px;border-radius:6px;border:2px solid var(--pizarra);background:var(--pizarra);color:#fff;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer;text-align:center}
@@ -240,6 +241,7 @@ td.n,th.n{text-align:right;padding-right:0;padding-left:14px;white-space:nowrap}
  .pie{padding-bottom:40px}
  .ancho{padding:0 32px}
  section{padding:92px 0}
+ .bloque{padding-bottom:92px}
  .portada{padding-top:0}
  .portada .ancho{grid-template-columns:1.02fr 1fr;gap:56px;align-items:end}
  .portada .txt{padding:70px 0 76px;align-self:center}

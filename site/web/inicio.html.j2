@@ -7,7 +7,7 @@
 </div></div>
 <section><div class="ancho"><div class="cabeza"><h2>{{ x.puertas_titulo|rich }}</h2></div>
   <div class="puertas">{% for k, dib in (('vender','cartel'),('comprar','llave'),('alquilar','ventana'),('extranjeros','maleta')) %}{% set q = x.puertas[k] %}
-    <a class="puerta" style="--c:{{ temas[k].color }}" href="{{ u(k) }}"><span><h3>{{ q.titulo }}</h3><p>{{ q.texto }}</p><span class="mas">{{ t('saber_mas') }} {{ z.flecha() }}</span></span>{{ dibujo(dib) }}</a>{% endfor %}</div></div></section>
+    <a class="puerta" style="--c:{{ temas[k].color }}" href="{{ u(k) }}"><div><h3>{{ q.titulo }}</h3><p>{{ q.texto }}</p><span class="mas">{{ t('saber_mas') }} {{ z.flecha() }}</span></div>{{ dibujo(dib) }}</a>{% endfor %}</div></div></section>
 {% set cs = w.casas_de(i) %}{% if cs %}
 <section class="banda"><div class="ancho"><div class="cabeza lado"><h2>{{ x.casas_titulo|rich }}</h2><a class="btn linea" href="{{ u('venta') }}">{{ t('ver_casas') }} {{ z.flecha() }}</a></div>
   <div class="casas {{ 'una' if cs|length == 1 }}">{% for c in cs[:4] %}{{ z.casa(c) }}{% endfor %}</div></div></section>{% endif %}

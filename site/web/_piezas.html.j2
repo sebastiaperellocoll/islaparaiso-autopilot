@@ -21,17 +21,17 @@
 {% macro nota(n, nivel=3) %}
 <a class="nota" href="{{ n.url }}" style="--c:{{ temas[n.tema].color }};--s:{{ temas[n.tema].suave }};--k:{{ temas[n.tema].copa }}">
   <span class="top">{{ dibujo(n.dibujo) }}</span>
-  <span class="cos"><span class="cat">{{ n.categoria }}</span><h{{ nivel }}>{{ n.a.titulo }}</h{{ nivel }}><time datetime="{{ n.a.fecha }}">{{ n.fecha }}</time></span>
+  <div class="cos"><span class="cat">{{ n.categoria }}</span><h{{ nivel }}>{{ n.a.titulo }}</h{{ nivel }}><time datetime="{{ n.a.fecha }}">{{ n.fecha }}</time></div>
 </a>
 {% endmacro %}
 
 {% macro casa(c, nivel=3) %}
 <a class="casa" href="{{ c.url }}">
   <span class="img">{% if c.fotos %}<img src="{{ base }}/fotos/casas/{{ c.fotos[0] }}.jpg" alt="{{ c.tx.alt }}" loading="lazy" width="1200" height="800">{% else %}{{ dibujo(c.dibujo or 'casa') }}{% endif %}</span>
-  <span class="datos"><span class="sitio">{{ t('prop_venta') if c.operacion == 'venta' else t('prop_alquiler') }} · {{ c.municipio }}</span>
+  <div class="datos"><span class="sitio">{{ t('prop_venta') if c.operacion == 'venta' else t('prop_alquiler') }} · {{ c.municipio }}</span>
   <h{{ nivel }}>{{ c.tx.h1|rich }}</h{{ nivel }}><span>{{ c.tx.resumen }}</span>
   {{ datos_casa(c) }}
-  <span class="precio" style="display:block">{{ c.dinero }}{% if c.operacion != 'venta' %} <small>{{ t('prop_mes') }}</small>{% endif %}</span><span class="mas">{{ t('saber_mas') }} {{ flecha() }}</span></span>
+  <span class="precio" style="display:block">{{ c.dinero }}{% if c.operacion != 'venta' %} <small>{{ t('prop_mes') }}</small>{% endif %}</span><span class="mas">{{ t('saber_mas') }} {{ flecha() }}</span></div>
 </a>
 {% endmacro %}
 
