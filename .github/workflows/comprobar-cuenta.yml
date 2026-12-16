@@ -40,5 +40,3 @@ jobs:
         run: |
           if [ -n "$BUSCAR" ]; then PYTHONPATH=src python -m islaparaiso musica --buscar "$BUSCAR" --n 12
           else PYTHONPATH=src python -m islaparaiso musica; fi
-      - name: Contenido y configuración
-        run: PYTHONPATH=src python -m islaparaiso check

@@ -229,3 +229,15 @@ def test_eleccion_de_musica_por_tema(settings):
     g = MusicGraph()
     c = InstagramClient("1784", "IGTOKEN", session=g, sleep=lambda s: None)
     assert pick_music(c, posts["reel-nie"], settings.brand) == (None, None) and not g.calls
+
+
+def test_avisa_si_el_perfil_no_tiene_el_enlace_de_la_bio(settings):
+    from islaparaiso.__main__ import revisar_perfil
+
+    bueno = settings.brand["publicacion"]["url_base"].rstrip("/") + "/enlaces/"
+    completo = {"name": "Isla Paraíso", "website": bueno.replace("https://www.", "http://").rstrip("/"),
+                "biography": "Hola", "followers_count": 3, "media_count": 0, "profile_picture_url": "x"}
+    assert not [l for l in revisar_perfil(completo, settings) if "⚠" in l]
+    avisos = "\n".join(revisar_perfil({"website": "https://otra.com", "followers_count": 0}, settings))
+    assert bueno in avisos and "La bio está vacía" in avisos and "foto de perfil" in avisos
+    assert revisar_perfil({}, settings) == []   # si Meta no deja leerlo, no se dice nada

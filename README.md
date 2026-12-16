@@ -63,13 +63,15 @@ Las direcciones de la web de antes (`/propiedades-venta/`, `/contacto/`, `/notic
 3. Biografía: la de `config/brand.yaml → marca.bio_instagram`.
 4. Enlace de la bio: `https://www.islaparaisoproperties.com/enlaces/`.
 
-### 3. Conecta Instagram (igual que con Te Cubrimos)
-1. En [developers.facebook.com](https://developers.facebook.com), abre la app que ya usas para Te Cubrimos (o crea otra).
-2. *Roles → Evaluador de Instagram*: añade **islaparaiso.properties** y acepta la invitación desde esa cuenta (instagram.com → Configuración → Permisos de sitios web → Apps y sitios web → Invitaciones).
-3. En el caso de uso de Instagram, añade la cuenta y pulsa **Generar token**.
+### 3. Instagram
+**Conectado el 16 de diciembre de 2026** con la app de Meta **ISLAPARAISOPROPERTIES**, del portfolio «Isla Paraiso Properties». Si algún día hay que volver a conectarlo:
+1. En [developers.facebook.com/apps](https://developers.facebook.com/apps), abre **ISLAPARAISOPROPERTIES**.
+2. En *Roles de la app → Roles*, **islaparaiso.properties** tiene que estar como *Evaluador de Instagram* y sin la marca «Pendiente». Si está pendiente, acepta la invitación desde esa cuenta (instagram.com → Configuración → Permisos de sitios web → Apps y sitios web → Invitaciones).
+3. *Casos de uso → Personalizar → API setup with Unified login → 2. Generar tokens de acceso*: en la fila de la cuenta, pulsa **Generar token** y cópialo.
 4. En este repositorio: *Settings → Secrets and variables → Actions → New repository secret*. Nombre **`IG_ACCESS_TOKEN`**, valor: el token. Es el único secreto que hace falta.
 5. *Actions →* **Comprobar cuenta de Instagram** *→ Run workflow.* Tiene que salir en verde.
 
+> El token de ahora es de usuario del sistema y no caduca: tratadlo como una contraseña. Si alguien lo ve, revocadlo en Meta y generad otro.
 > Los tokens que empiezan por `EAA` no caducan. Los que empiezan por `IG` duran 60 días y el sistema los renueva solo (se guardan cifrados en `state/ig-token.enc`).
 > El sistema comprueba el nombre de la cuenta antes de publicar: si por error pegas aquí el token de Te Cubrimos, avisa y no publica nada. Si el mismo token `EAA` llega a las dos cuentas, usa solo la de `marca.instagram_usuario`.
 

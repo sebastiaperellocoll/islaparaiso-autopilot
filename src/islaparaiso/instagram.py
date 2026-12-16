@@ -241,6 +241,14 @@ class InstagramClient:
         """Con «Instagram Login»: devuelve user_id y username del token (para rellenar IG_USER_ID)."""
         return self._request("GET", "me", {"fields": "user_id,username"})
 
+    def perfil(self) -> dict:
+        """Lo que se ve en el perfil (bio, enlace, seguidores). Solo lectura; {} si Meta no lo deja leer."""
+        try:
+            return self._request("GET", self.ig_user_id, {
+                "fields": "name,biography,website,followers_count,media_count,profile_picture_url"})
+        except InstagramError:
+            return {}
+
     def facebook_accounts(self) -> list[tuple[str, str | None]]:
         """Cuentas de Instagram a las que llega un token de graph.facebook.com: (id, usuario)."""
         ids: list[str] = []

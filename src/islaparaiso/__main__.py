@@ -286,6 +286,28 @@ def cmd_musica(args) -> int:
     return 0
 
 
+def revisar_perfil(perfil: dict, s) -> list[str]:
+    """Qué le falta al perfil de Instagram: los textos de las publicaciones dicen «enlace en la bio»."""
+    from .links import bio_link
+
+    if not perfil:
+        return []
+    bueno = bio_link(s.brand["publicacion"]["url_base"])
+    limpio = lambda u: (u or "").split("?")[0].split("//")[-1].removeprefix("www.").rstrip("/")
+    web = perfil.get("website")
+    lineas = [f"Perfil: {perfil.get('name') or 'sin nombre'} · {perfil.get('followers_count', 0)} seguidores · "
+              f"{perfil.get('media_count', 0)} publicaciones"]
+    if limpio(web) == limpio(bueno):
+        lineas.append(f"✓ Enlace de la bio: {web}")
+    else:
+        lineas.append(f"⚠ Enlace de la bio: {web or 'no hay ninguno'}. Tendría que ser {bueno}")
+    lineas.append(f"✓ Bio: {perfil['biography']}" if perfil.get("biography")
+                  else f"⚠ La bio está vacía. Propuesta: {s.brand['marca']['bio_instagram']}")
+    if not perfil.get("profile_picture_url"):
+        lineas.append("⚠ Falta la foto de perfil: assets/avatar-instagram.png")
+    return lineas
+
+
 def cmd_cuenta(args) -> int:
     """Comprueba el token y muestra el IG_USER_ID y el uso del límite de publicación."""
     from .instagram import InstagramError
@@ -309,6 +331,8 @@ def cmd_cuenta(args) -> int:
             used = item.get("quota_usage")
             total = (item.get("config") or {}).get("quota_total")
             print(f"  Publicaciones por API en las últimas 24 h: {used} de {total}")
+        for linea in revisar_perfil(client.perfil(), s):
+            print("  " + linea)
     except InstagramError as exc:
         print(f"✗ {exc}")
         if exc.code == 190:
