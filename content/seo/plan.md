@@ -26,7 +26,9 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 
 | Prioridad | Búsqueda | Categoría | Idiomas | Ojo al escribir |
 |---|---|---|---|---|
-| Alta | valor de referencia del Catastro, cómo consultarlo | fiscalidad | es, en, de | En enero salen los valores del año. Fuente: Sede del Catastro |
+| Alta | valor de referencia del Catastro 2027, cómo consultarlo | fiscalidad | es, en, de | Los de 2027 ya se pueden consultar en la Sede del Catastro. Fuente: Sede del Catastro |
+| Alta | comprar casa con poco ahorro: garantía hipoteca del IBAVI | comprar | es, ca | Avala hasta el 20 % del precio. Requisitos en caib.es. Enlazar a `ayudas-primera-casa-baleares` |
+| Alta | cuánto te ahorras en la renta si alquilas tu casa todo el año | alquilar | es, ca | Reducciones del 15 % al 100 % para contratos desde el 1-12-2026. Fuente: Agencia Tributaria, novedades del RDL 29/2026 |
 | Alta | documentos para vender una casa en Mallorca | vender | es, de, en | Cédula, certificado energético, nota simple. Qué tarda cada uno, con fuente |
 | Alta | cédula de habitabilidad Mallorca | normativa | es, en, de | Consell de Mallorca: quién la pide, cuánto dura, qué pasa si no hay |
 | Alta | vender una casa heredada en Mallorca | vender | es, ca, de | Plazos, plusvalía de la herencia, varios herederos |
@@ -34,7 +36,9 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 | Alta | NIE para comprar casa en España | extranjeros | en, de | Formulario y tasas vigentes. Fuente: Policía Nacional o consulado |
 | Alta | alquiler de temporada Mallorca requisitos | alquilar | es, de, en | Con las reglas del RDL 29/2026, si sigue vigente |
 | Media | legalizar construcción en suelo rústico Mallorca | normativa | es, de | Comprobar si el procedimiento extraordinario sigue abierto y en qué municipios |
-| Media | impuesto de no residentes modelo 210 vivienda | fiscalidad | en, de | Plazos y tipos de la Agencia Tributaria |
+| Media | ayudas al alquiler en Baleares 2027, quién puede pedirlas | alquilar | es, ca | Cuando el Govern abra la convocatoria. El alquiler máximo podrá subir de 900 a 1.200 € al mes (Menorca.info, 15-12-2026) |
+| Media | modelo 303 del alquiler turístico, cómo se hace el primero | fiscalidad | es, en, de | Va en enero. Enlazar a `iva-alquiler-turistico`. Fuente: Agencia Tributaria |
+| Media | declarar en España el alquiler de una casa en Mallorca (modelo 210) | fiscalidad | en, de | Los alquileres de 2026 se declaran del 1 al 20 de abril de 2027, con el modelo nuevo |
 | Media | vivir en Inca, vivir en Sóller, vivir en Alcúdia… | mallorca | es, en, de | Uno por pueblo, con datos: precio, transporte, colegios. Sin tópicos |
 | Media | comprar casa de pueblo en Mallorca: qué revisar | comprar | es, en, de | Humedades, cubierta, licencias |
 | Media | arras penitenciales modelo y riesgos | comprar | es | Código Civil, art. 1454 |
@@ -51,7 +55,10 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 | Primeros días del mes | Euríbor del mes anterior | Noticia si cambia de forma clara |
 | Marzo, junio, septiembre y diciembre | INE, Índice de Precios de Vivienda | Noticia en los cuatro idiomas |
 | Febrero, mayo, agosto y noviembre | Estadística de los registradores | Noticia; actualizar el precio de venta en la página `precios` |
+| Mediados de mes | INE, compraventas de vivienda (dos meses antes) | Noticia si cambia la tendencia en Baleares |
+| 22 de diciembre de 2026 | Votación prevista en el Congreso de los últimos decretos del Gobierno, entre ellos el 43/2026. Las nuevas Cortes se constituyen el 23 | Corregir `iva-alquiler-turistico` (apartado 4) |
 | Enero | Valores de referencia del Catastro; cambios fiscales del año | Revisar `content/web/impuestos.yaml` en el BOE |
+| 1 de abril | Se abre el plazo del modelo 210 por las casas sin alquilar de 2026 | Actualizar `modelo-210-no-residentes` |
 | Abril a junio | Campaña de la renta | Vender y reinvertir, mayores de 65, alquileres |
 | Todo el año | BOE y BOIB | Cambios en vivienda, alquiler, ITP y suelo rústico |
 
@@ -63,6 +70,9 @@ Estas páginas llevan datos que hay que revisar cuando cambien:
 - `content/web/impuestos.yaml`: calculadora y fichas de casas. Los textos de `calculadora`, `comprar` y `extranjeros` explican los mismos tramos.
 - `calculadora` (es, ca) y la noticia `rebaja-itp-jovenes`: dicen que la rebaja para menores de 36 años **no está en vigor**. En cuanto salga en el BOIB, cambiar las dos y la calculadora.
 - `alquilar` y `alquiler`: reglas del Real Decreto-ley 29/2026. Si se deroga o lo anula el Constitucional, cambiarlas ese mismo día.
+- Artículo `modelo-210-no-residentes` (es, en, de): el plazo que anuncia acaba el 31-12-2026. En enero, cambiar el título y el principio: el siguiente va del 1 de abril al 31 de diciembre de 2027.
+- Artículo `ayudas-primera-casa-baleares` (es, ca): dice que la ayuda de 10.000 € del Govern sigue abierta y que la del Plan Estatal (hasta 15.000 €) no tiene plazo. Mirar caib.es y el BOIB: cambiarlo cuando se agote el dinero o salga la convocatoria. También dice que la exención del ITP para menores de 36 años no está en vigor.
+- Artículo `iva-alquiler-turistico`: en castellano y en catalán dice que el Congreso tiene que votar el decreto 43/2026 (una sola declaración de IVA al año). Corregirlo después del 22-12-2026 y, si se aprueba, contarlo también en inglés y en alemán. Revisar los cuatro idiomas si cambia el Real Decreto-ley 29/2026.
 - Frases con «el más caro» o «el más barato»: `precios` (preguntas), `zona:inca` (alquiler), `zona:pla`, `zona:tramuntana` y `zona:formentera`. Comprobarlas cada vez que cambie `precios.yaml`.
 - `precios` (4.502 €/m²) y `extranjeros` en alemán (39,1 %): datos de los registradores del 3.er trimestre de 2026.
 
