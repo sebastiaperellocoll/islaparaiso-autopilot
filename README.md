@@ -46,6 +46,7 @@ GitHub lee el dominio del archivo `CNAME`, que el sistema crea solo a partir de 
 - Al añadir un registro A, IONOS propone crear otro igual para `www`. Hay que quitarlo (*No añadir un registro DNS para www*).
 - Si algún día hace falta, GitHub tiene otras tres direcciones de reserva para `@`: `185.199.109.153`, `185.199.110.153` y `185.199.111.153`.
 - En GitHub → *Settings → Pages* tiene que estar marcado **Enforce HTTPS** (se puede marcar cuando GitHub ha emitido el certificado).
+- Si la web avisa de que «no es segura» y ha pasado más de una hora desde un cambio de DNS: en *Settings → Pages*, **Remove** junto al dominio, escribid otra vez `www.islaparaisoproperties.com` y **Save**. Así GitHub vuelve a pedir el certificado.
 - **No canceléis el contrato de IONOS** sin comprobar que el dominio quede aparte: puede ir incluido en él.
 
 **Para volver a la web de antes:** borrad los dos registros de la web y, en *Ajustar destino*, conectad otra vez el dominio a la página de MyWebsite. Sus valores eran: `www` A `212.227.172.250` y AAAA `2001:8d8:105:1:0:1:0:4`; `@` A `217.160.0.83` y AAAA `2001:8d8:100f:f000::200`.
