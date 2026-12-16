@@ -7,6 +7,7 @@ llamar:        {es: "Llamar", en: "Call", de: "Anrufen", ca: "Telefonar"}
 correo:        {es: "Correo", en: "Email", de: "E-Mail", ca: "Correu"}
 valora:        {es: "Valora tu casa", en: "Value your home", de: "Haus bewerten", ca: "Valora ca teva"}
 inicio:        {es: "Inicio", en: "Home", de: "Start", ca: "Inici"}
+migas:         {es: "Ruta de navegación", en: "Breadcrumb", de: "Brotkrümelnavigation", ca: "Ruta de navegació"}
 leer_mas:      {es: "Leer", en: "Read", de: "Lesen", ca: "Llegir"}
 saber_mas:     {es: "Saber más", en: "Find out more", de: "Mehr erfahren", ca: "Més informació"}
 faq:           {es: "Preguntas frecuentes", en: "Frequently asked questions", de: "Häufige Fragen", ca: "Preguntes freqüents"}

@@ -131,6 +131,17 @@ def test_con_el_dominio_propio_se_ve_en_google_y_en_pruebas_no(sitio, settings, 
     assert "noindex" in prueba and 'href="/repo/vender-casa-mallorca/"' in prueba and "Sitemap" not in (tmp_path / "robots.txt").read_text()
 
 
+def test_verificacion_de_google_con_archivo_o_con_etiqueta(sitio, settings, tmp_path):
+    archivo = settings.brand["publicacion"]["google_verificacion"]
+    assert (sitio / archivo).read_text(encoding="utf-8") == f"google-site-verification: {archivo}"
+    assert archivo not in (sitio / "sitemap.xml").read_text(encoding="utf-8")
+    assert "google-site-verification" not in (sitio / "index.html").read_text(encoding="utf-8")
+    settings.brand["publicacion"]["google_verificacion"] = "AbC-123_xyz"
+    build_site(settings, tmp_path / "web", today=HOY)
+    assert '<meta name="google-site-verification" content="AbC-123_xyz">' in (tmp_path / "web" / "index.html").read_text(encoding="utf-8")
+    assert not list((tmp_path / "web").glob("google*.html"))
+
+
 def test_los_articulos_con_fecha_futura_esperan(settings):
     arts = cargar_articulos(settings.root / "content" / "articulos")
     antes, despues = publicados(arts, "es", date(2026, 12, 16)), publicados(arts, "es", date(2026, 12, 31))

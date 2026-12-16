@@ -17,8 +17,9 @@ marca:
 # dominio tiene que servir (archivo CNAME). Las DNS del dominio están en IONOS; ver el README, «El dominio».
 publicacion:
   url_base: "https://www.islaparaisoproperties.com"
-  # Código que da Google Search Console si se elige verificar con «etiqueta HTML» (solo el valor de content="…").
-  google_verificacion: ""
+  # Lo que da Google Search Console para verificar la web: el nombre del archivo (googleXXXX.html) o, si se elige
+  # «etiqueta HTML», el valor de content="…". No lo borréis después: Google lo comprueba de vez en cuando.
+  google_verificacion: "google0c986fa507e58297.html"
 
 empresa:
   # Nombre legal del titular (el mismo que ya figura en el aviso legal de vuestra web) y NIF.

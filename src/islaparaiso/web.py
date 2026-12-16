@@ -143,7 +143,11 @@ class Web:
         self.s, self.hoy = settings, hoy or hoy_mallorca()
         self.marca = settings.brand
         self.empresa = self.marca.get("empresa", {})
-        self.google = str((self.marca.get("publicacion") or {}).get("google_verificacion") or "")
+        # Search Console deja verificar con un archivo (googleXXXX.html) o con una etiqueta: según lo que se ponga
+        # en brand.yaml, sale uno u otra.
+        codigo = str((self.marca.get("publicacion") or {}).get("google_verificacion") or "").strip()
+        self.google_archivo = codigo if re.fullmatch(r"google[0-9a-f]+\.html", codigo) else ""
+        self.google = "" if self.google_archivo else codigo
         base = settings.public_base_url.rstrip("/")
         self.origen, self.base = base, urlsplit(base).path.rstrip("/")
         host = urlsplit(base).hostname or ""

@@ -79,6 +79,8 @@ def build_site(settings: Settings, out: Path, today: date | None = None, og: boo
     host = urlparse(str((brand.get("publicacion") or {}).get("url_base") or "")).hostname or ""
     if host and not host.endswith(".github.io"):
         (out / "CNAME").write_text(host + "\n", encoding="utf-8")
+    if web.google_archivo:   # Google Search Console lo busca en la raíz y lo vuelve a mirar de vez en cuando
+        (out / web.google_archivo).write_text(f"google-site-verification: {web.google_archivo}", encoding="utf-8")
     return out / "index.html"
 
 

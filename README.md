@@ -53,7 +53,7 @@ GitHub lee el dominio del archivo `CNAME`, que el sistema crea solo a partir de 
 
 Las direcciones de la web de antes (`/propiedades-venta/`, `/contacto/`, `/noticias/`, `/aviso-legal/`…) son las mismas en la nueva, así que no se pierde lo que Google ya conocía.
 
-**Google:** en [Search Console](https://search.google.com/search-console), añadid la propiedad, verificadla (con un registro TXT en IONOS, o con la etiqueta HTML en `publicacion.google_verificacion`) y enviad el mapa `https://www.islaparaisoproperties.com/sitemap.xml`.
+**Google:** la web se verifica en [Search Console](https://search.google.com/search-console) con el archivo que pone en `publicacion.google_verificacion` (`config/brand.yaml`). Sale solo en la raíz de la web; si se borra, se pierde la verificación. El mapa que hay que enviarle es `https://www.islaparaisoproperties.com/sitemap.xml`.
 
 **Vista previa sin dominio:** si algún día hace falta, con `url_base: "https://sebastiaperellocoll.github.io/islaparaiso-autopilot"` la web se ve en esa dirección y lleva «noindex» para que Google no la enseñe.
 
