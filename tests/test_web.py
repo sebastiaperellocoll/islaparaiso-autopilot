@@ -69,6 +69,20 @@ def test_enlaces_internos_y_recursos(sitio):
             assert json.loads(bloque)["@graph"][0]["@type"] == "RealEstateAgent"
 
 
+def test_la_pagina_solo_ejecuta_su_propio_codigo(sitio):
+    from html import unescape
+
+    from islaparaiso.web import politica
+
+    for ruta, html in {**paginas(sitio), "404": (sitio / "404.html").read_text(encoding="utf-8")}.items():
+        csp = unescape(re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', html).group(1))
+        codigo = re.findall(r"<script>(.*?)</script>", html, re.S)
+        assert len(codigo) == 1 and csp == politica(codigo[0]), ruta
+        assert not re.search(r"\son[a-z]+=", re.sub(r"<script.*?</script>", "", html, flags=re.S)), ruta   # nada de onclick=…
+        assert not re.search(r'<(?:script|iframe|img)[^>]+src="https?:', html), ruta                        # nada cargado de fuera
+    assert "Content-Security-Policy" in (sitio / "enlaces" / "index.html").read_text(encoding="utf-8")
+
+
 def test_cada_version_apunta_a_las_demas(sitio):
     html = paginas(sitio)
     alt = {r: dict(re.findall(r'<link rel="alternate" hreflang="([a-z-]+)" href="https://www.islaparaisoproperties.com([^"]+)"', h)) for r, h in html.items()}

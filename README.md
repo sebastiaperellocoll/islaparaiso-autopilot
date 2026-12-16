@@ -192,6 +192,16 @@ La cola no incluye inmuebles concretos. Se puede añadir una pieza por casa con 
 
 ---
 
+## Seguridad
+
+- **Qué se ve.** El repositorio es público: cualquiera puede leer el código y los textos, pero solo la cuenta `sebastiaperellocoll` puede cambiarlos. No hay contraseñas, claves ni datos de clientes, y no debe haberlos nunca.
+- **Los secretos** (el token de Instagram) van en *Settings → Secrets*: GitHub los guarda cifrados y no se pueden leer, ni siquiera desde aquí. El token renovado se guarda cifrado con una clave que sale de ese secreto.
+- **La web** son páginas fijas: no tiene panel de entrada, base de datos ni formulario que guarde datos, así que no hay nada que asaltar. Cada página lleva una política que impide al navegador ejecutar código que no sea el suyo.
+- **Las propuestas de desconocidos** (pull requests) no ejecutan nada ni cambian la web si no las aceptáis.
+- **La llave de todo es vuestra cuenta de GitHub** (y la de IONOS, por el dominio): verificación en dos pasos en las dos.
+
+---
+
 ## Reglas de los textos
 
 - Ningún número sin fuente. Los comprobados están en `content/datos.yaml`, con su fecha.

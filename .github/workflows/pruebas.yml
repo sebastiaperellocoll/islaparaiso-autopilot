@@ -1,9 +1,13 @@
 name: Pruebas
+# Solo con cambios propios. El repositorio es público: las propuestas de desconocidos (pull requests) no ejecutan nada.
 on:
-  pull_request:
   push:
     branches: [main]
     paths: ["src/**", "tests/**", "content/**", "config/**", "templates/**", "site/**"]
+
+permissions:
+  contents: read
+
 jobs:
   pruebas:
     runs-on: ubuntu-latest

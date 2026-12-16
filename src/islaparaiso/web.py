@@ -13,6 +13,7 @@ Con el dominio propio se vuelve visible para Google y se genera el archivo CNAME
 """
 from __future__ import annotations
 
+import base64
 import hashlib
 import json
 import re
@@ -45,6 +46,16 @@ DIBUJO_CATEGORIA = {"mercado": "lupa", "normativa": "papeles", "fiscalidad": "mo
 CARTEL = {"en": ("FOR", "SALE", 40), "de": ("ZU", "VERKAUFEN", 26), "ca": ("EN", "VENDA", 40)}   # el letrero del dibujo «cartel»
 _ENLACE = re.compile(r"\]\((pag|zona|art|casa):([a-z0-9-]+)(#[^)]*)?\)")
 _DATO = re.compile(r"\{(precio|alquiler):([^}]+)\}")   # {precio:Inca}, {alquiler:baleares}: cifras de precios.yaml
+
+
+def politica(js: str) -> str:
+    """Lo único que el navegador deja hacer a la página: sus estilos, fotos y letras, y este código exacto (por su huella).
+
+    Si alguien consiguiera colar otro script, otra imagen o un formulario que mande datos fuera, el navegador lo bloquea.
+    """
+    huella = base64.b64encode(hashlib.sha256(js.encode("utf-8")).digest()).decode("ascii")
+    return (f"default-src 'none'; script-src 'sha256-{huella}'; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; "
+            "connect-src 'none'; form-action 'none'; base-uri 'none'")
 
 
 class Falta(StrictUndefined):
@@ -361,11 +372,11 @@ class Web:
             dibujo=lambda n: self.dibujo(n, i),
             dinero=lambda n: dinero(n, i), num=lambda n, d=0: numero(n, i, d), pct=lambda n, signo=False: porcentaje(n, i, signo),
             fecha=lambda d: self.fecha(d, i), wa=lambda x=None: self.wa(i, x), nav=NAV, idiomas=IDIOMAS, indexable=self.indexable,
-            paginas=self.paginas, zonas=self.zonas, ld=self.ld(p), css=self._css, js=self._js, og=self.origen + self.imagen_og(p), anio=self.hoy.year,
+            paginas=self.paginas, zonas=self.zonas, ld=self.ld(p), css=self._css, js=self._js, csp=politica(self._js), og=self.origen + self.imagen_og(p), anio=self.hoy.year,
             alternos=self.alternos(p.clave), sin_marcas=sin_marcas, local=LOCAL, **p.datos)
 
     def construir(self, out: Path) -> list[Pagina]:
-        self._css, self._js = self.css(), Markup((self.s.site_dir / "web" / "web.js").read_text(encoding="utf-8").strip())
+        self._css, self._js = self.css(), Markup(re.sub(r"\n\s*\n+", "\n", (self.s.site_dir / "web" / "web.js").read_text(encoding="utf-8").strip()))
         paginas = self.construir_paginas()
         for p in paginas:
             destino = out / p.ruta.lstrip("/") / "index.html"
