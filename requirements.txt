@@ -2,7 +2,7 @@
 Jinja2==3.1.6
 PyYAML==6.0.3
 requests==2.34.2
-Pillow==13.0.0.post1
+Pillow==13.0.0
 playwright==1.63.0
 cryptography==50.0.1
 Markdown==3.11

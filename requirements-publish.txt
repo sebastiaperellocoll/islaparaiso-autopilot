@@ -4,4 +4,4 @@ Jinja2==3.1.6
 PyYAML==6.0.3
 requests==2.34.2
 cryptography==50.0.1
-Pillow==13.0.0.post1
+Pillow==13.0.0
