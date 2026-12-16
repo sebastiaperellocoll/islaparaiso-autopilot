@@ -22,7 +22,7 @@ publicacion:
 
 empresa:
   # Nombre legal del titular (el mismo que ya figura en el aviso legal de vuestra web) y NIF.
-  # ⚠ Falta el NIF: la ley (art. 10 LSSI) pide que esté en el aviso legal. Escribidlo vosotros aquí, entre comillas.
+  # El NIF solo sale en el aviso legal, que es donde lo pide la ley (art. 10 LSSI).
   razon_social: "Sebastià Perelló Coll"
   nif: "41539911W"
   # Solo si os inscribís en el Registro oficial de agentes inmobiliarios de las Illes Balears: poned aquí

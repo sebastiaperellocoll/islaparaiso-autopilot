@@ -33,6 +33,11 @@ def test_pagina_de_enlaces(settings, tmp_path):
     for b in botones(settings.brand):
         assert b["es"] in html and b["en"] in html
     assert "tel:+34670969427" in html and "noindex" in html and "https://wa.me/34670969427" in html
+    # El NIF solo va en el aviso legal, que es donde lo pide la ley; desde aquí se enlaza
+    nif = settings.brand["empresa"]["nif"]
+    assert nif and nif not in html and 'href="../aviso-legal/"' in html and 'href="../politica-de-privacidad/"' in html
+    con_nif = {str(f.relative_to(out).parent) for f in out.rglob("*.html") if nif in f.read_text(encoding="utf-8")}
+    assert con_nif <= {"aviso-legal", "politica-de-privacidad", "en/legal-notice", "en/privacy-policy", "de/impressum", "de/datenschutz", "ca/avis-legal", "ca/politica-de-privacitat"}, con_nif
     assert (out / "assets" / "logo.svg").exists() and (out / "404.html").exists()
     assert not (out / "CNAME").exists()   # en github.io no hace falta
     settings.brand["publicacion"]["url_base"] = "https://www.islaparaisoproperties.com"

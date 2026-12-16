@@ -62,9 +62,10 @@ footer p + p { margin-top: 8px; }
   </div>
 </main>
 <footer><div class="ancho">
-  <p><strong>{{ brand.marca.nombre }}</strong> · {{ brand.marca.descriptor }}{% if empresa.razon_social %} · {{ empresa.razon_social }}{% endif %}{% if empresa.nif %} · NIF {{ empresa.nif }}{% endif %}{% if empresa.registro_agentes %} · Registro oficial de agentes inmobiliarios de las Illes Balears n.º {{ empresa.registro_agentes }}{% endif %}</p>
+  <p><strong>{{ brand.marca.nombre }}</strong> · {{ brand.marca.descriptor }}{% if empresa.registro_agentes %} · Registro oficial de agentes inmobiliarios de las Illes Balears n.º {{ empresa.registro_agentes }}{% endif %}</p>
   <p>{{ empresa.domicilio }} · <a href="mailto:{{ empresa.email }}">{{ empresa.email }}</a></p>
-  <p><a href="{{ web }}">islaparaisoproperties.com</a> · Esta página no usa cookies ni recoge datos.</p>
+  <p><a href="{{ web }}">islaparaisoproperties.com</a> · <a href="../aviso-legal/">Aviso legal</a> · <a href="../politica-de-privacidad/">Privacidad</a></p>
+  <p>Esta página no usa cookies ni recoge datos.</p>
 </div></footer>
 </body>
 </html>
