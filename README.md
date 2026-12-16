@@ -35,24 +35,20 @@ config/schedule.yaml ─► [Publicar]  ¿hay franja abierta? ──► Instagra
 GitHub lee el dominio del archivo `CNAME`, que el sistema crea solo a partir de `publicacion.url_base` (`config/brand.yaml`).
 
 ### El dominio (DNS en IONOS)
-Primero, el paso 1. Si se cambian las DNS antes de activar Pages, la web sale con un error hasta que se active.
+**Hecho el 16 de diciembre de 2026.** En IONOS → *Menú → Dominios y SSL → islaparaisoproperties.com → (⋮) → DNS* tiene que haber esto:
 
-En IONOS → *Menú → Dominios y SSL → islaparaisoproperties.com → (⋮) → DNS*:
-
-| Qué | Tipo | Nombre de host | Apunta a |
+| Tipo | Nombre de host | Apunta a | Para qué |
 |---|---|---|---|
-| Borrar | A y AAAA | `www` | los que haya |
-| Borrar | A y AAAA | `@` (vacío) | los que haya |
-| Añadir | CNAME | `www` | `sebastiaperellocoll.github.io` |
-| Añadir | A | `@` (vacío) | `185.199.108.153` |
+| CNAME | `www` | `sebastiaperellocoll.github.io` | la web |
+| A | `@` | `185.199.108.153` | la dirección sin www, que lleva a la de www |
+| MX, TXT y los demás CNAME | | los de IONOS | el correo: **no los toquéis** |
 
-- **No toquéis los MX ni los TXT**: son del correo.
-- Basta con un registro A. Si el panel deja poner más, GitHub tiene otras tres direcciones de reserva: `185.199.109.153`, `185.199.110.153` y `185.199.111.153`.
-- El cambio tarda normalmente menos de una hora (como mucho, uno o dos días). Hasta que GitHub emite el certificado, el navegador puede avisar de que la conexión no es segura.
-- Después, en GitHub → *Settings → Pages*, marcad **Enforce HTTPS**.
+- Al añadir un registro A, IONOS propone crear otro igual para `www`. Hay que quitarlo (*No añadir un registro DNS para www*).
+- Si algún día hace falta, GitHub tiene otras tres direcciones de reserva para `@`: `185.199.109.153`, `185.199.110.153` y `185.199.111.153`.
+- En GitHub → *Settings → Pages* tiene que estar marcado **Enforce HTTPS** (se puede marcar cuando GitHub ha emitido el certificado).
 - **No canceléis el contrato de IONOS** sin comprobar que el dominio quede aparte: puede ir incluido en él.
 
-Para volver a la web de antes: `www` A `212.227.172.250` y AAAA `2001:8d8:105:1:0:1:0:4`; `@` A `217.160.0.83` y AAAA `2001:8d8:100f:f000::200`.
+**Para volver a la web de antes:** borrad los dos registros de la web y, en *Ajustar destino*, conectad otra vez el dominio a la página de MyWebsite. Sus valores eran: `www` A `212.227.172.250` y AAAA `2001:8d8:105:1:0:1:0:4`; `@` A `217.160.0.83` y AAAA `2001:8d8:100f:f000::200`.
 
 Las direcciones de la web de antes (`/propiedades-venta/`, `/contacto/`, `/noticias/`, `/aviso-legal/`…) son las mismas en la nueva, así que no se pierde lo que Google ya conocía.
 
@@ -87,7 +83,6 @@ Mientras no exista `IG_ACCESS_TOKEN`, el publicador termina sin hacer nada.
 
 | Campo | Por qué |
 |---|---|
-| `empresa.nif` | La ley (art. 10 LSSI) pide que esté en el aviso legal. Escribidlo vosotros: no está puesto. |
 | `empresa.perfiles` | Ficha de Google, Facebook, idealista… Ayudan a Google a relacionar la web con la agencia. |
 | `empresa.registro_agentes` | Solo si os inscribís en el Registro oficial de agentes inmobiliarios de Baleares: el número saldrá solo en todas las piezas, como exige la norma a los inscritos. |
 
