@@ -12,12 +12,11 @@ marca:
   bio_instagram: "Vender, comprar y alquilar en Mallorca 🏡 Inmobiliaria en Inca · Property in Mallorca 🇬🇧 Te ayudamos, paso a paso 👇"
   web: "https://www.islaparaisoproperties.com"
 
-# Dirección pública de la web, de las imágenes y de los reels (GitHub Pages). Instagram descarga las piezas desde aquí.
-#   Mientras sea «github.io», la web es una vista previa: funciona, pero lleva «noindex» y Google no la enseña.
-#   El día del cambio de dominio se pone "https://www.islaparaisoproperties.com" y la web pasa a ser visible
-#   para Google (los pasos están en el README, apartado «Cambiar el dominio»).
+# Dirección pública de la web, de las imágenes y de los reels (GitHub Pages con el dominio propio).
+# Instagram descarga las piezas desde aquí. Con esta dirección la web es visible para Google y GitHub sabe qué
+# dominio tiene que servir (archivo CNAME). Las DNS del dominio están en IONOS; ver el README, «El dominio».
 publicacion:
-  url_base: "https://sebastiaperellocoll.github.io/islaparaiso-autopilot"
+  url_base: "https://www.islaparaisoproperties.com"
   # Código que da Google Search Console si se elige verificar con «etiqueta HTML» (solo el valor de content="…").
   google_verificacion: ""
 

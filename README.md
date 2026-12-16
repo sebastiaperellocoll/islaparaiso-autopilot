@@ -2,7 +2,7 @@
 
 La **web** y el **Instagram** de Isla Paraíso Properties, la inmobiliaria de Inca, en un solo sitio.
 
-**La web** ([vista previa](https://sebastiaperellocoll.github.io/islaparaiso-autopilot/), cuando el repositorio sea público)
+**La web**: [www.islaparaisoproperties.com](https://www.islaparaisoproperties.com)
 
 - En castellano, inglés, alemán y catalán: 16 páginas, 11 zonas de Baleares, casas y noticias.
 - Calculadora del impuesto de compra, precios de 47 municipios y formulario que abre WhatsApp con el mensaje escrito.
@@ -32,28 +32,39 @@ config/schedule.yaml ─► [Publicar]  ¿hay franja abierta? ──► Instagra
 1. *Settings → General → Danger Zone → Change visibility → Public.* Es necesario para que GitHub Pages sea gratis e Instagram pueda descargar las imágenes. El repositorio no contiene contraseñas ni datos de clientes.
 2. *Settings → Pages → Build and deployment → Source:* **Deploy from a branch** → rama `gh-pages`, carpeta `/ (root)` → *Save*.
 
-En unos minutos se abre la web nueva en `https://sebastiaperellocoll.github.io/islaparaiso-autopilot/`. Es una **vista previa**: funciona entera, pero lleva «noindex» para que Google no la enseñe. La web actual de islaparaisoproperties.com sigue igual hasta que se cambie el dominio (apartado siguiente).
+GitHub lee el dominio del archivo `CNAME`, que el sistema crea solo a partir de `publicacion.url_base` (`config/brand.yaml`).
 
-### Cambiar el dominio (cuando la web nueva os guste)
-1. En `config/brand.yaml`, `publicacion.url_base: "https://www.islaparaisoproperties.com"`. Con eso la web pasa a ser visible para Google y se configura el dominio en GitHub.
-2. En IONOS → *Dominios y SSL → islaparaisoproperties.com → DNS*. Si el dominio está unido a MyWebsite, primero hay que desvincularlo de ese producto.
+### El dominio (DNS en IONOS)
+Primero, el paso 1. Si se cambian las DNS antes de activar Pages, la web sale con un error hasta que se active.
 
-   | Tipo | Nombre | Valor |
-   |---|---|---|
-   | CNAME | `www` | `sebastiaperellocoll.github.io` |
-   | A (cuatro) | `@` | `185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153` |
+En IONOS → *Menú → Dominios y SSL → islaparaisoproperties.com → (⋮) → DNS*:
 
-   Borrad los registros A, AAAA o CNAME que hubiera para `www` y `@`. **No toquéis los MX ni los TXT** (son del correo).
-3. En GitHub → *Settings → Pages*: cuando aparezca el certificado, marcad **Enforce HTTPS**.
-4. En [Google Search Console](https://search.google.com/search-console): añadid la propiedad, verificadla (con un registro TXT en IONOS, o con la etiqueta HTML en `publicacion.google_verificacion`) y enviad el mapa `https://www.islaparaisoproperties.com/sitemap.xml`.
+| Qué | Tipo | Nombre de host | Apunta a |
+|---|---|---|---|
+| Borrar | A y AAAA | `www` | los que haya |
+| Borrar | A y AAAA | `@` (vacío) | los que haya |
+| Añadir | CNAME | `www` | `sebastiaperellocoll.github.io` |
+| Añadir | A | `@` (vacío) | `185.199.108.153` |
+
+- **No toquéis los MX ni los TXT**: son del correo.
+- Basta con un registro A. Si el panel deja poner más, GitHub tiene otras tres direcciones de reserva: `185.199.109.153`, `185.199.110.153` y `185.199.111.153`.
+- El cambio tarda normalmente menos de una hora (como mucho, uno o dos días). Hasta que GitHub emite el certificado, el navegador puede avisar de que la conexión no es segura.
+- Después, en GitHub → *Settings → Pages*, marcad **Enforce HTTPS**.
+- **No canceléis el contrato de IONOS** sin comprobar que el dominio quede aparte: puede ir incluido en él.
+
+Para volver a la web de antes: `www` A `212.227.172.250` y AAAA `2001:8d8:105:1:0:1:0:4`; `@` A `217.160.0.83` y AAAA `2001:8d8:100f:f000::200`.
 
 Las direcciones de la web de antes (`/propiedades-venta/`, `/contacto/`, `/noticias/`, `/aviso-legal/`…) son las mismas en la nueva, así que no se pierde lo que Google ya conocía.
+
+**Google:** en [Search Console](https://search.google.com/search-console), añadid la propiedad, verificadla (con un registro TXT en IONOS, o con la etiqueta HTML en `publicacion.google_verificacion`) y enviad el mapa `https://www.islaparaisoproperties.com/sitemap.xml`.
+
+**Vista previa sin dominio:** si algún día hace falta, con `url_base: "https://sebastiaperellocoll.github.io/islaparaiso-autopilot"` la web se ve en esa dirección y lleva «noindex» para que Google no la enseñe.
 
 ### 2. Prepara la cuenta de Instagram
 1. En la app: *Configuración → Tipo de cuenta y herramientas → Cambiar a cuenta profesional → Empresa*. Tiene que ser pública.
 2. Foto de perfil: `brand/avatar-instagram.png`.
 3. Biografía: la de `config/brand.yaml → marca.bio_instagram`.
-4. Enlace de la bio: `https://sebastiaperellocoll.github.io/islaparaiso-autopilot/enlaces/`. Con el dominio cambiado será `https://www.islaparaisoproperties.com/enlaces/`.
+4. Enlace de la bio: `https://www.islaparaisoproperties.com/enlaces/`.
 
 ### 3. Conecta Instagram (igual que con Te Cubrimos)
 1. En [developers.facebook.com](https://developers.facebook.com), abre la app que ya usas para Te Cubrimos (o crea otra).
@@ -113,7 +124,7 @@ Cada lunes, una tarea programada de Claude mira qué ha pasado con la vivienda e
 **Días sin publicar y horarios:** `config/schedule.yaml`.
 **Publicar algo ya:** *Actions → Publicar en Instagram → Run workflow* con el `id` de la pieza.
 **Ver lo que ha salido:** `state/published.json`, con el enlace de cada publicación.
-**Ver las piezas antes de que salgan:** `…github.io/islaparaiso-autopilot/media/<id>/01.jpg` (o `reel.mp4`).
+**Ver las piezas antes de que salgan:** `https://www.islaparaisoproperties.com/media/<id>/01.jpg` (o `reel.mp4`).
 
 ### Añadir una publicación
 Copia una de `content/posts.yaml` y cámbiale el `id` y los textos:

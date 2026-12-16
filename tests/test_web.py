@@ -119,7 +119,9 @@ def test_aviso_a_los_buscadores(sitio, tmp_path):
         return Respuesta()
 
     origen = "https://www.islaparaisoproperties.com"
-    assert "202" in buscadores.avisar(sitio, origen, date(2026, 12, 18), enviar=enviar)
+    assert "202" in buscadores.avisar(sitio, origen, date(2026, 12, 18), enviar=enviar, comprobar=lambda o: True)
     assert enviados[0]["host"] == "www.islaparaisoproperties.com" and (sitio / f"{enviados[0]['key']}.txt").exists()
     assert any("/noticias/euribor" in u for u in enviados[0]["urlList"])
-    assert "aún no está en su dominio" in buscadores.avisar(tmp_path, origen, HOY, enviar=enviar) and len(enviados) == 1
+    for carpeta, en_linea in ((tmp_path, True), (sitio, False)):   # sin la clave, o con el dominio aún en la web de antes
+        assert "aún no está en su dominio" in buscadores.avisar(carpeta, origen, HOY, enviar=enviar, comprobar=lambda o: en_linea)
+    assert len(enviados) == 1

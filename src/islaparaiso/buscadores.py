@@ -30,8 +30,19 @@ def recientes(mapa: str, hoy: date, dias: int = 2) -> list[str]:
     return out
 
 
-def avisar(out: Path, origen: str, hoy: date, dias: int = 2, enviar=None) -> str:
-    if not (out / f"{clave(origen)}.txt").exists():
+def en_linea(origen: str) -> bool:
+    """¿El dominio ya enseña esta web? (antes de cambiar las DNS todavía sale la de antes)"""
+    import requests
+
+    k = clave(origen)
+    try:
+        return requests.get(f"{origen}/{k}.txt", timeout=20).text.strip() == k
+    except requests.RequestException:
+        return False
+
+
+def avisar(out: Path, origen: str, hoy: date, dias: int = 2, enviar=None, comprobar=en_linea) -> str:
+    if not (out / f"{clave(origen)}.txt").exists() or not comprobar(origen):
         return "La web aún no está en su dominio: no se avisa a ningún buscador."
     urls = recientes((out / "sitemap.xml").read_text(encoding="utf-8"), hoy, dias)
     if not urls:

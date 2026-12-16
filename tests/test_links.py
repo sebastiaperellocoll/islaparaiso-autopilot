@@ -27,6 +27,7 @@ def test_contacto_por_correo_o_por_whatsapp(settings):
 
 def test_pagina_de_enlaces(settings, tmp_path):
     out = tmp_path / "dist"
+    settings.brand["publicacion"]["url_base"] = "https://alguien.github.io/repo"
     build_site(settings, out)
     html = (out / "enlaces" / "index.html").read_text(encoding="utf-8")
     for b in botones(settings.brand):
