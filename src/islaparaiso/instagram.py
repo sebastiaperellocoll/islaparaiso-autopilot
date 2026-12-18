@@ -9,6 +9,7 @@ Flujo: crear contenedor → esperar a que esté listo → publicar.
 from __future__ import annotations
 
 import json
+import re
 import time
 from dataclasses import dataclass
 from typing import Any, Callable
@@ -103,7 +104,9 @@ class InstagramClient:
                     self.sleep(delay)
                     delay *= 2
                     continue
-                raise InstagramError(f"Error de red llamando a Instagram: {exc}") from exc
+                # El mensaje de requests puede llevar la dirección completa, con el token: se quita.
+                limpio = re.sub(r"(access_token|input_token|fb_exchange_token)=[^&\s'\"]+", r"\1=***", str(exc))
+                raise InstagramError(f"Error de red llamando a Instagram: {limpio}") from None
             try:
                 data = resp.json()
             except ValueError:
@@ -249,6 +252,43 @@ class InstagramClient:
         except InstagramError:
             return {}
 
+    # ── Estadísticas (solo lectura) ──────────────────────────
+    def account_basic(self) -> dict:
+        return self._request("GET", self.ig_user_id, {"fields": "username,followers_count,follows_count,media_count"})
+
+    def account_insights(self, metrics: list[str], since: int, until: int) -> dict:
+        return self._request("GET", f"{self.ig_user_id}/insights", {
+            "metric": ",".join(metrics), "period": "day", "metric_type": "total_value",
+            "since": since, "until": until}, retries=1)
+
+    def my_media(self, limit: int = 50) -> list[dict]:
+        r = self._request("GET", f"{self.ig_user_id}/media", {
+            "fields": "id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count",
+            "limit": limit})
+        return r.get("data", [])
+
+    def media_insights(self, media_id: str, metrics: list[str]) -> dict:
+        return self._request("GET", f"{media_id}/insights", {"metric": ",".join(metrics)}, retries=1)
+
+    def business_discovery(self, username: str, media_limit: int = 25) -> dict:
+        """Datos públicos de otra cuenta profesional (seguidores y últimas publicaciones), con la API oficial."""
+        if not re.fullmatch(r"[A-Za-z0-9._]{1,30}", username or ""):
+            raise InstagramError(f"Usuario no válido: {username!r}")
+        campos = "id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count"
+        cuenta = "username,name,biography,website,followers_count,follows_count,media_count"
+        ultimo: InstagramError | None = None
+        for media in (campos + ",view_count", campos):   # view_count no siempre está disponible
+            try:
+                r = self._request("GET", self.ig_user_id, {
+                    "fields": f"business_discovery.username({username}){{{cuenta},media.limit({media_limit}){{{media}}}}}"},
+                    retries=1)
+                return r.get("business_discovery") or {}
+            except InstagramError as exc:
+                if exc.code in (10, 190, 200) or exc.code is None:
+                    raise
+                ultimo = exc
+        raise ultimo or InstagramError("Business Discovery no respondió")
+
     def facebook_accounts(self) -> list[tuple[str, str | None]]:
         """Cuentas de Instagram a las que llega un token de graph.facebook.com: (id, usuario)."""
         ids: list[str] = []
@@ -305,12 +345,15 @@ def refresh_instagram_token(token: str, session: Any = None, timeout: int = 30) 
     Devuelve {"access_token", "token_type", "expires_in"}. El token debe tener al menos 24 h.
     """
     session = session or requests.Session()
-    resp = session.get(
-        "https://graph.instagram.com/refresh_access_token",
-        params={"grant_type": "ig_refresh_token", "access_token": token},
-        timeout=timeout,
-    )
-    data = resp.json()
+    try:
+        resp = session.get(
+            "https://graph.instagram.com/refresh_access_token",
+            params={"grant_type": "ig_refresh_token", "access_token": token},
+            timeout=timeout,
+        )
+        data = resp.json()
+    except (requests.RequestException, ValueError) as exc:   # sin el mensaje original: lleva la dirección con el token
+        raise InstagramError(f"No se pudo renovar el token: error de red ({type(exc).__name__})") from None
     if resp.status_code >= 400 or "access_token" not in data:
         err = data.get("error", {}) if isinstance(data, dict) else {}
         raise InstagramError(f"No se pudo renovar el token: {err.get('message') or data}", code=err.get("code"))

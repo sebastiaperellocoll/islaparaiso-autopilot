@@ -6,3 +6,7 @@ __pycache__/
 .env
 new_token.txt
 *.egg-info/
+
+# Datos de Instagram descifrados y la lista de referencias sin cifrar: nunca al repositorio
+analitica*.json
+referencias*.yaml

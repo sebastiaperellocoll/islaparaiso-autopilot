@@ -341,6 +341,91 @@ def cmd_cuenta(args) -> int:
     return 0
 
 
+def _fuera_del_repositorio(path: Path, root: Path) -> bool:
+    try:
+        path.resolve().relative_to(root.resolve())
+    except ValueError:
+        return True
+    return False
+
+
+def cmd_medir(args) -> int:
+    """Lo lanza el flujo «Medir Instagram». Solo escribe en el registro un resumen sin cifras."""
+    import os
+
+    from . import analitica
+    from .instagram import InstagramError
+    from .publisher import make_client
+
+    s = _settings(args)
+    secreto = s.get_env("IG_ACCESS_TOKEN")
+    if not secreto:
+        print("Todavía no hay token de Instagram (secreto IG_ACCESS_TOKEN): no se mide nada.")
+        return 0
+    para = (os.environ.get("ANALITICA_PARA") or "").strip()
+    datos = analitica.cargar(s.root, secreto)
+    if analitica.escribir_clave_publica(s.root, secreto):
+        print("Clave pública del flujo guardada en state/analitica.pub (sirve para cifrar la lista de referencias).")
+    publicadas = {str(p.get("media_id")): p["post_id"] for p in State.load(s.state_file).published if p.get("media_id")}
+    try:
+        client = make_client(s)
+        resumen = analitica.medir(client, datos, s.root, publicadas, secreto, args.referencias)
+    except InstagramError as exc:
+        print(f"No se pudo medir: {exc}")
+        return 1
+    analitica.guardar(s.root, secreto, datos)
+    print(f"Medido: {resumen}")
+    if para:
+        try:
+            print(analitica.copia_cifrada(datos, para))
+        except ValueError as exc:
+            print(f"No se manda la copia: {exc}")
+            return 1
+    return 0
+
+
+def cmd_analitica_descargar(args) -> int:
+    from . import analitica
+
+    s = _settings(args)
+    salida = Path(args.salida)
+    if not _fuera_del_repositorio(salida, s.root):
+        print("Guarda los datos fuera del repositorio (es público): por ejemplo, --salida /tmp/analitica.json")
+        return 1
+    datos = analitica.descargar(salida, args.referencias)
+    n_ref = len([r for r in datos.get("referencias", {}).values() if r.get("historial")])
+    print(f"Datos descifrados en {salida}: {len(datos.get('propias', {}))} publicaciones propias, "
+          f"{n_ref} cuentas de referencia. No los subas al repositorio.")
+    return 0
+
+
+def cmd_analitica_informe(args) -> int:
+    import json
+
+    from . import analitica
+
+    s = _settings(args)
+    datos = json.loads(Path(args.datos).read_text(encoding="utf-8"))
+    crudo = load_yaml(s.content_file)
+    items = crudo.get("publicaciones") if isinstance(crudo, dict) else crudo
+    posts = {str(p.get("id")): p for p in (items or [])}
+    print(analitica.informe(datos, posts, dias=args.dias))
+    return 0
+
+
+def cmd_referencias_cifrar(args) -> int:
+    from . import analitica
+
+    s = _settings(args)
+    origen = Path(args.desde)
+    if not _fuera_del_repositorio(origen, s.root):
+        print("La lista sin cifrar no puede estar dentro del repositorio (es público). Muévela, p. ej., a /tmp.")
+        return 1
+    path, n = analitica.cifrar_referencias(s.root, load_yaml(origen) or {})
+    print(f"Lista cifrada: {n} cuentas en {path.relative_to(s.root)}. Ya puedes borrar {origen}.")
+    return 0
+
+
 def cmd_probar_meta(args) -> int:
     """Comprueba que Meta descarga las piezas desde la web: crea un contenedor de prueba sin publicarlo."""
     from datetime import date
@@ -453,6 +538,25 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser("probar-meta", help="comprueba que Meta descarga las piezas de la web (sin publicar nada)")
     p.add_argument("pieza", nargs="?", default=None, help="id de la pieza (por defecto, la siguiente de la cola)")
     p.set_defaults(func=cmd_probar_meta)
+
+    p = sub.add_parser("medir", help="mide la cuenta, nuestras publicaciones y las de referencia (lo usa el flujo «Medir Instagram»)")
+    p.add_argument("--referencias", choices=["auto", "si", "no"], default="auto",
+                   help="cuentas de referencia: auto = una vez por semana")
+    p.set_defaults(func=cmd_medir)
+
+    p = sub.add_parser("analitica-descargar", help="lanza «Medir Instagram» y descifra aquí una copia de los datos")
+    p.add_argument("--salida", default="/tmp/analitica.json", help="archivo (fuera del repositorio)")
+    p.add_argument("--referencias", choices=["auto", "si", "no"], default="auto")
+    p.set_defaults(func=cmd_analitica_descargar)
+
+    p = sub.add_parser("analitica-informe", help="informe de texto a partir de los datos descifrados")
+    p.add_argument("--datos", default="/tmp/analitica.json")
+    p.add_argument("--dias", type=int, default=28)
+    p.set_defaults(func=cmd_analitica_informe)
+
+    p = sub.add_parser("referencias-cifrar", help="cifra la lista de cuentas de referencia para el flujo")
+    p.add_argument("--desde", required=True, help="YAML con «cuentas: [{usuario, grupo, nota}]», fuera del repositorio")
+    p.set_defaults(func=cmd_referencias_cifrar)
 
     args = ap.parse_args(argv)
     return args.func(args)
