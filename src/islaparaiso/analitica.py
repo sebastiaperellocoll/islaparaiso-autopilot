@@ -283,6 +283,10 @@ def _valor(d: dict) -> Any:
     return vals[-1].get("value") if vals else None
 
 
+def _corto(exc: Exception, n: int = 200) -> str:
+    return str(exc).split(" → ")[0][:n]
+
+
 def _sin_permiso(exc: Exception) -> bool:
     msg = str(exc).lower()
     return getattr(exc, "code", None) in (10, 200) or "permission" in msg or "permiso" in msg
@@ -310,7 +314,7 @@ def _insights_publicacion(client, media_id: str, producto: str | None, estado: d
         return _filas(r)
     except InstagramError as exc:
         if _sin_permiso(exc):
-            estado["sin_permiso"] = str(exc)[:240]
+            estado["sin_permiso"] = _corto(exc, 240)
             return {}
         if clave in validas:      # la lista ya era buena: esta publicación es la que no tiene datos
             return {}
@@ -321,7 +325,7 @@ def _insights_publicacion(client, media_id: str, producto: str | None, estado: d
             buenas.append(m)
         except InstagramError as exc:
             if _sin_permiso(exc):
-                estado["sin_permiso"] = str(exc)[:240]
+                estado["sin_permiso"] = _corto(exc, 240)
                 return {}
     validas[clave] = buenas
     return out
@@ -354,7 +358,7 @@ def medir_cuenta(client, datos: dict, ahora: datetime) -> None:
                     if _sin_permiso(exc2):
                         break
         if not metricas:
-            datos["avisos"].append(f"Métricas de la cuenta no disponibles: {str(error)[:200]}")
+            datos["avisos"].append(f"Métricas de la cuenta no disponibles: {_corto(error)}")
     fila.update(metricas)
     datos["cuenta"]["usuario"] = info.get("username")
     _anotar(datos["cuenta"]["historial"], fila)
@@ -408,10 +412,10 @@ def medir_referencias(client, datos: dict, cuentas: list[dict], ahora: datetime)
         try:
             bd = client.business_discovery(c["usuario"], MEDIA_REFERENCIA)
         except InstagramError as exc:
-            ref["error"] = str(exc)[:300]
+            ref["error"] = _corto(exc, 300)
             ref["error_fecha"] = hoy
             if _sin_permiso(exc) and not bien:
-                datos["avisos"].append(f"Business Discovery sin permiso: {str(exc)[:240]}")
+                datos["avisos"].append(f"Business Discovery sin permiso: {_corto(exc, 240)}")
                 break
             continue
         bien += 1
@@ -474,8 +478,10 @@ def descargar(destino: Path, referencias: str = "auto", repo: str | None = None,
     repo = repo or _repo()
     privada, publica = nueva_clave()
     inicio = datetime.now(timezone.utc) - timedelta(seconds=30)
-    subprocess.run(["gh", "workflow", "run", FLUJO, "--repo", repo, "-f", f"para={publica}",
-                    "-f", f"referencias={referencias}"], check=True, capture_output=True, text=True)
+    lanzado = subprocess.run(["gh", "workflow", "run", FLUJO, "--repo", repo, "--ref", "main", "-f", f"para={publica}",
+                              "-f", f"referencias={referencias}"], capture_output=True, text=True)
+    if lanzado.returncode:
+        raise RuntimeError(f"No se pudo lanzar «Medir Instagram»: {(lanzado.stderr or lanzado.stdout).strip()[:300]}")
     limite = time.monotonic() + espera
     candidatas: list[int] = []
     while time.monotonic() < limite:
