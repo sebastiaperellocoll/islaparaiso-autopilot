@@ -69,8 +69,12 @@ temas:
     claro: "#C9714E"
     sobre: "#FFD9A8"
     cta: "Pide una valoración"
-    boton: "Pide una valoración"
+    # Una sola palabra para escribir: es lo que más contestan los propietarios. Mirad los mensajes privados
+    # de Instagram y el WhatsApp: quien escriba «VALOR» (o «VALUE») quiere saber cuánto vale su casa.
+    cta_linea: "¿Quieres saber cuánto vale la tuya? Escríbenos «VALOR» por privado o por WhatsApp al {tel} (enlace en la bio)."
+    boton: "Escríbenos «VALOR»"
     cta_en: "Ask us for a valuation"
+    cta_linea_en: "Want to know what yours is worth? Send us \"VALUE\" by DM or on WhatsApp: {tel} (link in bio)."
     emoji: "🏡"
   comprar:       # mar
     nombre: "Comprar"

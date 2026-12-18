@@ -124,6 +124,25 @@ Cada lunes, una tarea programada de Claude mira qué ha pasado con la vivienda e
 **Ver lo que ha salido:** `state/published.json`, con el enlace de cada publicación.
 **Ver las piezas antes de que salgan:** `https://www.islaparaisoproperties.com/media/<id>/01.jpg` (o `reel.mp4`).
 
+### Medir y mejorar
+
+- **Cada noche** el flujo «Medir Instagram» guarda cómo va cada publicación (alcance, visualizaciones,
+  guardados, compartidos), los seguidores y, una vez por semana, los de las cuentas de referencia del
+  sector. Todo va cifrado en `state/analitica.enc` (la lista de cuentas, en `config/referencias.enc`):
+  el repositorio es público y esos números no.
+- **Cada domingo** una revisión automática lee esos números, apunta lo aprendido en
+  `content/instagram/aprendizajes.md` y mejora las publicaciones de la semana siguiente.
+- Para que Instagram dé las estadísticas, el token necesita el permiso **instagram_manage_insights**:
+  1. developers.facebook.com → app **ISLAPARAISOPROPERTIES** → Casos de uso → Personalizar (el de Instagram).
+  2. En «Permisos y funciones», **Añadir** en `instagram_manage_insights` (y en `pages_read_engagement`, si sale).
+  3. API setup with Unified login → 2. Generar tokens de acceso → **Generar token**.
+  4. GitHub → Settings → Secrets and variables → Actions → `IG_ACCESS_TOKEN` → Update, y pegar el token nuevo.
+  Con el token nuevo, el historial cifrado empieza de cero y la revisión del domingo vuelve a cifrar la
+  lista de cuentas de referencia.
+- Para ver los datos en un ordenador con acceso al repositorio:
+  `PYTHONPATH=src python -m islaparaiso analitica-descargar` y después `… analitica-informe`.
+  Se guardan en `/tmp`, nunca dentro del repositorio.
+
 ### Añadir una publicación
 Copia una de `content/posts.yaml` y cámbiale el `id` y los textos:
 

@@ -59,13 +59,22 @@ def build_caption(post: Post, brand: dict, hashtag_sets: dict) -> str:
     compartir = str(raw.get("compartir") or "").strip()
     if compartir:
         partes += ["", f"📩 {compartir}"]
-    partes += ["", f"{emoji} {cta}: enlace en la bio" + (f" o {tel}." if tel else ".")]
+    # «cta_linea»: la frase entera de la llamada a la acción (p. ej. con una palabra clave para escribir).
+    linea = str(raw.get("cta_linea") or tema.get("cta_linea") or "").strip()
+    linea_en = str(raw.get("cta_linea_en") or tema.get("cta_linea_en") or "").strip()
+    if linea and tel:
+        partes += ["", f"{emoji} " + linea.replace("{tel}", tel)]
+    else:
+        partes += ["", f"{emoji} {cta}: enlace en la bio" + (f" o {tel}." if tel else ".")]
     if post.ingles:
         partes += ["", "🇬🇧 " + post.ingles.strip()]
         compartir_en = str(raw.get("compartir_en") or "").strip()
         if compartir_en:
             partes += ["", f"📩 {compartir_en}"]
-        partes += ["", f"{emoji} {cta_en}: link in bio" + (f" or {tel_int}." if tel_int else ".")]
+        if linea_en and tel_int:
+            partes += ["", f"{emoji} " + linea_en.replace("{tel}", tel_int)]
+        else:
+            partes += ["", f"{emoji} {cta_en}: link in bio" + (f" or {tel_int}." if tel_int else ".")]
     if post.fuentes:
         partes += ["", "Fuentes / Sources: " + "; ".join(post.fuentes) + "."]
     tags = hashtags_for(post, hashtag_sets, int(brand.get("instagram", {}).get("max_hashtags", MAX_HASHTAGS_IG)))

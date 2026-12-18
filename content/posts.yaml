@@ -359,6 +359,66 @@ publicaciones:
 
       There are reduced rates if it will be your main residence, with conditions and price caps. New builds pay 10% VAT plus stamp duty instead.
 
+- id: precios-inca-raiguer
+  titulo: "Precio por metro: Inca y el Raiguer"
+  tema: vender
+  formato: carrusel
+  fuentes: ["idealista, informe de precios de venta, noviembre de 2026"]
+  compartir: "Envíaselo a quien tenga casa en Inca o en el Raiguer."
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Noviembre de 2026"
+      titulo: "Lo que se pide por metro *en tu pueblo*"
+      subtitulo: "Inca y el Raiguer, con los datos de idealista."
+      dibujo: pueblo
+    - plantilla: dato
+      fondo: niebla
+      etiqueta: "Inca"
+      cifra: "3.053"
+      unidad: "€/m²"
+      texto: "piden de media los anuncios de venta. Un 17,3 % más que hace un año."
+      fuente: "idealista, noviembre de 2026"
+      dibujo: casa
+    - plantilla: lista
+      titulo: "El *Raiguer*, en €/m²"
+      numerada: false
+      puntos:
+        - "Alaró: 4.566"
+        - "Santa Maria del Camí: 4.500"
+        - "Campanet: 4.015"
+        - "Binissalem: 3.121"
+        - "Selva: 3.120"
+        - "Lloseta: 2.990"
+    - plantilla: texto
+      etiqueta: "Ojo"
+      titulo: "Pedir *no es vender*."
+      cuerpo: "Es la media de lo que se pide en los anuncios. El precio de tu casa depende de la calle, el estado y los papeles."
+      dibujo: lupa
+    - plantilla: cta
+      titulo: "¿Y *la tuya*?"
+      texto: "Te decimos con datos de tu calle qué precio tiene."
+  texto:
+    gancho: "Inca: 3.053 €/m² de media en los anuncios, un 17,3 % más que hace un año. ¿Y en tu pueblo? 👇"
+    cuerpo: |
+      Lo que se pide de media por metro en los anuncios de venta (idealista, noviembre de 2026):
+
+      Inca: 3.053 €/m² (+17,3 % en un año)
+      Alaró: 4.566 €/m² (+2,5 %)
+      Santa Maria del Camí: 4.500 €/m² (+5,4 %)
+      Campanet: 4.015 €/m² (+16,4 %)
+      Binissalem: 3.121 €/m² (+2,9 %)
+      Selva: 3.120 €/m² (+0,3 %)
+      Lloseta: 2.990 €/m² (+35,3 %)
+
+      Ojo: es lo que se pide, no lo que se vende. El precio de cada casa depende de la calle, del estado y de que los papeles estén al día.
+    en: |
+      Inca: an average asking price of €3,053/m², 17.3% more than a year ago. What about your village?
+
+      Average asking price per m² in sale listings (idealista, November 2026): Inca 3,053 · Alaró 4,566 · Santa Maria del Camí 4,500 · Campanet 4,015 · Binissalem 3,121 · Selva 3,120 · Lloseta 2,990.
+
+      These are asking prices, not sale prices: every home depends on its street, its condition and its paperwork.
+
 - id: quien-paga-agencia
   titulo: "Mito: la agencia la paga el inquilino"
   tema: alquilar
@@ -437,6 +497,58 @@ publicaciones:
       7. Pay the tax and register the home in your name
 
       Step one is often the slowest. Apply for your NIE before you fall in love with a house.
+
+- id: vender-con-hipoteca
+  titulo: "Vender una casa con hipoteca"
+  tema: vender
+  formato: carrusel
+  compartir: "Envíaselo a quien piense que no puede vender porque aún paga la hipoteca."
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Vender"
+      titulo: "¿Se puede vender *con hipoteca*?"
+      subtitulo: "Sí. Y es lo más normal."
+      dibujo: llave
+    - plantilla: texto
+      etiqueta: "Antes de nada"
+      titulo: "Pide al banco *lo que queda*."
+      cuerpo: "Un certificado con la deuda pendiente. Con ese número sabes cuánto te quedará a ti."
+      dibujo: papeles
+    - plantilla: texto
+      etiqueta: "En la notaría"
+      titulo: "Se paga *con la venta*."
+      cuerpo: "Parte del dinero del comprador cancela la hipoteca el mismo día de la firma. El resto es para ti."
+      dibujo: monedas
+    - plantilla: texto
+      etiqueta: "Mira tu escritura"
+      titulo: "¿Cobran por *cancelarla antes*?"
+      cuerpo: "Algunas hipotecas tienen una comisión por cancelación anticipada. Lo dice la escritura del préstamo."
+      dibujo: lupa
+    - plantilla: texto
+      etiqueta: "Después"
+      titulo: "Bórrala *del Registro*."
+      cuerpo: "Pagar la deuda no la quita sola del Registro de la Propiedad. Pregunta quién lo tramita y quién lo paga."
+      dibujo: casa
+    - plantilla: cta
+      titulo: "¿Quieres vender *y aún pagas*?"
+      texto: "Lo vemos contigo con números: precio, deuda y lo que te queda."
+  texto:
+    gancho: "«No puedo vender, todavía pago la hipoteca». Sí puedes, y es lo más normal 👇"
+    cuerpo: |
+      Así funciona:
+
+      1. Pides al banco un certificado con la deuda pendiente.
+      2. El día de la firma, parte del dinero del comprador cancela la hipoteca. El resto es para ti.
+      3. Mira en la escritura del préstamo si hay comisión por cancelación anticipada.
+      4. Pagada la deuda, falta borrarla del Registro de la Propiedad: pregunta quién lo tramita y quién lo paga.
+    en: |
+      "I can't sell, I still have a mortgage." You can, and it is the most common case.
+
+      1. Ask your bank for a certificate showing the outstanding debt.
+      2. On signing day, part of the buyer's money pays off the mortgage. The rest is yours.
+      3. Check your loan deed for an early repayment fee.
+      4. Once paid, the mortgage still has to be removed from the Land Registry: ask who handles it and who pays.
 
 - id: mercados-semanales
   titulo: "Mercados semanales por día"
@@ -519,6 +631,73 @@ publicaciones:
 
       Starting far too high "just in case" usually ends in price cuts and a listing everyone has already seen.
 
+- id: precios-pla-norte
+  titulo: "Precio por metro: el Pla y el norte"
+  tema: vender
+  formato: carrusel
+  fuentes: ["idealista, informe de precios de venta, noviembre de 2026"]
+  compartir: "Envíaselo a quien tenga casa en el Pla o en el norte."
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Noviembre de 2026"
+      titulo: "Lo que se pide por metro *en tu pueblo*"
+      subtitulo: "El Pla y el norte de Mallorca, con los datos de idealista."
+      dibujo: molino
+    - plantilla: lista
+      titulo: "El *Pla*, en €/m²"
+      numerada: false
+      puntos:
+        - "Sencelles: 3.729"
+        - "Sineu: 3.466"
+        - "Algaida: 3.424"
+        - "Porreres: 2.804"
+        - "Petra: 2.543"
+    - plantilla: lista
+      titulo: "El *norte*, en €/m²"
+      numerada: false
+      puntos:
+        - "Pollença: 5.442"
+        - "Alcúdia: 5.270"
+        - "Santa Margalida: 3.895"
+        - "Sa Pobla: 2.870"
+        - "Muro: 2.605"
+    - plantilla: texto
+      etiqueta: "Ojo"
+      titulo: "Pedir *no es vender*."
+      cuerpo: "Es la media de lo que se pide en los anuncios. El precio de tu casa depende de la calle, el estado y los papeles."
+      dibujo: lupa
+    - plantilla: cta
+      titulo: "¿Y *la tuya*?"
+      texto: "Te decimos con datos de tu calle qué precio tiene."
+  texto:
+    gancho: "Sineu +14,7 %, Sa Pobla +10,4 %, Muro +11,3 %… ¿Cuánto se pide hoy por metro en tu pueblo? 👇"
+    cuerpo: |
+      Lo que se pide de media por metro en los anuncios de venta (idealista, noviembre de 2026) y cuánto ha cambiado en un año:
+
+      El Pla
+      Sencelles: 3.729 €/m² (+3,3 %)
+      Sineu: 3.466 €/m² (+14,7 %)
+      Algaida: 3.424 €/m²
+      Porreres: 2.804 €/m² (−3,7 %)
+      Petra: 2.543 €/m² (+10,5 %)
+
+      El norte
+      Pollença: 5.442 €/m² (+10,0 %)
+      Alcúdia: 5.270 €/m² (+9,9 %)
+      Santa Margalida: 3.895 €/m² (+11,3 %)
+      Sa Pobla: 2.870 €/m² (+10,4 %)
+      Muro: 2.605 €/m² (+11,3 %)
+
+      Ojo: es lo que se pide, no lo que se vende. El precio de cada casa depende de la calle, del estado y de los papeles.
+    en: |
+      How much is asked per m² in your village? Average asking prices in sale listings (idealista, November 2026):
+
+      Pla de Mallorca: Sencelles 3,729 · Sineu 3,466 · Algaida 3,424 · Porreres 2,804 · Petra 2,543.
+      The north: Pollença 5,442 · Alcúdia 5,270 · Santa Margalida 3,895 · Sa Pobla 2,870 · Muro 2,605.
+
+      These are asking prices, not sale prices: every home depends on its street, its condition and its paperwork.
+
 - id: nota-simple
   titulo: "Cómo leer una nota simple"
   tema: comprar
@@ -589,6 +768,50 @@ publicaciones:
       For a main residence in Spain, a shorter contract is extended year by year up to five years if the tenant wants to stay. Seven, if the landlord is a company.
 
       A good tenant for five years is peace of mind. But if you may need the home back sooner, talk to us before signing.
+
+- id: vender-alquilada
+  titulo: "Vender una casa alquilada"
+  tema: vender
+  formato: carrusel
+  fuentes: ["Ley de Arrendamientos Urbanos, arts. 14 y 25"]
+  compartir: "Envíaselo a quien tenga un piso alquilado y esté pensando en venderlo."
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Vender"
+      titulo: "¿Se puede vender *una casa alquilada*?"
+      subtitulo: "Sí, con tres cosas claras."
+      dibujo: puerta
+    - plantilla: texto
+      etiqueta: "Uno"
+      titulo: "El contrato *sigue*."
+      cuerpo: "El comprador pasa a ser el casero, con el mismo contrato."
+      dibujo: papeles
+    - plantilla: texto
+      etiqueta: "Dos"
+      titulo: "El inquilino puede *comprar primero*."
+      cuerpo: "Suele tener derecho a comprarla antes que otro, en las mismas condiciones, salvo que renunciara en el contrato."
+      dibujo: llave
+    - plantilla: texto
+      etiqueta: "Tres"
+      titulo: "Cuéntaselo *pronto*."
+      cuerpo: "Las visitas van mucho mejor con un inquilino que sabe qué pasa y cuándo."
+      dibujo: calendario
+    - plantilla: cta
+      titulo: "¿Tu casa *está alquilada*?"
+      texto: "Vemos contigo cómo venderla sin líos con el contrato."
+  texto:
+    gancho: "¿Tienes un piso alquilado y quieres venderlo? Se puede. Tres cosas que conviene saber 👇"
+    cuerpo: |
+      1. El contrato sigue: el comprador pasa a ser el casero.
+      2. El inquilino suele tener derecho a comprarla antes que otro, en las mismas condiciones, salvo que renunciara en el contrato. Revisa el tuyo.
+      3. Cuéntaselo pronto: las visitas van mucho mejor con un inquilino que sabe qué pasa y cuándo.
+    en: |
+      Selling a property that is let? You can. Three things worth knowing:
+
+      1. The lease continues: the buyer becomes the new landlord.
+      2. The tenant usually has the right to buy it first, on the same terms, unless they waived it in the contract. Check yours.
+      3. Tell your tenant early: viewings go much better when they know what is happening and when.
 
 - id: compradores-extranjeros-37
   titulo: "Dato: 37 % de compradores extranjeros"
@@ -1498,7 +1721,7 @@ publicaciones:
     - plantilla: cta
       titulo: "Se evitan *antes* de empezar."
   texto:
-    gancho: "3 errores muy comunes al vender una casa (y los tres se evitan antes de empezar) 👇"
+    gancho: "3 errores muy comunes al vender una casa en Mallorca (y los tres se evitan antes de empezar) 👇"
     cuerpo: |
       1. Salir muy caro «por si acaso». La casa se queda vista y luego toca bajar.
       2. Poner fotos a oscuras. La primera visita es en el móvil.
@@ -1511,6 +1734,44 @@ publicaciones:
       1. Asking far too much "just in case". The listing goes stale and then the price has to drop.
       2. Dark photos. The first viewing happens on a phone.
       3. Leaving the paperwork until last. An expired certificate of habitability can stop the signing.
+
+- id: reel-precio-inca
+  titulo: "Reel: lo que se pide en Inca"
+  tema: vender
+  formato: reel
+  fuentes: ["idealista, informe de precios de venta, noviembre de 2026"]
+  diapositivas:
+    - plantilla: portada
+      clip: llaves-dos
+      titulo: "¿Tienes casa *en Inca*?"
+    - plantilla: texto
+      clip: calculadora-portatil
+      etiqueta: "Hace un año"
+      titulo: "Los anuncios pedían *unos 2.600 €/m²*."
+    - plantilla: texto
+      clip: paseo-amanecer
+      etiqueta: "Hoy"
+      titulo: "*3.053 €/m²* de media."
+      cuerpo: "Un 17,3 % más (idealista, noviembre de 2026)."
+    - plantilla: texto
+      clip: revisando-papeles
+      etiqueta: "Pero"
+      titulo: "Pedir *no es vender*."
+      cuerpo: "Tu precio depende de la calle, el estado y los papeles."
+    - plantilla: cta
+      titulo: "¿Cuánto vale *la tuya*?"
+  texto:
+    gancho: "Inca: los anuncios de venta piden un 17,3 % más que hace un año 👇"
+    cuerpo: |
+      Según idealista, en noviembre de 2026 los anuncios de venta en Inca pedían de media 3.053 €/m², un 17,3 % más que un año antes.
+
+      Ojo: es lo que se pide, no lo que se vende. El precio de cada casa depende de la calle, del estado y de que los papeles estén al día.
+    en: |
+      Inca: asking prices in sale listings are up 17.3% in a year.
+
+      According to idealista, homes for sale in Inca were listed at an average of €3,053/m² in November 2026.
+
+      These are asking prices, not sale prices: every home depends on its street, its condition and its paperwork.
 
 - id: reel-ven-en-enero
   titulo: "Reel: ven a verla en invierno"
