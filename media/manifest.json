@@ -1,0 +1,770 @@
+{
+  "posts": {
+    "hola-isla-paraiso": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "1b31e2b065d8d279",
+      "cache": true
+    },
+    "feliz-navidad": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "0538632e74d62e04",
+      "cache": true
+    },
+    "ano-nuevo-casa-nueva": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "3c7adce0b7d6aea6",
+      "cache": true
+    },
+    "sant-antoni": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "b79b547a095d0f88",
+      "cache": true
+    },
+    "almendros-en-flor": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "c8d3ecfcb594726c",
+      "cache": true
+    },
+    "dia-illes-balears": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "88a7c2cdfafcf729",
+      "cache": true
+    },
+    "reel-vender-en-2027": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "646366e32859eb3a",
+      "cache": true
+    },
+    "reel-flechazo": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "899e30eae960a34e",
+      "cache": true
+    },
+    "documentos-vender-casa": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "0e56c9bbcc0776c4",
+      "cache": true
+    },
+    "impuesto-compra-baleares": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "c8239c9088204b8e",
+      "cache": true
+    },
+    "precios-inca-raiguer": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "d9c43f8de6328767",
+      "cache": true
+    },
+    "quien-paga-agencia": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "9b0a08dcf46da2d3",
+      "cache": true
+    },
+    "pasos-comprar-desde-fuera": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "e6bd25e24f98a5db",
+      "cache": true
+    },
+    "vender-con-hipoteca": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ],
+      "digest": "245c541b9365cbef",
+      "cache": true
+    },
+    "mercados-semanales": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "d8ccfeed149c2530",
+      "cache": true
+    },
+    "precio-de-salida": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "373d78b89ad82432",
+      "cache": true
+    },
+    "precios-pla-norte": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "c5ca4e8cc758d24c",
+      "cache": true
+    },
+    "nota-simple": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "067fd2b17b37fc19",
+      "cache": true
+    },
+    "alquiler-cinco-anos": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "a13318fe267b4412",
+      "cache": true
+    },
+    "vender-alquilada": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "678cabbd9eb3567d",
+      "cache": true
+    },
+    "compradores-extranjeros-37": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "3dcb3fb28b2e1bd0",
+      "cache": true
+    },
+    "palabras-casas-mallorca": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg"
+      ],
+      "digest": "fb28eee596a806d8",
+      "cache": true
+    },
+    "plusvalia-sin-ganancia": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "fef563e063b6aaab",
+      "cache": true
+    },
+    "reserva-o-arras": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "3190c60ea9136f00",
+      "cache": true
+    },
+    "fianza-alquiler": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "9508c430398747f6",
+      "cache": true
+    },
+    "golden-visa": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "da4a2225ef137e56",
+      "cache": true
+    },
+    "como-trabajamos": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "ea8f2a954276794f",
+      "cache": true
+    },
+    "vender-casa-heredada": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "063ee9bd1473f353",
+      "cache": true
+    },
+    "casa-en-suelo-rustico": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg"
+      ],
+      "digest": "0149bf21defede60",
+      "cache": true
+    },
+    "quien-repara": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "fcfbb5b6a8d786cc",
+      "cache": true
+    },
+    "gastos-casa-no-residentes": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "a419dee1932bbc67",
+      "cache": true
+    },
+    "persianas-mallorquinas": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "fb3b8c48daabae33",
+      "cache": true
+    },
+    "mayores-65-irpf": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "3754e035134fbb09",
+      "cache": true
+    },
+    "visita-dia-y-noche": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "b3f0c27f9775d272",
+      "cache": true
+    },
+    "alquilar-tu-piso-lista": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "3d351acb7cafae92",
+      "cache": true
+    },
+    "retencion-tres-por-ciento": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "31671a7346a0eb29",
+      "cache": true
+    },
+    "gastos-al-vender": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "162385d131a22645",
+      "cache": true
+    },
+    "deudas-de-comunidad": {
+      "formato": "imagen",
+      "files": [
+        "01.jpg"
+      ],
+      "digest": "eed5914942a87ad8",
+      "cache": true
+    },
+    "finca-o-possessio": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg"
+      ],
+      "digest": "dc9b1d4a58b15811",
+      "cache": true
+    },
+    "reinvertir-vivienda-habitual": {
+      "formato": "carrusel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg"
+      ],
+      "digest": "20db7406ee1e208e",
+      "cache": true
+    },
+    "reel-hola-mallorca": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "ed117967c06b5ddb",
+      "cache": true
+    },
+    "reel-cinco-cosas-visita": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "6b25efa952304496",
+      "cache": true
+    },
+    "reel-tres-errores-vender": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "0434bb7682099972",
+      "cache": true
+    },
+    "reel-precio-inca": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "9397d20943f885e9",
+      "cache": true
+    },
+    "reel-ven-en-enero": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "9feb9b6754fe18bc",
+      "cache": true
+    },
+    "reel-alquilar-tranquilo": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "56dd1da474413d4a",
+      "cache": true
+    },
+    "reel-palma-o-pueblo": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "adccac144b23092e",
+      "cache": true
+    },
+    "reel-fotos-que-venden": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "28696e1ec4b5aeea",
+      "cache": true
+    },
+    "reel-primero-el-banco": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "af815fad4a78fcbb",
+      "cache": true
+    },
+    "reel-se-rompe-la-caldera": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "f547e7ab028a6f26",
+      "cache": true
+    },
+    "reel-nie": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "056783a510062a00",
+      "cache": true
+    },
+    "reel-la-misma-casa": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "e98fab9646fe5508",
+      "cache": true
+    },
+    "reel-visita-en-veinte-minutos": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "7ac5795a97c03141",
+      "cache": true
+    },
+    "reel-soller": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "c935ea40a2ce46bc",
+      "cache": true
+    },
+    "reel-casa-heredada": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "0c9c7fd04610c97f",
+      "cache": true
+    },
+    "reel-fotos-antes-de-llaves": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "13cab67f975028ce",
+      "cache": true
+    },
+    "reel-lo-que-no-pone-el-precio": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "10a65a68ae6849bc",
+      "cache": true
+    },
+    "reel-firmar-a-distancia": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "28fa4ac56ddb8f46",
+      "cache": true
+    },
+    "reel-metro-cuadrado": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "612501836207ad98",
+      "cache": true
+    },
+    "reel-por-el-mar-o-por-el-pueblo": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "34293538cd1ca8ef",
+      "cache": true
+    },
+    "reel-notario-y-abogado": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "7db8849c62914563",
+      "cache": true
+    },
+    "reel-la-cala-esta-cerca": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "15805da92de2695a",
+      "cache": true
+    },
+    "reel-la-luz-no-sale-en-el-plano": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "9d10e0fc7bc25038",
+      "cache": true
+    },
+    "reel-reformar-antes-de-vender": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "9869a816680dd97d",
+      "cache": true
+    },
+    "reel-leer-antes-de-pagar": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "e87e33fe08507e25",
+      "cache": true
+    },
+    "reel-la-fianza": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "016d1ccf87995e2e",
+      "cache": true
+    },
+    "reel-cuatro-palabras": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "d543cacc59554cb8",
+      "cache": true
+    },
+    "reel-treinta-dias-plusvalia": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "d87db3cab49c5612",
+      "cache": true
+    },
+    "reel-cuanto-vale-tu-casa": {
+      "formato": "reel",
+      "files": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "cover.jpg",
+        "reel.mp4"
+      ],
+      "digest": "7957df41f9f998f1",
+      "cache": true
+    }
+  }
+}
