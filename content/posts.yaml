@@ -1707,7 +1707,7 @@ publicaciones:
       clip: llaves-dos
       titulo: "¿Tienes casa *en Inca*?"
     - plantilla: texto
-      clip: calculadora-portatil
+      clip: monedas-euro
       etiqueta: "Hace un año"
       titulo: "Los anuncios pedían *unos 2.600 €/m²*."
     - plantilla: texto
@@ -1716,7 +1716,7 @@ publicaciones:
       titulo: "*3.053 €/m²* de media."
       cuerpo: "Un 17,3 % más (idealista, noviembre de 2026)."
     - plantilla: texto
-      clip: revisando-papeles
+      clip: casa-ventanales
       etiqueta: "Pero"
       titulo: "Pedir *no es vender*."
       cuerpo: "Tu precio depende de la calle, el estado y los papeles."
@@ -1745,7 +1745,7 @@ publicaciones:
       clip: entrega-llaves
       titulo: "3 errores *al vender* una casa"
     - plantilla: texto
-      clip: calculadora-portatil
+      clip: reloj-agujas
       etiqueta: "Error 1"
       titulo: "Salir muy caro *«por si acaso»*."
       cuerpo: "La casa se queda vista y luego toca bajar."
@@ -1755,7 +1755,7 @@ publicaciones:
       titulo: "Fotos a oscuras."
       cuerpo: "La primera visita es en el móvil."
     - plantilla: texto
-      clip: revisando-papeles
+      clip: plano-llaves
       etiqueta: "Error 3"
       titulo: "Dejar los papeles *para el final*."
       cuerpo: "Una cédula caducada puede parar la firma."
@@ -2217,7 +2217,7 @@ publicaciones:
   fuentes: ["Decreto Legislativo 1/2014 de las Illes Balears, art. 10"]
   diapositivas:
     - plantilla: portada
-      clip: calculadora-portatil
+      clip: salon-abierto
       titulo: "El precio *no es* lo que pagas."
     - plantilla: lista
       etiqueta: "Segunda mano en Baleares"
@@ -2496,7 +2496,7 @@ publicaciones:
   hashtags: papeles
   diapositivas:
     - plantilla: portada
-      clip: revisando-papeles
+      clip: pareja-planos
       titulo: "Lee esto antes de *dar un euro*."
     - plantilla: lista
       etiqueta: "La nota simple dice"

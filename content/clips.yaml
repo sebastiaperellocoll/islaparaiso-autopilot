@@ -6,7 +6,7 @@
 #   · Si el texto dice que algo es Mallorca, el vídeo tiene que ser de Mallorca. Lo que no lo es, aquí lo pone.
 #   · Nada que dé a entender que las personas del vídeo son clientes, son del equipo o recomiendan la agencia.
 #   · Nadie reconocible en una situación mala o ridícula: para errores y problemas, mejor manos y objetos.
-#   · Nada de logotipos ni de textos grandes en otro idioma.
+#   · Nada de logotipos ni de documentos o textos legibles en otro idioma.
 #   · Lo importante, en la mitad de arriba de la imagen: el texto va abajo.
 #
 #  Uso en content/posts.yaml, en una diapositiva de un reel:   clip: cala-agulla
@@ -256,14 +256,9 @@ clips:
     inicio: 2
     descripcion: Mujer leyendo un contrato con otra persona.
     temas: [alquilar, comprar]
-  revisando-papeles:
-    pexels: 7735912
-    autor: Mikhail Nilov
-    pagina: https://www.pexels.com/video/people-discussing-documents-7735912/
-    archivo: https://videos.pexels.com/video-files/7735912/7735912-hd_1080_1920_25fps.mp4
-    inicio: 1
-    descripcion: Manos repasando documentos sobre una mesa (sin caras).
-    temas: [vender, comprar]
+  # Quitados el 21-12-2026 por textos legibles en inglés: no volver a usarlos.
+  #   Pexels 7735912 (manos con papeles): se lee un formulario de seguros («Your Personal Details»…).
+  #   Pexels 7688135 (calculadora y portátil): abajo se lee una factura («INVOICE», «1234 Main Street»…).
   reunion-documentos:
     pexels: 7687773
     autor: Kindel Media
@@ -272,14 +267,6 @@ clips:
     inicio: 2
     descripcion: Dos personas se dan la mano en una oficina luminosa.
     temas: [marca, vender]
-  calculadora-portatil:
-    pexels: 7688135
-    autor: Kindel Media
-    pagina: https://www.pexels.com/video/a-person-using-a-calculator-7688135/
-    archivo: https://videos.pexels.com/video-files/7688135/7688135-uhd_1440_2560_30fps.mp4
-    inicio: 1
-    descripcion: Manos con calculadora y portátil (sin caras).
-    temas: [vender, comprar, alquilar]
   monedas-euro:
     pexels: 34263260
     autor: Just For Music And Film
