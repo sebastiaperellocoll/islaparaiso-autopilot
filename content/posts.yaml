@@ -103,7 +103,7 @@ publicaciones:
         - "¿Dónde quieres estar dentro de diez años?"
       dibujo: cajas
   texto:
-    gancho: "Año nuevo, ¿casa nueva? Tres preguntas antes de empezar a mirar anuncios 👇"
+    gancho: "Año nuevo, ¿casa nueva en Mallorca? Tres preguntas antes de empezar a mirar anuncios 👇"
     cuerpo: |
       1. ¿Qué le falta a tu casa de ahora? A veces es una habitación; a veces, luz o silencio.
       2. ¿Cuánto puedes pagar al mes sin apretarte? Esa cifra manda más que el precio.
@@ -111,7 +111,7 @@ publicaciones:
 
       Con las tres respuestas escritas, buscar es mucho más fácil. Si quieres, las repasamos juntos.
     en: |
-      New year, new home? Three questions before you start scrolling through listings:
+      New year, new home in Mallorca? Three questions before you start scrolling through listings:
 
       1. What is missing in your current home? Sometimes a bedroom, sometimes light or quiet.
       2. How much can you comfortably pay each month? That figure matters more than the price.
@@ -222,13 +222,13 @@ publicaciones:
     - plantilla: cta
       titulo: "Empieza *por el papel*."
   texto:
-    gancho: "¿2027 es el año de vender tu casa? Un plan de cuatro meses, sin prisas 🗓️"
+    gancho: "¿2027 es el año de vender tu casa en Mallorca? Un plan de cuatro meses, sin prisas 🗓️"
     cuerpo: |
       Enero: papeles y precio. Febrero: arreglos pequeños y limpieza a fondo. Marzo: fotos con luz de primavera. Abril: primeras visitas.
 
       Lo que más retrasa una venta no es encontrar comprador, es un papel que falta. Empieza por ahí.
     en: |
-      Is 2027 the year you sell your home? Here is a four-month plan, no rush:
+      Is 2027 the year you sell your home in Mallorca? Here is a four-month plan, no rush:
 
       January: paperwork and price. February: small repairs and a deep clean. March: photos in spring light. April: first viewings.
 
@@ -399,7 +399,7 @@ publicaciones:
       titulo: "¿Y *la tuya*?"
       texto: "Te decimos con datos de tu calle qué precio tiene."
   texto:
-    gancho: "Inca: 3.053 €/m² de media en los anuncios, un 17,3 % más que hace un año. ¿Y en tu pueblo? 👇"
+    gancho: "¿Tienes casa en Inca o en el Raiguer? Mira cuánto ha subido en un año lo que piden los anuncios en tu pueblo 👇"
     cuerpo: |
       Lo que se pide de media por metro en los anuncios de venta (idealista, noviembre de 2026):
 
@@ -413,7 +413,7 @@ publicaciones:
 
       Ojo: es lo que se pide, no lo que se vende. El precio de cada casa depende de la calle, del estado y de que los papeles estén al día.
     en: |
-      Inca: an average asking price of €3,053/m², 17.3% more than a year ago. What about your village?
+      Own a home in Inca or the Raiguer? See how much asking prices in your village have risen in a year.
 
       Average asking price per m² in sale listings (idealista, November 2026): Inca 3,053 · Alaró 4,566 · Santa Maria del Camí 4,500 · Campanet 4,015 · Binissalem 3,121 · Selva 3,120 · Lloseta 2,990.
 
@@ -1696,10 +1696,50 @@ publicaciones:
 
       And ask why they are selling. The answer tells you a lot.
 
+- id: reel-precio-inca
+  titulo: "Reel: lo que se pide en Inca"
+  tema: vender
+  formato: reel
+  fuentes: ["idealista, informe de precios de venta, noviembre de 2026"]
+  compartir: "Envíaselo a quien tenga casa en Inca."
+  diapositivas:
+    - plantilla: portada
+      clip: llaves-dos
+      titulo: "¿Tienes casa *en Inca*?"
+    - plantilla: texto
+      clip: calculadora-portatil
+      etiqueta: "Hace un año"
+      titulo: "Los anuncios pedían *unos 2.600 €/m²*."
+    - plantilla: texto
+      clip: paseo-amanecer
+      etiqueta: "Hoy"
+      titulo: "*3.053 €/m²* de media."
+      cuerpo: "Un 17,3 % más (idealista, noviembre de 2026)."
+    - plantilla: texto
+      clip: revisando-papeles
+      etiqueta: "Pero"
+      titulo: "Pedir *no es vender*."
+      cuerpo: "Tu precio depende de la calle, el estado y los papeles."
+    - plantilla: cta
+      titulo: "¿Cuánto vale *la tuya*?"
+  texto:
+    gancho: "¿Tienes casa en Inca? Los anuncios de venta piden un 17,3 % más que hace un año 👇"
+    cuerpo: |
+      Según idealista, en noviembre de 2026 los anuncios de venta en Inca pedían de media 3.053 €/m², un 17,3 % más que un año antes.
+
+      Ojo: es lo que se pide, no lo que se vende. El precio de cada casa depende de la calle, del estado y de que los papeles estén al día.
+    en: |
+      Own a home in Inca? Asking prices in sale listings are up 17.3% in a year.
+
+      According to idealista, homes for sale in Inca were listed at an average of €3,053/m² in November 2026.
+
+      These are asking prices, not sale prices: every home depends on its street, its condition and its paperwork.
+
 - id: reel-tres-errores-vender
   titulo: "Reel: 3 errores al vender"
   tema: vender
   formato: reel
+  compartir: "Envíaselo a quien esté pensando en vender."
   diapositivas:
     - plantilla: portada
       clip: entrega-llaves
@@ -1735,44 +1775,6 @@ publicaciones:
       1. Asking far too much "just in case". The listing goes stale and then the price has to drop.
       2. Dark photos. The first viewing happens on a phone.
       3. Leaving the paperwork until last. An expired certificate of habitability can stop the signing.
-
-- id: reel-precio-inca
-  titulo: "Reel: lo que se pide en Inca"
-  tema: vender
-  formato: reel
-  fuentes: ["idealista, informe de precios de venta, noviembre de 2026"]
-  diapositivas:
-    - plantilla: portada
-      clip: llaves-dos
-      titulo: "¿Tienes casa *en Inca*?"
-    - plantilla: texto
-      clip: calculadora-portatil
-      etiqueta: "Hace un año"
-      titulo: "Los anuncios pedían *unos 2.600 €/m²*."
-    - plantilla: texto
-      clip: paseo-amanecer
-      etiqueta: "Hoy"
-      titulo: "*3.053 €/m²* de media."
-      cuerpo: "Un 17,3 % más (idealista, noviembre de 2026)."
-    - plantilla: texto
-      clip: revisando-papeles
-      etiqueta: "Pero"
-      titulo: "Pedir *no es vender*."
-      cuerpo: "Tu precio depende de la calle, el estado y los papeles."
-    - plantilla: cta
-      titulo: "¿Cuánto vale *la tuya*?"
-  texto:
-    gancho: "Inca: los anuncios de venta piden un 17,3 % más que hace un año 👇"
-    cuerpo: |
-      Según idealista, en noviembre de 2026 los anuncios de venta en Inca pedían de media 3.053 €/m², un 17,3 % más que un año antes.
-
-      Ojo: es lo que se pide, no lo que se vende. El precio de cada casa depende de la calle, del estado y de que los papeles estén al día.
-    en: |
-      Inca: asking prices in sale listings are up 17.3% in a year.
-
-      According to idealista, homes for sale in Inca were listed at an average of €3,053/m² in November 2026.
-
-      These are asking prices, not sale prices: every home depends on its street, its condition and its paperwork.
 
 - id: reel-ven-en-enero
   titulo: "Reel: ven a verla en invierno"

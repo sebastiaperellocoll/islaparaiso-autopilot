@@ -51,6 +51,10 @@ Aquí no se ponen cifras del negocio ni nombres de otras agencias: el repositori
 - 18 dic 2026 · Punto de partida: pocas interacciones por publicación (la cuenta tiene seguidores
   antiguos y poco activos). Más contenido para propietarios con datos de su pueblo y la palabra VALOR.
   Faltan las estadísticas de alcance (permiso `instagram_manage_insights`).
+- 21 dic 2026 · Aún sin alcance ni datos del sector (falta el permiso) y menos de tres publicaciones de
+  cada tipo: sin conclusiones. Lo poco que hay va con las reglas: gustó más el carrusel de papeles para
+  vender, con «Mallorca» y el problema en el gancho, que los de presentación. Dos piezas con la misma
+  cifra (precios de Inca), separadas una semana: primero el reel, luego el carrusel.
 
 ## Fuentes de la investigación
 
