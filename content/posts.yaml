@@ -773,7 +773,7 @@ publicaciones:
   titulo: "Vender una casa alquilada"
   tema: vender
   formato: carrusel
-  fuentes: ["Ley de Arrendamientos Urbanos, arts. 14 y 25"]
+  fuentes: ["Ley de Arrendamientos Urbanos, arts. 14 y 25", "Real Decreto-ley 29/2026, art. 3 (BOE 7-10-2026)"]
   compartir: "Envíaselo a quien tenga un piso alquilado y esté pensando en venderlo."
   diapositivas:
     - plantilla: portada
@@ -790,7 +790,8 @@ publicaciones:
     - plantilla: texto
       etiqueta: "Dos"
       titulo: "El inquilino puede *comprar primero*."
-      cuerpo: "Suele tener derecho a comprarla antes que otro, en las mismas condiciones, salvo que renunciara en el contrato."
+      cuerpo: "Antes que otro y en las mismas condiciones. Desde octubre de 2026, los contratos nuevos ya no pueden quitarle ese derecho."
+      fuente: "Art. 25 de la Ley de Arrendamientos Urbanos (RDL 29/2026)"
       dibujo: llave
     - plantilla: texto
       etiqueta: "Tres"
@@ -804,13 +805,13 @@ publicaciones:
     gancho: "¿Tienes un piso alquilado y quieres venderlo? Se puede. Tres cosas que conviene saber 👇"
     cuerpo: |
       1. El contrato sigue: el comprador pasa a ser el casero.
-      2. El inquilino suele tener derecho a comprarla antes que otro, en las mismas condiciones, salvo que renunciara en el contrato. Revisa el tuyo.
+      2. El inquilino tiene derecho a comprarla antes que otro, en las mismas condiciones. Desde octubre de 2026, los contratos nuevos ya no pueden quitarle ese derecho. Si el tuyo es anterior, mira qué pone.
       3. Cuéntaselo pronto: las visitas van mucho mejor con un inquilino que sabe qué pasa y cuándo.
     en: |
       Selling a property that is let? You can. Three things worth knowing:
 
       1. The lease continues: the buyer becomes the new landlord.
-      2. The tenant usually has the right to buy it first, on the same terms, unless they waived it in the contract. Check yours.
+      2. The tenant has the right to buy it first, on the same terms. Since October 2026, new leases can no longer take that right away. If yours is older, check what it says.
       3. Tell your tenant early: viewings go much better when they know what is happening and when.
 
 - id: compradores-extranjeros-37
