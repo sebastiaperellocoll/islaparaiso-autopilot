@@ -26,7 +26,6 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 
 | Prioridad | Búsqueda | Categoría | Idiomas | Ojo al escribir |
 |---|---|---|---|---|
-| Alta | valor de referencia del Catastro 2027, cómo consultarlo | fiscalidad | es, en, de | Los de 2027 ya se pueden consultar en la Sede del Catastro. Fuente: Sede del Catastro |
 | Alta | comprar casa con poco ahorro: garantía hipoteca del IBAVI | comprar | es, ca | Avala hasta el 20 % del precio. Requisitos en caib.es. Enlazar a `ayudas-primera-casa-baleares` |
 | Alta | cuánto te ahorras en la renta si alquilas tu casa todo el año | alquilar | es, ca | Reducciones del 15 % al 100 % para contratos desde el 1-12-2026. Fuente: Agencia Tributaria, novedades del RDL 29/2026 |
 | Alta | documentos para vender una casa en Mallorca | vender | es, de, en | Cédula, certificado energético, nota simple. Qué tarda cada uno, con fuente |
@@ -36,6 +35,7 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 | Alta | NIE para comprar casa en España | extranjeros | en, de | Formulario y tasas vigentes. Fuente: Policía Nacional o consulado |
 | Alta | alquiler de temporada Mallorca requisitos | alquilar | es, de, en | Con las reglas del RDL 29/2026, si sigue vigente |
 | Media | legalizar construcción en suelo rústico Mallorca | normativa | es, de | Comprobar si el procedimiento extraordinario sigue abierto y en qué municipios |
+| Media | ayuda del Estado de 15.000 € para comprar en pueblos: cómo pedirla | comprar | es, ca | Cuando el Govern publique la convocatoria en el BOIB (no se espera en 2026). Enlazar a `ayuda-15000-pueblos` |
 | Media | ayudas al alquiler en Baleares 2027, quién puede pedirlas | alquilar | es, ca | Cuando el Govern abra la convocatoria. El alquiler máximo podrá subir de 900 a 1.200 € al mes (Menorca.info, 15-12-2026) |
 | Media | modelo 303 del alquiler turístico, cómo se hace el primero | fiscalidad | es, en, de | Va en enero. Enlazar a `iva-alquiler-turistico`. Fuente: Agencia Tributaria |
 | Media | declarar en España el alquiler de una casa en Mallorca (modelo 210) | fiscalidad | en, de | Los alquileres de 2026 se declaran del 1 al 20 de abril de 2027, con el modelo nuevo |
@@ -58,6 +58,8 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 | Mediados de mes | INE, compraventas de vivienda (dos meses antes) | Noticia si cambia la tendencia en Baleares |
 | 22 de diciembre de 2026 | Votación prevista en el Congreso de los últimos decretos del Gobierno, entre ellos el 43/2026. Las nuevas Cortes se constituyen el 23 | Corregir `iva-alquiler-turistico` (apartado 4) |
 | Enero | Valores de referencia del Catastro; cambios fiscales del año | Revisar `content/web/impuestos.yaml` en el BOE |
+| Principios de 2027 | El Govern dice que aprobará por decreto ley la rebaja del ITP para menores de 36 (presupuestos prorrogados) | Si sale en el BOIB: lo del apartado 4 sobre `rebaja-itp-jovenes`, y noticia nueva |
+| Mediados de enero | INE, compraventas de noviembre | Ver si sigue la caída de octubre (−30,3 % en Baleares, `compraventas-octubre-2026`) |
 | 1 de abril | Se abre el plazo del modelo 210 por las casas sin alquilar de 2026 | Actualizar `modelo-210-no-residentes` |
 | Abril a junio | Campaña de la renta | Vender y reinvertir, mayores de 65, alquileres |
 | Todo el año | BOE y BOIB | Cambios en vivienda, alquiler, ITP y suelo rústico |
@@ -71,6 +73,8 @@ Estas páginas llevan datos que hay que revisar cuando cambien:
 - `calculadora` (es, ca) y la noticia `rebaja-itp-jovenes`: dicen que la rebaja para menores de 36 años **no está en vigor**. En cuanto salga en el BOIB, cambiar las dos y la calculadora.
 - `alquilar` y `alquiler`: reglas del Real Decreto-ley 29/2026. Si se deroga o lo anula el Constitucional, cambiarlas ese mismo día.
 - Artículo `modelo-210-no-residentes` (es, en, de): el plazo que anuncia acaba el 31-12-2026. En enero, cambiar el título y el principio: el siguiente va del 1 de abril al 31 de diciembre de 2027.
+- Artículo `ayuda-15000-pueblos` (es, ca): dice que la ayuda del Estado de 15.000 € no tiene convocatoria y que la rebaja del ITP para jóvenes no está en vigor. Cambiarlo en cuanto salga cualquiera de las dos en el BOIB.
+- Artículo `valor-referencia-2027` (es, en, de): dice que los valores de 2027 se consultan desde el 1 de enero. En diciembre de 2027, uno nuevo para los de 2028.
 - Artículo `ayudas-primera-casa-baleares` (es, ca): dice que la ayuda de 10.000 € del Govern sigue abierta y que la del Plan Estatal (hasta 15.000 €) no tiene plazo. Mirar caib.es y el BOIB: cambiarlo cuando se agote el dinero o salga la convocatoria. También dice que la exención del ITP para menores de 36 años no está en vigor.
 - Artículo `iva-alquiler-turistico`: en castellano y en catalán dice que el Congreso tiene que votar el decreto 43/2026 (una sola declaración de IVA al año). Corregirlo después del 22-12-2026 y, si se aprueba, contarlo también en inglés y en alemán. Revisar los cuatro idiomas si cambia el Real Decreto-ley 29/2026.
 - Frases con «el más caro» o «el más barato»: `precios` (preguntas), `zona:inca` (alquiler), `zona:pla`, `zona:tramuntana` y `zona:formentera`. Comprobarlas cada vez que cambie `precios.yaml`.
