@@ -25,6 +25,11 @@ franjas:
     hora: "11:30"
     formatos: [reel]
 
+# Días señalados (Reyes, San Valentín, Día de la Madre, las fiestas de Inca…): las piezas con «el_dia»
+# salen ese día a esta hora (o a la «hora» que ponga la pieza), aunque sea domingo o esté en «pausas»,
+# y ese día no sale nada más. No uséis las 11:00, las 13:30 ni las 20:30: son las horas de Te Cubrimos.
+hora_fiestas: "10:30"
+
 # No publicar en estos días (festivos, luto, vacaciones…). Formato AAAA-MM-DD.
 pausas:
   - "2026-12-24"

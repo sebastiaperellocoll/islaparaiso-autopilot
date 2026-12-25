@@ -65,6 +65,8 @@ class Post:
     raw: dict = field(default_factory=dict)
     borrador: bool = False   # se valida y se genera, pero nunca se programa hasta quitarlo
     primero: bool = False    # presentación: sale antes que nada, también antes que las de temporada
+    el_dia: str | None = None   # fecha señalada (AAAA-MM-DD): sale ese día, aunque sea domingo o festivo
+    hora: str | None = None     # hora de esa publicación ("HH:MM"); si no, hora_fiestas de schedule.yaml
 
     @property
     def is_vertical(self) -> bool:
@@ -80,6 +82,8 @@ class Post:
 
     def expired_on(self, day: date) -> bool:
         """La ventana (con fecha completa) ya pasó: nunca se publicará."""
+        if self.el_dia:
+            return day > date.fromisoformat(self.el_dia)
         if self.hasta and not MD_RE.match(str(self.hasta)):
             return day > date.fromisoformat(str(self.hasta))
         return False
@@ -146,6 +150,8 @@ def post_from_dict(raw: dict) -> Post:
         raw=raw,
         borrador=bool(raw.get("borrador")),
         primero=bool(raw.get("primero")),
+        el_dia=(str(raw["el_dia"]) if raw.get("el_dia") else None),
+        hora=(str(raw["hora"]).strip() if raw.get("hora") not in (None, "") else None),
     )
 
 
@@ -193,6 +199,20 @@ def validate_posts(posts: list[Post], hashtag_sets: dict | None = None, clips: d
                     _parse_bound(bound)
                 except ValueError:
                     errors.append(f"{tag} fecha no válida: {bound} (usa AAAA-MM-DD o MM-DD)")
+        if p.el_dia:
+            try:
+                date.fromisoformat(p.el_dia)
+            except ValueError:
+                errors.append(f"{tag} «el_dia» tiene que ser una fecha completa (AAAA-MM-DD): {p.el_dia}")
+            if p.desde or p.hasta:
+                errors.append(f"{tag} «el_dia» no se combina con «desde/hasta»: o un día señalado o una ventana")
+        if p.hora is not None:
+            hm = re.fullmatch(r"(\d{1,2}):(\d{2})", p.hora)
+            if not p.el_dia:
+                errors.append(f"{tag} «hora» solo se usa junto con «el_dia»")
+            elif not hm or not (9 * 60 <= int(hm[1]) * 60 + int(hm[2]) <= 21 * 60) or int(hm[2]) > 59:
+                errors.append(f"{tag} «hora» tiene que ir entre comillas y estar entre las 09:00 y las 21:00 "
+                              f"(por ejemplo \"10:30\"): {p.hora}")
         if p.formato == "reel" and p.slides and not p.slides[0].data.get("clip"):
             errors.append(f"{tag} la portada de un reel necesita «clip» (vídeo real de fondo)")
         for i, s in enumerate(p.slides, 1):
@@ -225,4 +245,11 @@ def validate_posts(posts: list[Post], hashtag_sets: dict | None = None, clips: d
                     col = s.data.get(side) or {}
                     if not col.get("titulo") or not col.get("puntos"):
                         errors.append(f"{stag}: '{side}' necesita titulo y puntos")
+    por_dia: dict[str, list[str]] = {}
+    for p in posts:
+        if p.el_dia:
+            por_dia.setdefault(p.el_dia, []).append(p.id)
+    for dia, ids in sorted(por_dia.items()):
+        if len(ids) > 1:
+            errors.append(f"El {dia} tiene {len(ids)} publicaciones con «el_dia» ({', '.join(ids)}): como mucho una por día")
     return errors

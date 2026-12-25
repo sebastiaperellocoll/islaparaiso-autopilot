@@ -41,3 +41,27 @@ def test_la_validacion_avisa_de_los_errores():
     errores = " | ".join(validate_posts([mala, reel], {}, clips={}, dibujos={"casa"}))
     for trozo in ("id no válido", "tema 'coches'", "entre 2 y 10", "gancho", "cifra", "texto.en", "«ovni»", "necesita «clip»"):
         assert trozo in errores, trozo
+
+
+def test_valida_los_dias_senalados():
+    from islaparaiso.content import post_from_dict, validate_posts
+
+    def pieza(pid, **extra):
+        return post_from_dict({"id": pid, "titulo": pid, "tema": "marca", "formato": "imagen",
+                               "diapositivas": [{"plantilla": "portada", "titulo": "Hola"}],
+                               "texto": {"gancho": "Hola", "cuerpo": "Hola", "en": "Hi"}, **extra})
+
+    errores = " | ".join(validate_posts([
+        pieza("dia-a", el_dia="2027-02-30"),
+        pieza("dia-b", el_dia="2027-03-01", desde="02-26", hasta="03-01"),
+        pieza("dia-c", el_dia="2027-05-02", hora=630),          # 10:30 sin comillas: YAML lo lee como número
+        pieza("dia-d", hora="10:30"),
+        pieza("dia-e", el_dia="2027-06-23", hora="23:30"),
+        pieza("dia-f", el_dia="2027-07-30"), pieza("dia-g", el_dia="2027-07-30"),
+    ], {}))
+    assert "[dia-a] «el_dia» tiene que ser una fecha completa" in errores
+    assert "no se combina con «desde/hasta»" in errores
+    assert errores.count("entre las 09:00 y las 21:00") == 2
+    assert "«hora» solo se usa junto con «el_dia»" in errores
+    assert "El 2027-07-30 tiene 2 publicaciones" in errores
+    assert validate_posts([pieza("dia-h", el_dia="2027-01-06", hora="12:00")], {}) == []

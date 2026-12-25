@@ -113,3 +113,20 @@ def test_espera_solo_antes_de_una_franja_sin_cubrir(settings):
     st.record("reel-hola-mallorca", "2026-12-17T20:00", "M1", None, "reel", now)
     st.save()
     assert wait_for_slot(settings, now=now, max_minutes=140) is None
+
+
+def test_el_dia_de_reyes_sale_la_de_reyes(settings):
+    fc = FakeClient()
+    out = publish_due(settings, datetime(2027, 1, 6, 10, 37, tzinfo=MAD), client=fc, http=Head())
+    assert out.status == "published" and out.post_id == "reyes-2027" and fc.published[0][0] == "imagen"
+    assert State.load(settings.state_file).slot_done("2027-01-06T10:30+reyes-2027")
+    # a la hora de la estática de los miércoles no sale nada más ese día
+    assert publish_due(settings, datetime(2027, 1, 6, 14, 7, tzinfo=MAD), client=fc, http=Head()).status == "idle"
+    # el publicador que llega antes de las 10:30 espera a su hora
+    espera = wait_for_slot(settings, datetime(2027, 1, 6, 9, 7, tzinfo=MAD))
+    assert espera is None   # ya está publicada
+
+
+def test_espera_a_la_hora_del_dia_senalado(settings):
+    espera = wait_for_slot(settings, datetime(2027, 5, 2, 9, 7, tzinfo=MAD))
+    assert espera and espera[1].post_id == "dia-de-la-madre-2027" and round(espera[0] / 60) == 83

@@ -3,6 +3,7 @@
 #  Hay dos colas en una: las estáticas (imagen, carrusel) y los vídeos (reel). Cada franja publica la
 #  primera pieza pendiente de su tipo, en este orden. Las que llevan «desde/hasta» esperan a su ventana
 #  (por eso las de temporada van arriba). Las marcadas «primero: true» salen antes que ninguna.
+#  Las que llevan «el_dia» (días señalados) salen ese día exacto, aunque sea domingo o festivo.
 #
 #  Fechas: AAAA-MM-DD (una sola vez) o MM-DD (se repite cada año).
 #  En las diapositivas: *cursiva destacada*  **negrita**
@@ -59,6 +60,241 @@ publicaciones:
       We help people sell, buy and let homes on the island. Here we will share what is worth knowing before you sign anything: paperwork, taxes, what to check on a viewing, and the Mallorca of the villages.
 
       What would you like us to explain first?
+
+# ═══════════════════ DÍAS SEÑALADOS (salen el día de su «el_dia») ═══════════════════
+# Cada una sale ese día a su hora (o a la hora_fiestas de config/schedule.yaml), aunque sea domingo o
+# festivo, y ese día no sale nada más. El calendario de fiestas está en content/instagram/fiestas.md.
+
+- id: feliz-2027
+  titulo: "Año nuevo 2027"
+  tema: marca
+  formato: imagen
+  el_dia: "2027-01-01"
+  hora: "12:00"
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "1 de enero · Bon any nou"
+      titulo: "Que 2027 venga con *buenas noticias en casa*."
+      subtitulo: "Unas llaves nuevas, la reforma que por fin se hace o, simplemente, salud para disfrutarla."
+      dibujo: calendario
+  texto:
+    gancho: "Bon any nou! Que 2027 venga con buenas noticias en casa 🥂"
+    cuerpo: |
+      Unas llaves nuevas, la reforma que por fin sale adelante o, simplemente, salud para disfrutar de la casa que ya tienes.
+
+      Desde Inca, gracias por estar al otro lado. Si este año toca mover ficha con tu casa, aquí nos tienes.
+    en: |
+      Happy New Year! May 2027 bring good news at home: new keys, the renovation that finally happens, or simply good health to enjoy the home you already have.
+
+      From Inca, thank you for being there. If this is the year to make a move, we are here to help.
+
+- id: reyes-2027
+  titulo: "Día de Reyes 2027"
+  tema: marca
+  formato: imagen
+  el_dia: "2027-01-06"
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "6 de enero · Dia de Reis"
+      titulo: "Que te toque *la sorpresa*, no el haba."
+      subtitulo: "Feliz día de Reyes a todas las casas que hoy amanecen llenas de papel de regalo."
+      dibujo: reyes
+  texto:
+    gancho: "Feliz día de Reyes 👑 Que te toque la sorpresa del roscón, no el haba"
+    cuerpo: |
+      Hoy muchas casas amanecen con los zapatos junto a la ventana, papel de regalo por el suelo y un roscón (o un tortell) en la mesa.
+
+      Que os toque la sorpresa y no el haba. Y si este año los Reyes os han traído ganas de cambiar de casa, ya sabéis dónde estamos: en Inca, para lo que necesitéis.
+    en: |
+      Happy Three Kings Day! In Spain, this is the morning children open their presents, and families share the roscón (or tortell), a ring-shaped cake with a little surprise and a bean hidden inside. Whoever finds the bean pays for next year's cake.
+
+      May you get the surprise, not the bean.
+
+- id: dia-del-padre-2027
+  titulo: "Día del Padre 2027"
+  tema: marca
+  formato: imagen
+  el_dia: "2027-03-19"
+  diapositivas:
+    - plantilla: portada
+      fondo: suave
+      etiqueta: "19 de marzo · Día del Padre"
+      titulo: "Gracias por enseñarnos que *una casa se cuida*."
+      subtitulo: "Feliz día a los padres, a los abuelos y a quien hace de padre."
+      dibujo: familia
+  texto:
+    gancho: "Feliz Día del Padre. Gracias por enseñarnos que una casa se cuida ❤️"
+    cuerpo: |
+      Montar la cuna, pintar una habitación a las tantas, sujetar la escalera, repasar mil veces las cuentas de la hipoteca… Muchas casas se hicieron hogar así.
+
+      Feliz día a los padres, a los abuelos y a quien hace de padre. ¿Qué te enseñó el tuyo sobre la casa? Te leemos 👇
+    en: |
+      Happy Father's Day! In Spain we celebrate it on 19 March, Saint Joseph's day. Thank you for teaching us that a home is something you look after: building the cot, painting a room late at night, holding the ladder.
+
+      Happy day to dads, grandads and everyone who is a father figure.
+
+- id: pascua-2027
+  titulo: "Pascua 2027: panades y robiols"
+  tema: mallorca
+  formato: imagen
+  el_dia: "2027-03-28"
+  diapositivas:
+    - plantilla: portada
+      fondo: niebla
+      etiqueta: "Bona Pasqua"
+      titulo: "Que no falten *panades i robiols*."
+      subtitulo: "Las de la abuela, las del horno de la esquina o las tuyas: todas cuentan."
+      dibujo: panades
+  texto:
+    gancho: "Bona Pasqua! ¿En tu casa las panades se hacen o se compran? 🥧"
+    cuerpo: |
+      En Mallorca, la Pascua huele a horno: panades de cordero, robiols y crespells que salen por bandejas para toda la familia.
+
+      Que paséis unos días tranquilos, en casa o fuera. Y cuéntanos: ¿en la tuya se hacen o se compran?
+    en: |
+      Happy Easter from Mallorca! Here, Easter smells of the oven: panades (savoury lamb pies), robiols and crespells, baked by the trayful for the whole family.
+
+      Wishing you a peaceful break, at home or away.
+
+- id: dia-de-la-madre-2027
+  titulo: "Día de la Madre 2027"
+  tema: marca
+  formato: imagen
+  el_dia: "2027-05-02"
+  diapositivas:
+    - plantilla: portada
+      fondo: suave
+      etiqueta: "Día de la Madre"
+      titulo: "Una casa es hogar *por quien te espera dentro*."
+      subtitulo: "Feliz día a las madres, a las abuelas y a quien hace de madre."
+      dibujo: familia
+  texto:
+    gancho: "Feliz Día de la Madre: una casa es hogar por quien te espera dentro 💐"
+    cuerpo: |
+      La luz del pasillo encendida hasta que llegas, la mesa puesta un domingo, la llamada de «¿has llegado bien?». Muchas casas son hogar por eso.
+
+      Feliz día a las madres, a las abuelas y a quien hace de madre. Que hoy os toque a vosotras que os cuiden.
+    en: |
+      Happy Mother's Day! In Spain we celebrate it on the first Sunday of May. A house becomes a home because of who waits for you inside: the hallway light left on, Sunday lunch on the table, the "did you get home OK?" call.
+
+      Happy day to mums, grandmothers and everyone who is a mother figure.
+
+- id: sant-joan-2027
+  titulo: "Nit de Sant Joan 2027"
+  tema: mallorca
+  formato: imagen
+  el_dia: "2027-06-23"
+  hora: "12:00"
+  diapositivas:
+    - plantilla: portada
+      fondo: pizarra
+      etiqueta: "23 de junio · Nit de Sant Joan"
+      titulo: "Esta noche *empieza el verano*."
+      subtitulo: "Bona revetla: con los tuyos, en la plaza del pueblo o cerca del mar."
+      dibujo: cala
+  texto:
+    gancho: "Esta noche es la nit de Sant Joan. Bona revetla! 🌙"
+    cuerpo: |
+      Música en las plazas, cenas a la fresca y gente que baja a la playa a ver salir el sol: en Mallorca, la noche de Sant Joan abre el verano.
+
+      Pásalo bien y, si hay fuego, con cuidado. ¿Dónde la celebras tú?
+    en: |
+      Tonight is Saint John's Eve. In Mallorca it opens the summer: music in the village squares, dinners outdoors and people heading to the beach to watch the sun rise.
+
+      Enjoy it, and take care with fire.
+
+- id: sant-abdon-2027
+  titulo: "Fiestas de Sant Abdon i Sant Senén 2027 (Inca)"
+  tema: mallorca
+  formato: imagen
+  el_dia: "2027-07-30"
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "30 de julio · Inca"
+      titulo: "Molts d'anys, Inca! *Bones festes*."
+      subtitulo: "Hoy es el día grande de Sant Abdon i Sant Senén, los patrones de nuestra ciudad."
+      dibujo: pueblo
+  texto:
+    gancho: "Bones festes de Sant Abdon i Sant Senén, Inca! Hoy es el día grande 🎉"
+    cuerpo: |
+      Las fiestas de nuestros patrones llenan Inca de música, verbenas y gente en la calle hasta tarde. Somos de aquí, y nuestra oficina está en la calle Bisbe Llompart.
+
+      Molts d'anys a todos los inquers e inqueres, y a quienes venís a pasarlas con nosotros.
+    en: |
+      Happy fiesta, Inca! Today, 30 July, is the big day of Sant Abdon and Sant Senén, the patron saints of our town. Music, dancing and late nights in the streets: if you are around, come and join in.
+
+- id: dijous-bo-2027
+  titulo: "Dijous Bo 2027 (Inca)"
+  tema: mallorca
+  formato: imagen
+  el_dia: "2027-11-18"
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Dijous Bo · Inca"
+      titulo: "Hoy toda Mallorca *viene a Inca*."
+      subtitulo: "Bon Dijous Bo! Puestos, sobrasada, animales del campo y gente de toda la isla."
+      dibujo: mercado
+  texto:
+    gancho: "Bon Dijous Bo! Hoy toda Mallorca viene a Inca 🍂"
+    cuerpo: |
+      Calles llenas de puestos, sobrasada, neules, animales del campo y gente de toda la isla: es el Dijous Bo, la feria más grande de Mallorca, y es en casa.
+
+      Si vienes, ven en tren y con calzado cómodo. Y si pasas por la calle Bisbe Llompart, saluda 👋
+    en: |
+      Happy Dijous Bo! Today the whole island comes to Inca for Mallorca's biggest fair: stalls everywhere, sobrasada, farm animals and people from every village.
+
+      If you are coming, take the train and wear comfortable shoes.
+
+- id: navidad-2027
+  titulo: "Navidad 2027"
+  tema: marca
+  formato: imagen
+  el_dia: "2027-12-25"
+  diapositivas:
+    - plantilla: portada
+      fondo: pizarra
+      etiqueta: "25 de diciembre · Bon Nadal"
+      titulo: "Hoy la mejor habitación es *la que está llena de gente*."
+      subtitulo: "Feliz Navidad desde Inca."
+      dibujo: navidad
+  texto:
+    gancho: "Bon Nadal! Hoy la mejor habitación de la casa es la que está llena de gente 🎄"
+    cuerpo: |
+      Papel de regalo por el suelo, sillas que se piden prestadas al vecino y una sobremesa que no se acaba. Así son las casas que valen la pena.
+
+      Os deseamos una Navidad tranquila, con los vuestros cerca. Molts d'anys!
+    en: |
+      Merry Christmas from Inca! Today the best room in the house is the one full of people: wrapping paper on the floor, chairs borrowed from the neighbours and a lunch that turns into dinner.
+
+      Wishing you a peaceful Christmas with your loved ones.
+
+- id: gracias-2027
+  titulo: "Último día de 2027"
+  tema: marca
+  formato: imagen
+  el_dia: "2027-12-31"
+  hora: "12:00"
+  diapositivas:
+    - plantilla: portada
+      fondo: pizarra
+      etiqueta: "31 de diciembre"
+      titulo: "Gracias por *este año*. Nos vemos en el próximo."
+      subtitulo: "A quien nos escribió, a quien nos abrió la puerta de su casa y a quien solo nos lee."
+      dibujo: balcon
+  texto:
+    gancho: "Último día del año: gracias a quien nos escribe, a quien nos abre su casa y a quien solo nos lee ✨"
+    cuerpo: |
+      Cerramos el año con una sola palabra: gracias. Por las preguntas, por las visitas, por la confianza y también por cada «me gusta».
+
+      Que 2028 os traiga buenas noticias en casa. Bon any nou!
+    en: |
+      Last day of the year: thank you to everyone who wrote to us, opened their door to us or simply followed along.
+
+      May 2028 bring good news at home. Happy New Year!
 
 # ═══════════════════════ TEMPORADA (esperan a su ventana) ═══════════════════════
 
@@ -123,19 +359,19 @@ publicaciones:
   titulo: "Sant Antoni: fogueró y dimonis"
   tema: mallorca
   formato: imagen
-  desde: "01-11"
-  hasta: "01-16"
+  el_dia: "2027-01-16"
+  hora: "12:00"
   diapositivas:
     - plantilla: portada
       fondo: pizarra
-      etiqueta: "16 de enero"
+      etiqueta: "Esta noche · 16 de enero"
       titulo: "La noche en que los pueblos *encienden la calle*."
       subtitulo: "Hogueras, dimonis y sobrasada a la brasa: es la revetla de Sant Antoni."
       dibujo: foguero
   texto:
-    gancho: "Si quieres entender un pueblo de Mallorca, ven la noche del 16 de enero 🔥"
+    gancho: "Si quieres entender un pueblo de Mallorca, sal esta noche a la calle: es la revetla de Sant Antoni 🔥"
     cuerpo: |
-      Es la revetla de Sant Antoni. Se encienden foguerons en la calle, salen los dimonis y cada vecino baja con algo para la brasa. Sa Pobla, Muro, Manacor o Artà la viven a lo grande, pero casi todos los pueblos tienen la suya.
+      Esta noche es la revetla de Sant Antoni. Se encienden foguerons en la calle, salen los dimonis y cada vecino baja con algo para la brasa. Sa Pobla, Muro, Manacor o Artà la viven a lo grande, pero casi todos los pueblos tienen la suya.
 
       Una casa también es la calle en la que está. Y esa noche se nota.
 
@@ -179,8 +415,7 @@ publicaciones:
   titulo: "Día de las Illes Balears"
   tema: mallorca
   formato: imagen
-  desde: "02-26"
-  hasta: "03-01"
+  el_dia: "2027-03-01"
   diapositivas:
     - plantilla: frase
       fondo: color
@@ -190,7 +425,7 @@ publicaciones:
   texto:
     gancho: "Vivir en una isla es saber siempre dónde está el mar 🌊"
     cuerpo: |
-      El 1 de marzo es el Día de las Illes Balears. Feliz día a quienes nacieron aquí y a quienes un día vinieron y se quedaron.
+      Hoy, 1 de marzo, es el Día de las Illes Balears. Feliz día a quienes nacieron aquí y a quienes un día vinieron y se quedaron.
 
       ¿Tú de cuáles eres?
     en: |
@@ -238,8 +473,8 @@ publicaciones:
   titulo: "Reel: flechazo con una casa (San Valentín)"
   tema: comprar
   formato: reel
-  desde: "02-06"
-  hasta: "02-14"
+  el_dia: "2027-02-14"
+  hora: "12:00"
   diapositivas:
     - plantilla: portada
       clip: llaves-pareja
@@ -259,6 +494,8 @@ publicaciones:
   texto:
     gancho: "Flechazo con una casa: ¿es amor o son las fotos? 💘"
     cuerpo: |
+      Feliz San Valentín a quien comparte casa contigo, y a quien todavía la está buscando.
+
       Es amor si ya sabes dónde iría el sofá, si has vuelto a verla en un día gris, si conoces sus defectos y, sobre todo, si cabe en tu presupuesto.
 
       ¿Con qué casa tuviste tú el flechazo? Cuéntanoslo 👇

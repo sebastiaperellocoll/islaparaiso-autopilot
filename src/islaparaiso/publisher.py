@@ -213,10 +213,13 @@ def wait_for_slot(settings: Settings, now: datetime | None = None, max_minutes: 
     """
     schedule = settings.schedule
     now = (now or datetime.now(tz(schedule))).astimezone(tz(schedule))
-    if open_slot(now, schedule) is not None:
+    posts, _ = _load(settings)
+    state = State.load(settings.state_file)
+    published = state.published_ids()
+    if open_slot(now, schedule, posts, published) is not None:
         return None
-    slot = upcoming_slot(now, schedule, max_minutes)
-    if slot is None or State.load(settings.state_file).slot_done(slot.key):
+    slot = upcoming_slot(now, schedule, max_minutes, posts, published)
+    if slot is None or state.slot_done(slot.key):
         return None
     return ((slot.start - now).total_seconds(), slot)
 
@@ -225,17 +228,22 @@ def publish_due(settings: Settings, now: datetime | None = None, *, dry_run: boo
                 client: InstagramClient | None = None, http: Any = None) -> Outcome:
     schedule = settings.schedule
     now = (now or datetime.now(tz(schedule))).astimezone(tz(schedule))
-    slot: Slot | None = open_slot(now, schedule)
+    posts, hashtags = _load(settings)
+    state = State.load(settings.state_file)
+    done = state.published_ids()
+    slot: Slot | None = open_slot(now, schedule, posts, done)
     if slot is None:
         return Outcome("idle", f"{now:%Y-%m-%d %H:%M}: no hay ninguna franja abierta ahora.")
-    state = State.load(settings.state_file)
     if state.slot_done(slot.key):
         return Outcome("idle", f"La franja {slot.key} ya está cubierta.")
-    posts, hashtags = _load(settings)
-    done = state.published_ids()
     # Saltamos piezas que han fallado demasiadas veces (quedan en state para revisarlas)
     blocked = {p.id for p in posts if state.recent_failures(p.id) >= MAX_FAILURES_PER_POST}
-    post = next_post(posts, done | blocked, slot.start.date(), slot.formats)
+    if slot.post_id:   # día señalado: sale esa pieza y ninguna otra
+        post = next((p for p in posts if p.id == slot.post_id and p.id not in blocked), None)
+        if post is None:
+            return Outcome("idle", f"La pieza del día señalado «{slot.post_id}» ha fallado demasiadas veces: revísala.")
+    else:
+        post = next_post(posts, done | blocked, slot.start.date(), slot.formats)
     if post is None:
         return Outcome("idle", "La cola está vacía o no hay piezas permitidas para hoy. Añade publicaciones en content/posts.yaml.")
     problems = preflight(settings, need_credentials=not dry_run, need_base_url=not dry_run)

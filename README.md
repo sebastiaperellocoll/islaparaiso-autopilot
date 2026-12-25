@@ -156,6 +156,8 @@ Copia una de `content/posts.yaml` y cámbiale el `id` y los textos:
   compartir_en: "Send it to…"       # opcional: la misma línea, junto al texto en inglés
   desde: "01-11"                    # opcional: ventana MM-DD (cada año) o AAAA-MM-DD (una vez)
   hasta: "01-16"
+  el_dia: "2027-01-06"              # opcional, en lugar de desde/hasta: sale ese día exacto (ver abajo)
+  hora: "12:00"                     # opcional, con el_dia: si no, la hora_fiestas de schedule.yaml (10:30)
   borrador: true                    # opcional: se prepara, pero no se programa
   fuentes: ["Norma o informe"]      # obligatorio si das cifras
   diapositivas:
@@ -173,6 +175,15 @@ Copia una de `content/posts.yaml` y cámbiale el `id` y los textos:
 ```
 
 La llamada a la acción, el teléfono, los hashtags y la línea legal se añaden solos.
+
+### Días señalados (Reyes, San Valentín, Día de la Madre, fiestas de Inca…)
+- Una pieza con `el_dia` sale **ese día exacto**, a su `hora` o a la `hora_fiestas` de
+  `config/schedule.yaml`, aunque caiga en domingo o en un día de `pausas`. Ese día no sale nada más:
+  la cola normal sigue al día siguiente.
+- Como mucho una por día. La hora, entre comillas, de 09:00 a 21:00 y sin coincidir con Te Cubrimos
+  (11:00, 13:30, 20:30).
+- El calendario de fiestas, con cómo se calcula cada fecha y qué pieza hay para cada una, está en
+  `content/instagram/fiestas.md`. La tarea mensual escribe las del año siguiente con tiempo.
 
 | Plantilla | Campos |
 |---|---|
