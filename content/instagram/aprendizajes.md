@@ -55,6 +55,11 @@ Aquí no se ponen cifras del negocio ni nombres de otras agencias: el repositori
   cada tipo: sin conclusiones. Lo poco que hay va con las reglas: gustó más el carrusel de papeles para
   vender, con «Mallorca» y el problema en el gancho, que los de presentación. Dos piezas con la misma
   cifra (precios de Inca), separadas una semana: primero el reel, luego el carrusel.
+- 25 dic 2026 · Tercera semana sin alcance ni datos del sector (sigue faltando el permiso) y aún menos de
+  tres publicaciones de cada tipo: sin conclusiones. Lo poco que hay apunta igual: los carruseles siguen
+  por delante de imágenes y reels, y el reel con el precio de Inca no destacó. Se adelantan carruseles de
+  vender y el reel de «cuánto vale tu casa» para que ninguna semana de enero se quede con una sola pieza
+  para propietarios, y los ganchos de las próximas tres semanas dicen ya el sitio y a quién.
 
 ## Fuentes de la investigación
 

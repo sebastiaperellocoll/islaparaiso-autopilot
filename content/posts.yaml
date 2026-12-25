@@ -419,6 +419,58 @@ publicaciones:
 
       These are asking prices, not sale prices: every home depends on its street, its condition and its paperwork.
 
+- id: vender-con-hipoteca
+  titulo: "Vender una casa con hipoteca"
+  tema: vender
+  formato: carrusel
+  compartir: "Envíaselo a quien piense que no puede vender porque aún paga la hipoteca."
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Vender"
+      titulo: "¿Se puede vender *con hipoteca*?"
+      subtitulo: "Sí. Y es lo más normal."
+      dibujo: llave
+    - plantilla: texto
+      etiqueta: "Antes de nada"
+      titulo: "Pide al banco *lo que queda*."
+      cuerpo: "Un certificado con la deuda pendiente. Con ese número sabes cuánto te quedará a ti."
+      dibujo: papeles
+    - plantilla: texto
+      etiqueta: "En la notaría"
+      titulo: "Se paga *con la venta*."
+      cuerpo: "Parte del dinero del comprador cancela la hipoteca el mismo día de la firma. El resto es para ti."
+      dibujo: monedas
+    - plantilla: texto
+      etiqueta: "Mira tu escritura"
+      titulo: "¿Cobran por *cancelarla antes*?"
+      cuerpo: "Algunas hipotecas tienen una comisión por cancelación anticipada. Lo dice la escritura del préstamo."
+      dibujo: lupa
+    - plantilla: texto
+      etiqueta: "Después"
+      titulo: "Bórrala *del Registro*."
+      cuerpo: "Pagar la deuda no la quita sola del Registro de la Propiedad. Pregunta quién lo tramita y quién lo paga."
+      dibujo: casa
+    - plantilla: cta
+      titulo: "¿Quieres vender *y aún pagas*?"
+      texto: "Lo vemos contigo con números: precio, deuda y lo que te queda."
+  texto:
+    gancho: "¿Aún pagas la hipoteca y quieres vender tu casa en Mallorca? Se puede, y es lo más normal 👇"
+    cuerpo: |
+      Así funciona:
+
+      1. Pides al banco un certificado con la deuda pendiente.
+      2. El día de la firma, parte del dinero del comprador cancela la hipoteca. El resto es para ti.
+      3. Mira en la escritura del préstamo si hay comisión por cancelación anticipada.
+      4. Pagada la deuda, falta borrarla del Registro de la Propiedad: pregunta quién lo tramita y quién lo paga.
+    en: |
+      Still paying off your mortgage and want to sell your home in Mallorca? You can, and it is the most common case.
+
+      1. Ask your bank for a certificate showing the outstanding debt.
+      2. On signing day, part of the buyer's money pays off the mortgage. The rest is yours.
+      3. Check your loan deed for an early repayment fee.
+      4. Once paid, the mortgage still has to be removed from the Land Registry: ask who handles it and who pays.
+
 - id: quien-paga-agencia
   titulo: "Mito: la agencia la paga el inquilino"
   tema: alquilar
@@ -432,17 +484,68 @@ publicaciones:
       fuente: "Art. 20 de la Ley de Arrendamientos Urbanos"
       dibujo: puerta
   texto:
-    gancho: "«La agencia la paga el inquilino». Ya no 👇"
+    gancho: "¿Alquilas tu piso en Mallorca? «La agencia la paga el inquilino». Ya no 👇"
     cuerpo: |
       Desde la Ley de Vivienda de 2023, los gastos de gestión inmobiliaria y los de formalizar el contrato son del propietario cuando se alquila una vivienda.
 
       Si alquilas tu piso, cuéntalo en tus números desde el principio. Y si buscas piso y te lo piden a ti, ya sabes lo que dice la ley.
     en: |
-      "The tenant pays the agency." Not any more.
+      Letting your flat in Mallorca? "The tenant pays the agency." Not any more.
 
       Since Spain's 2023 Housing Act, agency fees and the cost of drawing up the contract are paid by the landlord when a home is let.
 
       If you are letting your property, include it in your numbers from the start. If you are renting and someone asks you to pay, now you know what the law says.
+
+- id: precio-de-salida
+  titulo: "Cómo se pone el precio de una casa"
+  tema: vender
+  formato: carrusel
+  diapositivas:
+    - plantilla: portada
+      fondo: color
+      etiqueta: "Poner precio"
+      titulo: "El precio no lo pone *el vecino*."
+      subtitulo: "Ni el portal, ni lo que te gustaría sacar."
+      dibujo: lupa
+    - plantilla: texto
+      etiqueta: "Primero"
+      titulo: "Mira lo que se *vende*, no lo que se pide."
+      cuerpo: "El precio de un anuncio es un deseo. El que cuenta es el de las casas parecidas que se han vendido de verdad."
+      dibujo: pueblo
+    - plantilla: lista
+      titulo: "Después, *tu casa*"
+      numerada: false
+      puntos:
+        - "Calle, orientación y luz"
+        - "Estado real: tejado, humedades, instalaciones"
+        - "Papeles al día: todo lo construido, legal"
+        - "Lo que no se puede cambiar: ruido, vistas, acceso"
+    - plantilla: texto
+      etiqueta: "Y al final"
+      titulo: "Salir caro *también cuesta*."
+      cuerpo: "Una casa que lleva meses anunciada hace pensar que le pasa algo. Las primeras semanas son las que más miradas reciben."
+      dibujo: calendario
+    - plantilla: cta
+      titulo: "¿Qué precio tiene *la tuya*?"
+      texto: "Vamos a verla y te explicamos el porqué de cada número."
+  texto:
+    gancho: "¿Qué precio poner a tu casa en Mallorca? El anuncio del vecino no es la respuesta 👇"
+    cuerpo: |
+      «Mi vecino la tiene puesta en 450.000». Puesta no es vendida.
+
+      Para saber lo que vale una casa hay que mirar lo que se ha vendido cerca, no lo que se pide. Luego, lo que tiene la tuya: calle, luz, estado, papeles y lo que no se puede cambiar.
+
+      Salir muy por encima «por si acaso» suele acabar en rebajas y en una casa quemada en los portales.
+
+      Si quieres, la vemos contigo y te explicamos el número.
+    en: |
+      What price should you ask for your home in Mallorca? Your neighbour's listing is not the answer.
+
+      "My neighbour is asking €450,000." Asking is not selling.
+
+      To know what a home is worth, look at what has actually sold nearby, not at asking prices. Then look at yours: street, light, real condition, paperwork and the things that cannot be changed.
+
+      Starting far too high "just in case" usually ends in price cuts and a listing everyone has already seen.
 
 - id: pasos-comprar-desde-fuera
   titulo: "Comprar en Mallorca viviendo fuera, paso a paso"
@@ -498,58 +601,6 @@ publicaciones:
 
       Step one is often the slowest. Apply for your NIE before you fall in love with a house.
 
-- id: vender-con-hipoteca
-  titulo: "Vender una casa con hipoteca"
-  tema: vender
-  formato: carrusel
-  compartir: "Envíaselo a quien piense que no puede vender porque aún paga la hipoteca."
-  diapositivas:
-    - plantilla: portada
-      fondo: color
-      etiqueta: "Vender"
-      titulo: "¿Se puede vender *con hipoteca*?"
-      subtitulo: "Sí. Y es lo más normal."
-      dibujo: llave
-    - plantilla: texto
-      etiqueta: "Antes de nada"
-      titulo: "Pide al banco *lo que queda*."
-      cuerpo: "Un certificado con la deuda pendiente. Con ese número sabes cuánto te quedará a ti."
-      dibujo: papeles
-    - plantilla: texto
-      etiqueta: "En la notaría"
-      titulo: "Se paga *con la venta*."
-      cuerpo: "Parte del dinero del comprador cancela la hipoteca el mismo día de la firma. El resto es para ti."
-      dibujo: monedas
-    - plantilla: texto
-      etiqueta: "Mira tu escritura"
-      titulo: "¿Cobran por *cancelarla antes*?"
-      cuerpo: "Algunas hipotecas tienen una comisión por cancelación anticipada. Lo dice la escritura del préstamo."
-      dibujo: lupa
-    - plantilla: texto
-      etiqueta: "Después"
-      titulo: "Bórrala *del Registro*."
-      cuerpo: "Pagar la deuda no la quita sola del Registro de la Propiedad. Pregunta quién lo tramita y quién lo paga."
-      dibujo: casa
-    - plantilla: cta
-      titulo: "¿Quieres vender *y aún pagas*?"
-      texto: "Lo vemos contigo con números: precio, deuda y lo que te queda."
-  texto:
-    gancho: "«No puedo vender, todavía pago la hipoteca». Sí puedes, y es lo más normal 👇"
-    cuerpo: |
-      Así funciona:
-
-      1. Pides al banco un certificado con la deuda pendiente.
-      2. El día de la firma, parte del dinero del comprador cancela la hipoteca. El resto es para ti.
-      3. Mira en la escritura del préstamo si hay comisión por cancelación anticipada.
-      4. Pagada la deuda, falta borrarla del Registro de la Propiedad: pregunta quién lo tramita y quién lo paga.
-    en: |
-      "I can't sell, I still have a mortgage." You can, and it is the most common case.
-
-      1. Ask your bank for a certificate showing the outstanding debt.
-      2. On signing day, part of the buyer's money pays off the mortgage. The rest is yours.
-      3. Check your loan deed for an early repayment fee.
-      4. Once paid, the mortgage still has to be removed from the Land Registry: ask who handles it and who pays.
-
 - id: mercados-semanales
   titulo: "Mercados semanales por día"
   tema: mallorca
@@ -583,53 +634,6 @@ publicaciones:
       Tuesday: Alcúdia. Wednesday: Sineu. Thursday: Inca. Saturday: Sóller. Sunday: Santa Maria, Pollença and Alcúdia again.
 
       If you are house hunting, take your time: you will see who lives there, where people park and what the square sounds like. No listing tells you that.
-
-- id: precio-de-salida
-  titulo: "Cómo se pone el precio de una casa"
-  tema: vender
-  formato: carrusel
-  diapositivas:
-    - plantilla: portada
-      fondo: color
-      etiqueta: "Poner precio"
-      titulo: "El precio no lo pone *el vecino*."
-      subtitulo: "Ni el portal, ni lo que te gustaría sacar."
-      dibujo: lupa
-    - plantilla: texto
-      etiqueta: "Primero"
-      titulo: "Mira lo que se *vende*, no lo que se pide."
-      cuerpo: "El precio de un anuncio es un deseo. El que cuenta es el de las casas parecidas que se han vendido de verdad."
-      dibujo: pueblo
-    - plantilla: lista
-      titulo: "Después, *tu casa*"
-      numerada: false
-      puntos:
-        - "Calle, orientación y luz"
-        - "Estado real: tejado, humedades, instalaciones"
-        - "Papeles al día: todo lo construido, legal"
-        - "Lo que no se puede cambiar: ruido, vistas, acceso"
-    - plantilla: texto
-      etiqueta: "Y al final"
-      titulo: "Salir caro *también cuesta*."
-      cuerpo: "Una casa que lleva meses anunciada hace pensar que le pasa algo. Las primeras semanas son las que más miradas reciben."
-      dibujo: calendario
-    - plantilla: cta
-      titulo: "¿Qué precio tiene *la tuya*?"
-      texto: "Vamos a verla y te explicamos el porqué de cada número."
-  texto:
-    gancho: "«Mi vecino la tiene puesta en 450.000». Puesta no es vendida 👇"
-    cuerpo: |
-      Para saber lo que vale una casa hay que mirar lo que se ha vendido cerca, no lo que se pide. Luego, lo que tiene la tuya: calle, luz, estado, papeles y lo que no se puede cambiar.
-
-      Salir muy por encima «por si acaso» suele acabar en rebajas y en una casa quemada en los portales.
-
-      Si quieres, la vemos contigo y te explicamos el número.
-    en: |
-      "My neighbour is asking €450,000." Asking is not selling.
-
-      To know what a home is worth, look at what has actually sold nearby, not at asking prices. Then look at yours: street, light, real condition, paperwork and the things that cannot be changed.
-
-      Starting far too high "just in case" usually ends in price cuts and a listing everyone has already seen.
 
 - id: precios-pla-norte
   titulo: "Precio por metro: el Pla y el norte"
@@ -1762,7 +1766,7 @@ publicaciones:
     - plantilla: cta
       titulo: "Se evitan *antes* de empezar."
   texto:
-    gancho: "3 errores muy comunes al vender una casa en Mallorca (y los tres se evitan antes de empezar) 👇"
+    gancho: "¿Vas a vender tu casa en Mallorca? Tres errores muy comunes que se evitan antes de empezar 👇"
     cuerpo: |
       1. Salir muy caro «por si acaso». La casa se queda vista y luego toca bajar.
       2. Poner fotos a oscuras. La primera visita es en el móvil.
@@ -1770,7 +1774,7 @@ publicaciones:
 
       ¿Cuál has visto más?
     en: |
-      3 common mistakes when selling a home, and all three can be avoided before you start:
+      Selling your home in Mallorca? 3 common mistakes, and all three can be avoided before you start:
 
       1. Asking far too much "just in case". The listing goes stale and then the price has to drop.
       2. Dark photos. The first viewing happens on a phone.
@@ -1831,7 +1835,7 @@ publicaciones:
     - plantilla: cta
       titulo: "¿Tienes *un piso cerrado*?"
   texto:
-    gancho: "¿Tienes un piso cerrado por miedo a alquilarlo? Cuatro pasos para dormir tranquilo 🛏️"
+    gancho: "¿Tienes un piso cerrado en Mallorca por miedo a alquilarlo? Cuatro pasos para dormir tranquilo 🛏️"
     cuerpo: |
       1. Cédula de habitabilidad y certificado energético en vigor.
       2. Un precio que la otra persona pueda pagar todo el año, no solo el primer mes.
@@ -1840,7 +1844,7 @@ publicaciones:
 
       Lo demás es elegir bien y hablar claro desde el principio.
     en: |
-      Keeping a flat empty because letting it worries you? Four steps to sleep well:
+      Keeping a flat in Mallorca empty because letting it worries you? Four steps to sleep well:
 
       1. Valid certificate of habitability and energy certificate
       2. A rent the tenant can pay all year round, not just the first month
@@ -1908,13 +1912,13 @@ publicaciones:
       titulo: "Que entren *por los ojos*."
       dibujo: ventana
   texto:
-    gancho: "Nadie visita una casa que no le ha gustado antes en el móvil 📱"
+    gancho: "¿Vendes tu casa en Mallorca? Nadie va a verla si antes no le ha gustado en el móvil 📱"
     cuerpo: |
       El día de las fotos: persianas arriba, luces encendidas, encimeras vacías, baño sin botes, el coche fuera de la entrada y el móvil en horizontal y bien recto.
 
       No hace falta decorar. Hace falta quitar.
     en: |
-      Nobody visits a home they did not already like on their phone.
+      Selling your home in Mallorca? Nobody visits a home they did not already like on their phone.
 
       On photo day: shutters up, lights on, clear worktops, a bathroom without bottles or towels, the car away from the entrance, and your phone held horizontally and straight.
 
@@ -1944,17 +1948,44 @@ publicaciones:
     - plantilla: cta
       titulo: "¿Hacemos *números*?"
   texto:
-    gancho: "El orden importa: primero el banco, luego las visitas 🏦"
+    gancho: "¿Vas a comprar casa en Mallorca? El orden importa: primero el banco, luego las visitas 🏦"
     cuerpo: |
       Saber cuánto te prestan antes de mirar casas te ahorra disgustos y te da ventaja: cuando aparece la buena, puedes decir que sí.
 
       Y no te dejes meter prisa. Desde que el banco te entrega la documentación de la hipoteca, tienes al menos 10 días antes de firmar, y el notario te la explica gratis.
     en: |
-      Order matters: the bank first, the viewings later.
+      Buying a home in Mallorca? Order matters: the bank first, the viewings later.
 
       Knowing how much you can borrow before you start looking saves you disappointment and gives you an edge: when the right one appears, you can say yes.
 
       And do not let anyone rush you. In Spain you have at least 10 days between receiving the binding mortgage documents and signing, and the notary explains them to you free of charge.
+
+- id: reel-cuanto-vale-tu-casa
+  titulo: "Reel: cuánto vale tu casa"
+  tema: vender
+  formato: reel
+  diapositivas:
+    - plantilla: portada
+      clip: salon-comedor
+      titulo: "¿Cuánto vale tu casa? No lo sabe *un algoritmo*."
+    - plantilla: texto
+      clip: casa-ventanales
+      titulo: "No ha visto *tu patio*."
+      cuerpo: "Ni la luz de la tarde, ni la reforma del baño, ni la calle de noche."
+    - plantilla: cta
+      titulo: "Nosotros sí *vamos a verla*."
+  texto:
+    gancho: "¿Cuánto vale tu casa en Mallorca? Las calculadoras online te dan un número en segundos, pero no el porqué 🤖"
+    cuerpo: |
+      Sirven para hacerte una idea, pero no han visto tu patio, la luz de la tarde, la reforma del baño ni la calle por la noche. Y en un pueblo, dos casas de la misma calle pueden no parecerse en nada.
+
+      Si quieres saber cuánto vale la tuya, vamos a verla y te explicamos el número.
+    en: |
+      What is your home in Mallorca worth? Online calculators give you a number in seconds, but not the reason why.
+
+      They are fine for a rough idea, but they have not seen your patio, the afternoon light, the new bathroom or the street at night. In a village, two houses on the same street can be completely different.
+
+      If you want to know what yours is worth, we will come and see it, and explain the figure.
 
 - id: reel-se-rompe-la-caldera
   titulo: "Reel: se rompe la caldera"
@@ -1981,13 +2012,13 @@ publicaciones:
     - plantilla: cta
       titulo: "Avisa *por escrito*, siempre."
   texto:
-    gancho: "Invierno, ducha fría y la caldera que no arranca. ¿A quién le toca? 🥶"
+    gancho: "Invierno en Mallorca, ducha fría y la caldera del piso de alquiler que no arranca. ¿A quién le toca? 🥶"
     cuerpo: |
       En un alquiler, al propietario: tiene que mantener la casa habitable y no puede subir la renta por ello. La excepción es que la avería la haya causado quien vive en ella, o que sea un arreglo pequeño por el uso diario.
 
       Consejo para los dos: avisar por escrito el mismo día, con una foto.
     en: |
-      Winter, a cold shower and a boiler that will not start. Whose job is it?
+      Winter in Mallorca, a cold shower and a rented flat's boiler that will not start. Whose job is it?
 
       In a rental, the landlord's: they must keep the home habitable and cannot raise the rent because of it. The exception is when the tenant caused the damage, or when it is a small repair from everyday use.
 
@@ -2252,6 +2283,41 @@ publicaciones:
 
       On a €300,000 home, the tax alone is €24,000. If it will be your main residence, check whether you qualify for a reduced rate. It makes a big difference.
 
+- id: reel-metro-cuadrado
+  titulo: "Reel: a cuánto está el metro en Baleares"
+  tema: vender
+  formato: reel
+  fuentes: ["Colegio de Registradores, Estadística Registral Inmobiliaria, 3.er trimestre de 2026"]
+  diapositivas:
+    - plantilla: portada
+      clip: puerto-palma
+      titulo: "¿A cuánto está *el metro* en Baleares?"
+    - plantilla: dato
+      etiqueta: "Verano de 2026"
+      cifra: "4.502"
+      unidad: "€/m²"
+      texto: "es el precio medio de las viviendas vendidas en Baleares."
+      fuente: "Colegio de Registradores, 3.er trimestre de 2026"
+      dibujo: lupa
+    - plantilla: texto
+      titulo: "Es *una media*."
+      cuerpo: "Mezcla un ático en Palma y una casa de pueblo por reformar. La tuya puede estar muy por encima o muy por debajo."
+      dibujo: pueblo
+    - plantilla: cta
+      titulo: "¿Y *la tuya*?"
+  texto:
+    gancho: "4.502 € el metro cuadrado. Es el precio medio en Baleares, y seguramente no es el de tu casa 📐"
+    cuerpo: |
+      Es el dato de los registradores para el tercer trimestre de 2026, el segundo más alto de España después del de Madrid.
+
+      Pero una media mezcla un ático en Palma con una casa de pueblo por reformar. Para poner precio a la tuya hay que mirar tu calle, no la isla entera.
+    en: |
+      €4,502 per square metre. That is the average price of homes sold in the Balearics, and probably not the price of yours.
+
+      It is the land registrars' figure for July to September 2026, the second highest in Spain after Madrid.
+
+      But an average mixes a Palma penthouse with a village house in need of work. To price yours, look at your street, not the whole island.
+
 - id: reel-firmar-a-distancia
   titulo: "Reel: firmar sin estar aquí"
   tema: extranjeros
@@ -2287,41 +2353,6 @@ publicaciones:
       It is done with a power of attorney: your lawyer or someone you trust signs for you. If it is drawn up outside Spain, it usually needs an apostille and a sworn translation, so start early.
 
       One tip: limit the power to that purchase only, not to everything.
-
-- id: reel-metro-cuadrado
-  titulo: "Reel: a cuánto está el metro en Baleares"
-  tema: vender
-  formato: reel
-  fuentes: ["Colegio de Registradores, Estadística Registral Inmobiliaria, 3.er trimestre de 2026"]
-  diapositivas:
-    - plantilla: portada
-      clip: puerto-palma
-      titulo: "¿A cuánto está *el metro* en Baleares?"
-    - plantilla: dato
-      etiqueta: "Verano de 2026"
-      cifra: "4.502"
-      unidad: "€/m²"
-      texto: "es el precio medio de las viviendas vendidas en Baleares."
-      fuente: "Colegio de Registradores, 3.er trimestre de 2026"
-      dibujo: lupa
-    - plantilla: texto
-      titulo: "Es *una media*."
-      cuerpo: "Mezcla un ático en Palma y una casa de pueblo por reformar. La tuya puede estar muy por encima o muy por debajo."
-      dibujo: pueblo
-    - plantilla: cta
-      titulo: "¿Y *la tuya*?"
-  texto:
-    gancho: "4.502 € el metro cuadrado. Es el precio medio en Baleares, y seguramente no es el de tu casa 📐"
-    cuerpo: |
-      Es el dato de los registradores para el tercer trimestre de 2026, el segundo más alto de España después del de Madrid.
-
-      Pero una media mezcla un ático en Palma con una casa de pueblo por reformar. Para poner precio a la tuya hay que mirar tu calle, no la isla entera.
-    en: |
-      €4,502 per square metre. That is the average price of homes sold in the Balearics, and probably not the price of yours.
-
-      It is the land registrars' figure for July to September 2026, the second highest in Spain after Madrid.
-
-      But an average mixes a Palma penthouse with a village house in need of work. To price yours, look at your street, not the whole island.
 
 - id: reel-por-el-mar-o-por-el-pueblo
   titulo: "Reel corto: por el mar o por el pueblo"
@@ -2632,30 +2663,3 @@ publicaciones:
       It is the plusvalía municipal, the town hall's tax on the increase in land value. You declare it at the town hall where the property is, within 30 working days of signing. Late filing means a surcharge.
 
       If you sold without a gain you do not pay, but you still have to declare it and show both deeds.
-
-- id: reel-cuanto-vale-tu-casa
-  titulo: "Reel: cuánto vale tu casa"
-  tema: vender
-  formato: reel
-  diapositivas:
-    - plantilla: portada
-      clip: salon-comedor
-      titulo: "¿Cuánto vale tu casa? No lo sabe *un algoritmo*."
-    - plantilla: texto
-      clip: casa-ventanales
-      titulo: "No ha visto *tu patio*."
-      cuerpo: "Ni la luz de la tarde, ni la reforma del baño, ni la calle de noche."
-    - plantilla: cta
-      titulo: "Nosotros sí *vamos a verla*."
-  texto:
-    gancho: "Las calculadoras online te dan un precio en 30 segundos. Lo que no te dan es el porqué 🤖"
-    cuerpo: |
-      Sirven para hacerte una idea, pero no han visto tu patio, la luz de la tarde, la reforma del baño ni la calle por la noche. Y en un pueblo, dos casas de la misma calle pueden no parecerse en nada.
-
-      Si quieres saber cuánto vale la tuya, vamos a verla y te explicamos el número.
-    en: |
-      Online calculators give you a price in 30 seconds. What they do not give you is the reason.
-
-      They are fine for a rough idea, but they have not seen your patio, the afternoon light, the new bathroom or the street at night. In a village, two houses on the same street can be completely different.
-
-      If you want to know what yours is worth, we will come and see it, and explain the figure.
