@@ -60,6 +60,12 @@ Aquí no se ponen cifras del negocio ni nombres de otras agencias: el repositori
   por delante de imágenes y reels, y el reel con el precio de Inca no destacó. Se adelantan carruseles de
   vender y el reel de «cuánto vale tu casa» para que ninguna semana de enero se quede con una sola pieza
   para propietarios, y los ganchos de las próximas tres semanas dicen ya el sitio y a quién.
+- 27 dic 2026 · Cuarta semana sin alcance ni datos del sector (sigue faltando el permiso). Los reels, el único
+  formato con piezas suficientes para comparar, quedan por detrás en me gusta, pero eso no mide el alcance,
+  que es para lo que están: sin conclusión hasta tener visualizaciones. Carruseles e imágenes, aún sin
+  conclusiones; sigue en cabeza el carrusel de papeles para vender. Cada día señalado ocupa la franja de ese
+  día y retrasa un puesto su cola (reels o estáticas): al añadir uno, volver a contar las piezas para
+  propietarios de cada semana (Sant Antoni había dejado una semana de enero con una sola).
 
 ## Fuentes de la investigación
 

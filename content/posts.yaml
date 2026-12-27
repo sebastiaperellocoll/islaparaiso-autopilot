@@ -346,6 +346,8 @@ publicaciones:
       3. ¿Dónde quieres estar dentro de diez años? El cole, el trabajo y la familia pesan más que la cocina.
 
       Con las tres respuestas escritas, buscar es mucho más fácil. Si quieres, las repasamos juntos.
+
+      ¿Y si para cambiar tienes que vender la de ahora? Empieza por saber cuánto vale: escríbenos «VALOR» por privado o por WhatsApp.
     en: |
       New year, new home in Mallorca? Three questions before you start scrolling through listings:
 
@@ -354,6 +356,8 @@ publicaciones:
       3. Where do you want to be in ten years?
 
       Write the answers down and the search gets much easier.
+
+      Need to sell your current home first? Start by finding out what it is worth: send us "VALUE" by DM or on WhatsApp.
 
 - id: sant-antoni
   titulo: "Sant Antoni: fogueró y dimonis"
@@ -2112,7 +2116,7 @@ publicaciones:
       titulo: "¿Tú *de qué lado* estás?"
       dibujo: pueblo
   texto:
-    gancho: "¿Palma o pueblo? No hay respuesta buena, pero sí hay una para ti 🤔"
+    gancho: "¿Buscas casa en Mallorca? ¿Palma o pueblo? No hay respuesta buena, pero sí una para ti 🤔"
     cuerpo: |
       Palma: todo a mano, con menos metros y más ruido.
       Pueblo: patio, silencio y vecinos que saludan, con más coche.
@@ -2121,7 +2125,7 @@ publicaciones:
 
       ¿Tú de qué lado estás? 👇
     en: |
-      Palma or a village? There is no right answer, but there is one for you.
+      Looking for a home in Mallorca? Palma or a village: there is no right answer, but there is one for you.
 
       Palma: everything close by, less space and more noise. Village: a patio, quiet and neighbours who say hello, plus more driving.
 
@@ -2261,6 +2265,43 @@ publicaciones:
 
       Advice for both sides: put it in writing the same day, with a photo.
 
+- id: reel-visita-en-veinte-minutos
+  titulo: "Reel: tienes visita en 20 minutos"
+  tema: vender
+  formato: reel
+  compartir: "Guárdalo: te va a hacer falta."
+  diapositivas:
+    - plantilla: portada
+      clip: reloj-agujas
+      titulo: "Tienes visita *en 20 minutos*."
+    - plantilla: lista
+      titulo: "Corre a esto"
+      puntos:
+        - "Ventanas abiertas cinco minutos"
+        - "Todas las luces, encendidas"
+        - "Platos, ropa y cables, fuera de la vista"
+        - "El perro, de paseo"
+        - "Nada de ambientador"
+      dibujo: puerta
+    - plantilla: cta
+      titulo: "Y tú, *a tomar un café*."
+      texto: "Quien visita mira mejor si está a sus anchas."
+      dibujo: balcon
+  texto:
+    gancho: "¿Vendes tu casa en Mallorca? «Pasamos en 20 minutos». Lo que hay que hacer en casa, en orden ⏱️"
+    cuerpo: |
+      Abre las ventanas cinco minutos, enciende todas las luces, esconde platos, ropa y cables, y llévate al perro.
+
+      El ambientador, no: hace pensar que hay algo que tapar.
+
+      Y si puedes, sal tú también. Quien visita una casa habla con más libertad si el dueño no está delante.
+    en: |
+      Selling your home in Mallorca? "We'll be there in 20 minutes." What to do at home, in order:
+
+      Open the windows for five minutes, switch on every light, hide dishes, clothes and cables, and take the dog for a walk.
+
+      Skip the air freshener: it makes people wonder what you are hiding. And if you can, go out too. Visitors speak more freely when the owner is not there.
+
 - id: reel-nie
   titulo: "Reel: sin NIE no hay escritura"
   tema: extranjeros
@@ -2330,43 +2371,6 @@ publicaciones:
       At 8 in the morning you hear what the street really sounds like. At 5 in the afternoon you see where the sun falls. And on a rainy day you find the leaks, if there are any.
 
       No serious seller minds a second viewing. It is the biggest purchase of your life: ask for it.
-
-- id: reel-visita-en-veinte-minutos
-  titulo: "Reel: tienes visita en 20 minutos"
-  tema: vender
-  formato: reel
-  compartir: "Guárdalo: te va a hacer falta."
-  diapositivas:
-    - plantilla: portada
-      clip: reloj-agujas
-      titulo: "Tienes visita *en 20 minutos*."
-    - plantilla: lista
-      titulo: "Corre a esto"
-      puntos:
-        - "Ventanas abiertas cinco minutos"
-        - "Todas las luces, encendidas"
-        - "Platos, ropa y cables, fuera de la vista"
-        - "El perro, de paseo"
-        - "Nada de ambientador"
-      dibujo: puerta
-    - plantilla: cta
-      titulo: "Y tú, *a tomar un café*."
-      texto: "Quien visita mira mejor si está a sus anchas."
-      dibujo: balcon
-  texto:
-    gancho: "«Pasamos en 20 minutos». Lo que hay que hacer en casa, en orden ⏱️"
-    cuerpo: |
-      Abre las ventanas cinco minutos, enciende todas las luces, esconde platos, ropa y cables, y llévate al perro.
-
-      El ambientador, no: hace pensar que hay algo que tapar.
-
-      Y si puedes, sal tú también. Quien visita una casa habla con más libertad si el dueño no está delante.
-    en: |
-      "We'll be there in 20 minutes." What to do at home, in order:
-
-      Open the windows for five minutes, switch on every light, hide dishes, clothes and cables, and take the dog for a walk.
-
-      Skip the air freshener: it makes people wonder what you are hiding. And if you can, go out too. Visitors speak more freely when the owner is not there.
 
 - id: reel-soller
   titulo: "Reel: Sóller"
