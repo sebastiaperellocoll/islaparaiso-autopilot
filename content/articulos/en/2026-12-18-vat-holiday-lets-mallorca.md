@@ -2,13 +2,14 @@
 titulo: "Spain now charges 10% VAT on holiday lets: what it means in Mallorca"
 fecha: 2026-12-18
 grupo: iva-alquiler-turistico
+actualizado: 2026-12-28
 categoria: alquilar
 tipo: noticia
 descripcion: "Since 1 December 2026, letting a furnished home in Spain for 30 nights or less carries 10% VAT. Who pays, which forms you need and what it does to your income."
 esencial:
   - "Since 1 December 2026, furnished lets of up to 30 nights carry 10% VAT, even without hotel services."
   - "Lets of more than 30 nights without hotel services, and main-home lets, still carry no VAT."
-  - "Owners must register, issue invoices and file Modelo 303. The first return is due in January."
+  - "Owners must register, issue invoices and file Modelo 303. The first return is due by 1 February 2027."
   - "Buying or selling a home with a tourist licence? Look at the income without VAT."
 fuentes:
   - nombre: "Spanish Tax Agency: do I have to pay VAT if I let a tourist apartment? (in Spanish)"
@@ -21,6 +22,12 @@ fuentes:
     url: "https://www.supercontable.com/boletin/H/articulos/IVA_vienda_pisos_turisticos_10_por_ciento_dudas_aplicacion.html"
   - nombre: "OCU, 23 November 2026: when the 10% has to be charged (in Spanish)"
     url: "https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/11/iva-alquiler-turistico"
+  - nombre: "Spanish Tax Agency: tax calendar, deadlines up to 1 February 2027 (in Spanish)"
+    url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/calendario-anual/febrero/hasta-1-febrero.html"
+  - nombre: "BOE, 24 December 2026: parliament confirms Royal Decree-law 43/2026 (PDF, in Spanish)"
+    url: "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27040.pdf"
+  - nombre: "Spanish Tax Agency: what is new in 2027, the annual VAT regime (in Spanish)"
+    url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/novedades-ano.html"
   - nombre: "Pedra Seca, tax advisers: VAT on short stays in the Balearics, also for non-residents (in Spanish)"
     url: "https://pedraseca.es/articulos/iva-alquiler-turistico-corta-estancia-baleares.html"
 ---
@@ -57,11 +64,13 @@ You can deduct the VAT you pay yourself. If cleaning and laundry cost you €200
 
 1. **Register** on form 036 before your first let with VAT. If you are already letting, do it now; do not wait until January.
 2. **Issue invoices** showing the 10%. Above €400 in total, they must be full invoices.
-3. **File Modelo 303** every quarter. The first one, for the end of 2026, is due in January.
+3. **File Modelo 303** every quarter. The first one, for the end of 2026, is due by 1 February 2027.
 4. **Work out the 10% on the price of the stay.** If you let through a platform, that means before its commission.
 5. **Go through your 2027 bookings.** The booking date does not count. What counts is when each payment is made or falls due. If you agreed a final price, the 10% may have to come out of your own pocket.
 
 Charging VAT does not make a let legal: you still need a licence to let to holidaymakers in the Balearics.
+
+From 2027 you can swap the four quarterly returns for one a year, if your volume of business the year before did not exceed €85,000. Royal Decree-law 43/2026 allows it, and parliament confirmed it on 22 December. It is optional: for 2027 you opt in during March on form 036, and there are three advance payments, in April, July and October.
 
 VAT is separate from the income tax you pay as a non-resident. If you live abroad, you must also declare the days in 2025 when the home was not let, including those you spent there yourself. The [Modelo 210 deadline is 31 December](art:modelo-210-no-residentes).
 

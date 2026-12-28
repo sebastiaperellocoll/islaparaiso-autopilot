@@ -26,8 +26,8 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 
 | Prioridad | Búsqueda | Categoría | Idiomas | Ojo al escribir |
 |---|---|---|---|---|
+| Alta | modelo 303 del alquiler turístico: cómo se rellena el primero | fiscalidad | es, en, de | Antes del 1-2-2027, que acaba el plazo. Plazo, modelo 390 y opción anual ya están en `iva-anual-2027`: aquí, el paso a paso (preguntas frecuentes de la Agencia Tributaria, casilla 80). Enlazar a `iva-alquiler-turistico` |
 | Alta | comprar casa con poco ahorro: garantía hipoteca del IBAVI | comprar | es, ca | Avala hasta el 20 % del precio. Requisitos en caib.es. Enlazar a `ayudas-primera-casa-baleares` |
-| Alta | cuánto te ahorras en la renta si alquilas tu casa todo el año | alquilar | es, ca | Reducciones del 15 % al 100 % para contratos desde el 1-12-2026. Fuente: Agencia Tributaria, novedades del RDL 29/2026 |
 | Alta | documentos para vender una casa en Mallorca | vender | es, de, en | Cédula, certificado energético, nota simple. Qué tarda cada uno, con fuente |
 | Alta | cédula de habitabilidad Mallorca | normativa | es, en, de | Consell de Mallorca: quién la pide, cuánto dura, qué pasa si no hay |
 | Alta | vender una casa heredada en Mallorca | vender | es, ca, de | Plazos, plusvalía de la herencia, varios herederos |
@@ -37,8 +37,9 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 | Media | legalizar construcción en suelo rústico Mallorca | normativa | es, de | Comprobar si el procedimiento extraordinario sigue abierto y en qué municipios |
 | Media | ayuda del Estado de 15.000 € para comprar en pueblos: cómo pedirla | comprar | es, ca | Cuando el Govern publique la convocatoria en el BOIB (no se espera en 2026). Enlazar a `ayuda-15000-pueblos` |
 | Media | ayudas al alquiler en Baleares 2027, quién puede pedirlas | alquilar | es, ca | Cuando el Govern abra la convocatoria. El alquiler máximo podrá subir de 900 a 1.200 € al mes (Menorca.info, 15-12-2026) |
-| Media | modelo 303 del alquiler turístico, cómo se hace el primero | fiscalidad | es, en, de | Va en enero. Enlazar a `iva-alquiler-turistico`. Fuente: Agencia Tributaria |
 | Media | declarar en España el alquiler de una casa en Mallorca (modelo 210) | fiscalidad | en, de | Los alquileres de 2026 se declaran del 1 al 20 de abril de 2027, con el modelo nuevo |
+| Media | segunda vivienda de no residentes con la escala de imputación de 2027 | extranjeros | en, de | Cuando Hacienda explique cómo se suman las casas en el modelo 210. La escala está en `imputacion-rentas-2027` |
+| Media | recargo del IBI a las viviendas vacías desde 2027 | fiscalidad | es, ca | Solo si el ayuntamiento lo aprueba en su ordenanza (RDL 29/2026). Mirar Palma, Inca y el Raiguer antes de escribir |
 | Media | vivir en Inca, vivir en Sóller, vivir en Alcúdia… | mallorca | es, en, de | Uno por pueblo, con datos: precio, transporte, colegios. Sin tópicos |
 | Media | comprar casa de pueblo en Mallorca: qué revisar | comprar | es, en, de | Humedades, cubierta, licencias |
 | Media | arras penitenciales modelo y riesgos | comprar | es | Código Civil, art. 1454 |
@@ -56,7 +57,9 @@ Antes de escribir, mira en `content/articulos/` que no exista ya. Cada dato se c
 | Marzo, junio, septiembre y diciembre | INE, Índice de Precios de Vivienda | Noticia en los cuatro idiomas |
 | Febrero, mayo, agosto y noviembre | Estadística de los registradores | Noticia; actualizar el precio de venta en la página `precios` |
 | Mediados de mes | INE, compraventas de vivienda (dos meses antes) | Noticia si cambia la tendencia en Baleares |
-| 22 de diciembre de 2026 | Votación prevista en el Congreso de los últimos decretos del Gobierno, entre ellos el 43/2026. Las nuevas Cortes se constituyen el 23 | Corregir `iva-alquiler-turistico` (apartado 4) |
+| Enero a marzo de 2027 | Investidura (prevista la semana del 11 de enero) y posibles cambios en la Ley de Vivienda y en el RDL 29/2026 | Si salen en el BOE: `alquilar`, `alquiler`, `decreto-vivienda-alquiler`, `reduccion-irpf-alquiler`, `imputacion-rentas-2027` y `plusvalia-coeficientes-2026` |
+| Hasta el 1 de febrero de 2027 | Modelo 303 del cuarto trimestre de 2026, el primero del alquiler turístico | Ya contado en `iva-anual-2027` e `iva-alquiler-turistico` |
+| Marzo de 2027 | Plazo para elegir la declaración anual del IVA de 2027 (modelo 036) | Después de marzo, quitar «para 2027 se pide en marzo» de `iva-anual-2027` |
 | Enero | Valores de referencia del Catastro; cambios fiscales del año | Revisar `content/web/impuestos.yaml` en el BOE |
 | Principios de 2027 | El Govern dice que aprobará por decreto ley la rebaja del ITP para menores de 36 (presupuestos prorrogados) | Si sale en el BOIB: lo del apartado 4 sobre `rebaja-itp-jovenes`, y noticia nueva |
 | Mediados de enero | INE, compraventas de noviembre | Ver si sigue la caída de octubre (−30,3 % en Baleares, `compraventas-octubre-2026`) |
@@ -76,7 +79,9 @@ Estas páginas llevan datos que hay que revisar cuando cambien:
 - Artículo `ayuda-15000-pueblos` (es, ca): dice que la ayuda del Estado de 15.000 € no tiene convocatoria y que la rebaja del ITP para jóvenes no está en vigor. Cambiarlo en cuanto salga cualquiera de las dos en el BOIB.
 - Artículo `valor-referencia-2027` (es, en, de): dice que los valores de 2027 se consultan desde el 1 de enero. En diciembre de 2027, uno nuevo para los de 2028.
 - Artículo `ayudas-primera-casa-baleares` (es, ca): dice que la ayuda de 10.000 € del Govern sigue abierta y que la del Plan Estatal (hasta 15.000 €) no tiene plazo. Mirar caib.es y el BOIB: cambiarlo cuando se agote el dinero o salga la convocatoria. También dice que la exención del ITP para menores de 36 años no está en vigor.
-- Artículo `iva-alquiler-turistico`: en castellano y en catalán dice que el Congreso tiene que votar el decreto 43/2026 (una sola declaración de IVA al año). Corregirlo después del 22-12-2026 y, si se aprueba, contarlo también en inglés y en alemán. Revisar los cuatro idiomas si cambia el Real Decreto-ley 29/2026.
+- Artículo `iva-alquiler-turistico` (cuatro idiomas): ya cuenta que el Congreso convalidó el decreto 43/2026 el 22-12-2026 (declaración anual del IVA) y que el primer 303 va hasta el 1-2-2027. Revisar los cuatro idiomas si cambia el Real Decreto-ley 29/2026. En inglés y alemán remite al plazo del modelo 210 del 31-12-2026: cambiarlo en enero, con `modelo-210-no-residentes`.
+- Artículo `iva-anual-2027` (cuatro idiomas): dice que para 2027 la opción se pide en marzo y que el 303 del cuarto trimestre de 2026 va hasta el 1 de febrero. Pasado marzo de 2027, quitarlo.
+- Artículos `reduccion-irpf-alquiler` (es, ca) e `imputacion-rentas-2027` (es, ca): cifras del RDL 29/2026. Si las Cortes nuevas lo cambian, corregirlos ese día. `imputacion-rentas-2027` dice que Hacienda no ha explicado cómo se aplica la escala nueva a los no residentes: cambiarlo cuando lo haga.
 - Frases con «el más caro» o «el más barato»: `precios` (preguntas), `zona:inca` (alquiler), `zona:pla`, `zona:tramuntana` y `zona:formentera`. Comprobarlas cada vez que cambie `precios.yaml`.
 - `precios` (4.502 €/m²) y `extranjeros` en alemán (39,1 %): datos de los registradores del 3.er trimestre de 2026.
 

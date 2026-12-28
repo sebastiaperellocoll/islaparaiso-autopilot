@@ -2,13 +2,14 @@
 titulo: "IVA del 10 % en el lloguer turístic: què canvia si llogues a les Balears"
 fecha: 2026-12-18
 grupo: iva-alquiler-turistico
+actualizado: 2026-12-28
 categoria: alquilar
 tipo: noticia
 descripcion: "Des de l'1 de desembre de 2026, llogar una casa per 30 nits o menys du un 10 % d'IVA. Qui el paga, quins papers s'han de presentar i un exemple amb números."
 esencial:
   - "Des de l'1 de desembre de 2026, els lloguers moblats de fins a 30 nits paguen un 10 % d'IVA."
   - "No el paguen els de més de 30 nits sense serveis d'hotel, ni l'habitatge habitual."
-  - "El propietari s'ha de donar d'alta, fer factures i presentar el model 303. El primer, el gener."
+  - "El propietari s'ha de donar d'alta, fer factures i presentar el model 303. El primer, fins a l'1 de febrer de 2027."
   - "Si compres o vens una casa amb llicència turística, mira els ingressos sense IVA."
 fuentes:
   - nombre: "Agència Tributària: llog un apartament turístic, he d'ingressar IVA? (en castellà)"
@@ -23,8 +24,12 @@ fuentes:
     url: "https://www.supercontable.com/boletin/H/articulos/IVA_vienda_pisos_turisticos_10_por_ciento_dudas_aplicacion.html"
   - nombre: "Menorca.info, 1 de desembre de 2026: el sector implanta l'IVA amb presses (en castellà)"
     url: "https://www.menorca.info/balears/noticias/2026/12/01/2761075/sector-del-alquiler-turistico-implanta-prisas-iva-del-son-mas-tramites.html"
-  - nombre: "Estrella Digital, 24 de novembre de 2026: l'IVA anual depèn del vot del Congrés (en castellà)"
-    url: "https://www.estrelladigital.es/espana/rebaja-irpf-autonomos-iva-anual-convalidacion-diputacion-permanente-29-n/20261124144237453853.html"
+  - nombre: "Agència Tributària: calendari del contribuent, fins a l'1 de febrer de 2027 (en castellà)"
+    url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/calendario-anual/febrero/hasta-1-febrero.html"
+  - nombre: "BOE, 24 de desembre de 2026: convalidació del Reial decret llei 43/2026 (PDF, en castellà)"
+    url: "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27040.pdf"
+  - nombre: "Agència Tributària: novetats del 2027, règim de declaració anual de l'IVA (en castellà)"
+    url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/novedades-ano.html"
 ---
 Des de l'1 de desembre de 2026, llogar una casa moblada per 30 nits o menys du un 10 % d'IVA. Abans només el pagava qui donava serveis d'hotel. Si llogues a turistes a les Balears, t'has de donar d'alta a Hisenda, fer factures i presentar una declaració cada trimestre.
 
@@ -59,13 +64,13 @@ De l'IVA que cobres pots restar el que pagues tu. Si aquella setmana t'han factu
 
 1. **Donar-te d'alta** amb el model 036 abans del primer lloguer amb IVA. Si ja llogues, fes-ho ara, sense esperar el gener.
 2. **Fer factures** amb el 10 %. Si el total passa de 400 €, la factura ha de ser completa.
-3. **Presentar el model 303** cada trimestre. El primer, el d'aquest final d'any, es presenta el gener.
+3. **Presentar el model 303** cada trimestre. El primer, el d'aquest final d'any, es presenta fins a l'1 de febrer de 2027.
 4. **Calcular el 10 % sobre el preu de l'estada.** Si llogues per una plataforma, abans de llevar-ne la comissió.
 5. **Revisar les reserves del 2027.** No compta el dia de la reserva, sinó quan cobres o toca cobrar cada pagament. Si vares tancar un preu final, pot ser que el 10 % l'hagis de posar tu.
 
 Pagar l'IVA no dona permís per llogar: per allotjar turistes a les Balears encara cal llicència.
 
-Potser el 2027 en tendràs prou amb una declaració l'any, si factures fins a 85.000 €. Ho permet un altre decret, el 43/2026, però el Congrés encara l'ha de votar. Si no l'aprova, continuaran essent quatre.
+Des del 2027 pots canviar les quatre declaracions per una a l'any, si l'any anterior no vares passar de 85.000 € de volum d'operacions. Ho permet el Reial decret llei 43/2026, que el Congrés va convalidar el 22 de desembre. És voluntari: per al 2027 es demana el març amb el model 036, i hi ha tres avançaments, l'abril, el juliol i l'octubre.
 
 ## Si prefereixes llogar tot l'any
 

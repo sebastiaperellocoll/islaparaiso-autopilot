@@ -2,13 +2,14 @@
 titulo: "Ferienvermietung auf Mallorca: Seit Dezember gelten 10 % Mehrwertsteuer"
 fecha: 2026-12-18
 grupo: iva-alquiler-turistico
+actualizado: 2026-12-28
 categoria: alquilar
 tipo: noticia
 descripcion: "Seit dem 1. Dezember 2026 fallen auf Ferienvermietungen bis 30 Nächte 10 % Mehrwertsteuer an. Wer zahlt, welche Formulare nötig sind und was übrig bleibt."
 esencial:
   - "Seit dem 1. Dezember 2026 gelten für möblierte Vermietungen bis 30 Nächte 10 % Mehrwertsteuer, auch ohne Hotelservice."
   - "Für Vermietungen über 30 Nächte ohne Hotelservice und für den Hauptwohnsitz des Mieters fällt weiterhin keine Mehrwertsteuer an."
-  - "Eigentümer müssen sich beim Finanzamt anmelden, Rechnungen schreiben und das Modelo 303 abgeben. Die erste Erklärung ist im Januar fällig."
+  - "Eigentümer müssen sich beim Finanzamt anmelden, Rechnungen schreiben und das Modelo 303 abgeben. Die erste Erklärung ist bis zum 1. Februar 2027 fällig."
   - "Wer ein Haus mit Ferienlizenz kauft oder verkauft, sollte sich die Einnahmen ohne Mehrwertsteuer ansehen."
 fuentes:
   - nombre: "Spanisches Finanzamt: Mehrwertsteuer bei Ferienwohnungen (spanisch)"
@@ -21,6 +22,12 @@ fuentes:
     url: "https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/11/iva-alquiler-turistico"
   - nombre: "SuperContable: Buchungen, Anzahlungen und Rechnungen mit der neuen Mehrwertsteuer (spanisch)"
     url: "https://www.supercontable.com/boletin/H/articulos/IVA_vienda_pisos_turisticos_10_por_ciento_dudas_aplicacion.html"
+  - nombre: "Spanisches Finanzamt: Steuerkalender, Fristen bis 1. Februar 2027 (spanisch)"
+    url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/calendario-anual/febrero/hasta-1-febrero.html"
+  - nombre: "BOE, 24. Dezember 2026: Bestätigung des Königlichen Gesetzesdekrets 43/2026 (PDF, spanisch)"
+    url: "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-A-2026-27040.pdf"
+  - nombre: "Spanisches Finanzamt: Neuerungen 2027, jährliche Mehrwertsteuererklärung (spanisch)"
+    url: "https://sede.agenciatributaria.gob.es/Sede/ayuda/calendario-contribuyente/calendario-contribuyente-2027/novedades-ano.html"
   - nombre: "Pedra Seca, Steuerberatung: Mehrwertsteuer bei Kurzaufenthalten auf den Balearen, auch für Nichtresidenten (spanisch)"
     url: "https://pedraseca.es/articulos/iva-alquiler-turistico-corta-estancia-baleares.html"
 ---
@@ -57,11 +64,13 @@ Die Mehrwertsteuer, die Sie selbst bezahlen, dürfen Sie abziehen. Kosten Reinig
 
 1. **Beim Finanzamt anmelden** mit dem Formular 036, und zwar vor der ersten Vermietung mit Mehrwertsteuer. Wenn Sie schon vermieten: jetzt, nicht erst im Januar.
 2. **Rechnungen schreiben** mit 10 % Mehrwertsteuer. Bei einem Gesamtbetrag von mehr als 400 € muss es eine vollständige Rechnung sein.
-3. **Das Modelo 303 abgeben,** jedes Quartal. Das erste, für das Jahresende 2026, ist im Januar fällig.
+3. **Das Modelo 303 abgeben,** jedes Quartal. Das erste, für das Jahresende 2026, ist bis zum 1. Februar 2027 fällig.
 4. **Die 10 % auf den Preis des Aufenthalts berechnen.** Bei einer Buchungsplattform also vor Abzug der Provision.
 5. **Buchungen für 2027 prüfen.** Es zählt nicht das Buchungsdatum, sondern wann eine Zahlung eingeht oder fällig wird. Haben Sie einen Endpreis vereinbart, gehen die 10 % womöglich zu Ihren Lasten.
 
 Die Mehrwertsteuer macht eine Vermietung noch nicht legal: Für Feriengäste brauchen Sie auf den Balearen weiterhin eine Lizenz.
+
+Ab 2027 können Sie die vier Quartalserklärungen durch eine im Jahr ersetzen, wenn Ihr Umsatz im Vorjahr 85.000 € nicht überschritten hat. Das erlaubt das Königliche Gesetzesdekret 43/2026, das das Parlament am 22. Dezember bestätigt hat. Die Regelung ist freiwillig: Für 2027 wählen Sie sie im März mit dem Formular 036, und es gibt drei Vorauszahlungen, im April, Juli und Oktober.
 
 Sie kommt außerdem zur Nichtresidentensteuer hinzu. Wenn Sie nicht in Spanien leben, müssen Sie auch die Tage des Jahres 2025 erklären, an denen das Haus nicht vermietet war, auch wenn Sie es in dieser Zeit selbst genutzt haben. Die [Frist für das Modelo 210 endet am 31. Dezember](art:modelo-210-no-residentes).
 
